@@ -173,8 +173,8 @@
       c.reps += 1;
       c.due = t + c.interval * DAY;
       queue = queue.slice(1);
+      reviewed += 1;
     }
-    reviewed += 1;
     flipped = false;
   }
 
