@@ -25,9 +25,20 @@ function getContentFiles(dir) {
   return files;
 }
 
+function decodeEntities(s) {
+  return s
+    .replace(/&nbsp;/g, " ")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+    .replace(/&amp;/g, "&");
+}
+
 function getHtmlTitle(html, fallback) {
   const m = html.match(/<title[^>]*>([^<]+)<\/title>/i);
-  return m ? m[1].trim() : fallback;
+  return m ? decodeEntities(m[1]).trim() : fallback;
 }
 
 export function getDreamEntries() {

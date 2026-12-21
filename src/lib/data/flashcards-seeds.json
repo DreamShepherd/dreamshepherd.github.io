@@ -1,0 +1,2510 @@
+{
+ "decks": [
+  {
+   "id": "seed-hsk3",
+   "name": "HSK 3",
+   "cards": [
+    {
+     "id": "hsk3-00501",
+     "front": "阿姨",
+     "back": "āyí\nauntie (family friend or helper); cleaning lady\n阿姨在打扫房间。"
+    },
+    {
+     "id": "hsk3-00502",
+     "front": "矮",
+     "back": "ǎi\nshort (in height); low\n他个子不高，有点儿矮。"
+    },
+    {
+     "id": "hsk3-00503",
+     "front": "爱人",
+     "back": "àiren\nspouse; husband or wife\n我爱人的工作很忙。"
+    },
+    {
+     "id": "hsk3-00504",
+     "front": "安静",
+     "back": "ānjìng\nquiet; peaceful\n教室里很安静。"
+    },
+    {
+     "id": "hsk3-00505",
+     "front": "安全",
+     "back": "ānquán\nsafe; secure; safety\n过马路时要注意安全。"
+    },
+    {
+     "id": "hsk3-00506",
+     "front": "把",
+     "back": "bǎ\nhandle (measure); disposal marker 把 (bǎ)\n请把书放进包里。"
+    },
+    {
+     "id": "hsk3-00507",
+     "front": "班级",
+     "back": "bānjí\nclass; class group\n我们班级有三十个学生。"
+    },
+    {
+     "id": "hsk3-00508",
+     "front": "搬",
+     "back": "bān\nto move; to carry; to shift\n请帮我搬一下桌子。"
+    },
+    {
+     "id": "hsk3-00509",
+     "front": "搬家",
+     "back": "bānjiā\nto move house\n他下个月要搬家。"
+    },
+    {
+     "id": "hsk3-00510",
+     "front": "办",
+     "back": "bàn\nto handle; to do; to set up\n我去银行办银行卡。"
+    },
+    {
+     "id": "hsk3-00511",
+     "front": "办法",
+     "back": "bànfǎ\nmethod; way; means\n你有什么好办法？"
+    },
+    {
+     "id": "hsk3-00512",
+     "front": "办公室",
+     "back": "bàngōngshì\noffice\n爸爸在办公室工作。"
+    },
+    {
+     "id": "hsk3-00513",
+     "front": "半天",
+     "back": "bàntiān\nhalf a day; quite a while\n我等了半天，他都没有来。"
+    },
+    {
+     "id": "hsk3-00514",
+     "front": "帮助",
+     "back": "bāngzhù\nto help; assistance\n同学们帮助我学习汉语。"
+    },
+    {
+     "id": "hsk3-00515",
+     "front": "饱",
+     "back": "bǎo\nfull (after eating); to fill\n我吃饱了，不能再吃了。"
+    },
+    {
+     "id": "hsk3-00516",
+     "front": "报纸",
+     "back": "bàozhǐ\nnewspaper\n爷爷喜欢看报纸。"
+    },
+    {
+     "id": "hsk3-00517",
+     "front": "北",
+     "back": "běi\nnorth\n学校北边有一个超市。"
+    },
+    {
+     "id": "hsk3-00518",
+     "front": "北方",
+     "back": "běifāng\nthe north; northern part\n北方的冬天很冷。"
+    },
+    {
+     "id": "hsk3-00519",
+     "front": "被",
+     "back": "bèi\npassive marker 被 (bèi); quilt\n我的手机被弟弟拿走了。"
+    },
+    {
+     "id": "hsk3-00520",
+     "front": "比较",
+     "back": "bǐjiào\nrelatively; to compare; fairly\n今天的天气比较冷。"
+    },
+    {
+     "id": "hsk3-00521",
+     "front": "比如",
+     "back": "bǐrú\nfor example; such as\n我喜欢吃水果，比如苹果。"
+    },
+    {
+     "id": "hsk3-00522",
+     "front": "比赛",
+     "back": "bǐsài\nmatch; competition; to compete\n他参加了学校的篮球比赛。"
+    },
+    {
+     "id": "hsk3-00523",
+     "front": "笔记",
+     "back": "bǐjì\nnotes; to take notes\n上课的时候要做笔记。"
+    },
+    {
+     "id": "hsk3-00524",
+     "front": "笔记本",
+     "back": "bǐjìběn\nnotebook; laptop\n我的笔记本不见了。"
+    },
+    {
+     "id": "hsk3-00525",
+     "front": "必须",
+     "back": "bìxū\nmust; to have to\n考试前必须复习。"
+    },
+    {
+     "id": "hsk3-00526",
+     "front": "变",
+     "back": "biàn\nto change; to become\n天变冷了，多穿衣服。"
+    },
+    {
+     "id": "hsk3-00527",
+     "front": "变成",
+     "back": "biànchéng\nto turn into; to become\n小城市变成了大城市。"
+    },
+    {
+     "id": "hsk3-00528",
+     "front": "变化",
+     "back": "biànhuà\nchange; variation\n这个城市变化很大。"
+    },
+    {
+     "id": "hsk3-00529",
+     "front": "遍",
+     "back": "biàn\ntime, from start to finish\n课文我要读三遍。"
+    },
+    {
+     "id": "hsk3-00530",
+     "front": "表演",
+     "back": "biǎoyǎn\nto perform; performance\n学生们表演了节目。"
+    },
+    {
+     "id": "hsk3-00531",
+     "front": "别的",
+     "back": "biéde\nother; else\n别的衣服都很贵。"
+    },
+    {
+     "id": "hsk3-00532",
+     "front": "别人",
+     "back": "biérén\nother people; others\n这是别人的杯子。"
+    },
+    {
+     "id": "hsk3-00533",
+     "front": "宾馆",
+     "back": "bīnguǎn\nhotel; guesthouse\n这家宾馆很干净。"
+    },
+    {
+     "id": "hsk3-00534",
+     "front": "冰",
+     "back": "bīng\nice; to ice\n冬天河里有冰。"
+    },
+    {
+     "id": "hsk3-00535",
+     "front": "冰激凌",
+     "back": "bīngjīlíng\nice cream\n孩子们喜欢吃冰激凌。"
+    },
+    {
+     "id": "hsk3-00536",
+     "front": "冰箱",
+     "back": "bīngxiāng\nrefrigerator\n冰箱里有牛奶。"
+    },
+    {
+     "id": "hsk3-00537",
+     "front": "病人",
+     "back": "bìngrén\npatient; sick person\n医生在照顾病人。"
+    },
+    {
+     "id": "hsk3-00538",
+     "front": "不但",
+     "back": "búdàn\nnot only\n他不但会开车，还会做饭。"
+    },
+    {
+     "id": "hsk3-00539",
+     "front": "不见",
+     "back": "bújiàn\nto be missing; to not see\n我的笔不见了。"
+    },
+    {
+     "id": "hsk3-00540",
+     "front": "不久",
+     "back": "bùjiǔ\nsoon; before long\n不久我们就要考试了。"
+    },
+    {
+     "id": "hsk3-00541",
+     "front": "不同",
+     "back": "bù tóng\ndifferent; not the same\n这两件衣服不同。"
+    },
+    {
+     "id": "hsk3-00542",
+     "front": "不行",
+     "back": "bùxíng\nno good; won't do; not okay\n明天不行，我有事。"
+    },
+    {
+     "id": "hsk3-00543",
+     "front": "不用",
+     "back": "búyòng\nneed not; no need\n不用帮忙，我自己会。"
+    },
+    {
+     "id": "hsk3-00544",
+     "front": "才",
+     "back": "cái\nonly then; just; not until\n他今年才十岁。"
+    },
+    {
+     "id": "hsk3-00545",
+     "front": "菜单",
+     "back": "càidān\nmenu\n请把菜单给我们看看。"
+    },
+    {
+     "id": "hsk3-00546",
+     "front": "参加",
+     "back": "cānjiā\nto participate; to join\n我想参加汉语比赛。"
+    },
+    {
+     "id": "hsk3-00547",
+     "front": "草",
+     "back": "cǎo\ngrass; straw\n春天的草是绿色的。"
+    },
+    {
+     "id": "hsk3-00548",
+     "front": "草地",
+     "back": "cǎodì\ngrassland; lawn\n孩子们在草地上玩。"
+    },
+    {
+     "id": "hsk3-00549",
+     "front": "层",
+     "back": "céng\nfloor, layer (measure)\n我们学校的大楼有十层。"
+    },
+    {
+     "id": "hsk3-00550",
+     "front": "查",
+     "back": "chá\nto check; to look up; to investigate\n我在网上查这个词。"
+    },
+    {
+     "id": "hsk3-00551",
+     "front": "差",
+     "back": "chà\npoor (quality); to lack; to differ\n我的汉语水平差一点儿。"
+    },
+    {
+     "id": "hsk3-00552",
+     "front": "差不多",
+     "back": "chàbuduō\nalmost; nearly; about the same\n我们两个人的汉语水平差不多。"
+    },
+    {
+     "id": "hsk3-00553",
+     "front": "尝",
+     "back": "cháng\nto taste\n你要尝这个新菜吗？"
+    },
+    {
+     "id": "hsk3-00554",
+     "front": "常",
+     "back": "cháng\noften; frequently; constant\n他常来这家饭馆。"
+    },
+    {
+     "id": "hsk3-00555",
+     "front": "常常",
+     "back": "chángcháng\noften; frequently\n我常常去图书馆看书。"
+    },
+    {
+     "id": "hsk3-00556",
+     "front": "常见",
+     "back": "cháng jiàn\ncommon; to see often\n这是一种很常见的花。"
+    },
+    {
+     "id": "hsk3-00557",
+     "front": "常用",
+     "back": "cháng yòng\ncommonly used; in common use\n这是一个很常用的词。"
+    },
+    {
+     "id": "hsk3-00558",
+     "front": "衬衫",
+     "back": "chènshān\nshirt\n我买了三件衬衫。"
+    },
+    {
+     "id": "hsk3-00559",
+     "front": "成绩",
+     "back": "chéngjì\ngrades; results; achievement\n他的考试成绩很好。"
+    },
+    {
+     "id": "hsk3-00560",
+     "front": "城市",
+     "back": "chéngshì\ncity\n我们的城市很大。"
+    },
+    {
+     "id": "hsk3-00561",
+     "front": "迟到",
+     "back": "chídào\nto be late; to arrive late\n他今天上课迟到了。"
+    },
+    {
+     "id": "hsk3-00562",
+     "front": "出发",
+     "back": "chūfā\nto set out; to depart\n我们早上六点出发。"
+    },
+    {
+     "id": "hsk3-00563",
+     "front": "出生",
+     "back": "chūshēng\nto be born\n他出生在中国。"
+    },
+    {
+     "id": "hsk3-00564",
+     "front": "出院",
+     "back": "chūyuàn\nto leave hospital; to be discharged\n妈妈明天就能出院了。"
+    },
+    {
+     "id": "hsk3-00565",
+     "front": "初中",
+     "back": "chūzhōng\njunior high school\n我的初中在一个小城市。"
+    },
+    {
+     "id": "hsk3-00566",
+     "front": "除了",
+     "back": "chúle\nbesides; except for\n除了汉语，我还学数学。"
+    },
+    {
+     "id": "hsk3-00567",
+     "front": "船",
+     "back": "chuán\nboat; ship\n我们坐船去看大海。"
+    },
+    {
+     "id": "hsk3-00568",
+     "front": "春天",
+     "back": "chūntiān\nspring (season)\n春天天气很好。"
+    },
+    {
+     "id": "hsk3-00569",
+     "front": "词典",
+     "back": "cídiǎn\ndictionary\n我用词典查这个词。"
+    },
+    {
+     "id": "hsk3-00570",
+     "front": "聪明",
+     "back": "cōngmíng\nclever; intelligent\n他是个聪明的孩子。"
+    },
+    {
+     "id": "hsk3-00571",
+     "front": "打扫",
+     "back": "dǎsǎo\nto clean; to sweep\n妈妈在打扫房间。"
+    },
+    {
+     "id": "hsk3-00572",
+     "front": "打算",
+     "back": "dǎsuàn\nto plan; to intend; plan\n我打算明天去买书。"
+    },
+    {
+     "id": "hsk3-00573",
+     "front": "大概",
+     "back": "dàgài\nprobably; roughly; general idea\n他大概八点来。"
+    },
+    {
+     "id": "hsk3-00574",
+     "front": "大人",
+     "back": "dàren\nadult; grown-up\n孩子们和大人都很快乐。"
+    },
+    {
+     "id": "hsk3-00575",
+     "front": "大小",
+     "back": "dàxiǎo\nsize; big or small\n这两个杯子大小不同。"
+    },
+    {
+     "id": "hsk3-00576",
+     "front": "大熊猫",
+     "back": "dàxióngmāo\ngiant panda\n我喜欢大熊猫。"
+    },
+    {
+     "id": "hsk3-00577",
+     "front": "大衣",
+     "back": "dàyī\novercoat; topcoat\n这件大衣很贵。"
+    },
+    {
+     "id": "hsk3-00578",
+     "front": "带",
+     "back": "dài\nto bring; to take; to lead\n请带我去医院。"
+    },
+    {
+     "id": "hsk3-00579",
+     "front": "担心",
+     "back": "dānxīn\nto worry; to be anxious\n妈妈很担心我的身体。"
+    },
+    {
+     "id": "hsk3-00580",
+     "front": "蛋糕",
+     "back": "dàngāo\ncake\n今天我买了蛋糕。"
+    },
+    {
+     "id": "hsk3-00581",
+     "front": "当然",
+     "back": "dāngrán\nof course; certainly\n他当然会来参加比赛。"
+    },
+    {
+     "id": "hsk3-00582",
+     "front": "到处",
+     "back": "dàochù\neverywhere; all over\n春天到处都是花。"
+    },
+    {
+     "id": "hsk3-00583",
+     "front": "得",
+     "back": "dé\nto get; to obtain\n我在比赛中得了第一名。"
+    },
+    {
+     "id": "hsk3-00584",
+     "front": "得到",
+     "back": "dédào\nto get; to obtain\n他得到了这个工作。"
+    },
+    {
+     "id": "hsk3-00585",
+     "front": "得分",
+     "back": "défēn\nto score; score points\n我们的得分非常高。"
+    },
+    {
+     "id": "hsk3-00586",
+     "front": "的话",
+     "back": "dehuà\nif (conditional particle)\n如果下雨的话，我们在家看书。"
+    },
+    {
+     "id": "hsk3-00587",
+     "front": "得",
+     "back": "děi\nto have to; must\n我得马上出发了。"
+    },
+    {
+     "id": "hsk3-00588",
+     "front": "灯",
+     "back": "dēng\nlamp; light\n房间里的灯坏了。"
+    },
+    {
+     "id": "hsk3-00589",
+     "front": "地",
+     "back": "dì\nground; land; floor\n地上的水很脏。"
+    },
+    {
+     "id": "hsk3-00590",
+     "front": "地点",
+     "back": "dìdiǎn\nplace; location; site\n比赛的地点在学校。"
+    },
+    {
+     "id": "hsk3-00591",
+     "front": "地方",
+     "back": "dìfang\nplace; spot; space\n这是一个安静的地方。"
+    },
+    {
+     "id": "hsk3-00592",
+     "front": "地图",
+     "back": "dìtú\nmap\n我买了一张地图。"
+    },
+    {
+     "id": "hsk3-00593",
+     "front": "电",
+     "back": "diàn\nelectricity; to electrify\n手机没有电了。"
+    },
+    {
+     "id": "hsk3-00594",
+     "front": "电梯",
+     "back": "diàntī\nelevator; lift\n电梯坏了，我们走楼梯。"
+    },
+    {
+     "id": "hsk3-00595",
+     "front": "电子书",
+     "back": "diànzǐshū\ne-book\n我喜欢看电子书。"
+    },
+    {
+     "id": "hsk3-00596",
+     "front": "丢",
+     "back": "diū\nto lose; to throw away\n我在车上丢了他的书。"
+    },
+    {
+     "id": "hsk3-00597",
+     "front": "东",
+     "back": "dōng\neast\n太阳从东边出来。"
+    },
+    {
+     "id": "hsk3-00598",
+     "front": "东北",
+     "back": "dōngběi\nnortheast; the Northeast (of China)\n东北的冬天很冷。"
+    },
+    {
+     "id": "hsk3-00599",
+     "front": "东方",
+     "back": "dōngfāng\nthe east; the Orient\n太阳从东方出来。"
+    },
+    {
+     "id": "hsk3-00600",
+     "front": "东南",
+     "back": "dōngnán\nsoutheast\n学校在城市的东南。"
+    },
+    {
+     "id": "hsk3-00601",
+     "front": "冬天",
+     "back": "dōngtiān\nwinter\n冬天的天气很冷。"
+    },
+    {
+     "id": "hsk3-00602",
+     "front": "懂得",
+     "back": "dǒngde\nto understand; to know how\n他懂得照顾自己。"
+    },
+    {
+     "id": "hsk3-00603",
+     "front": "动物",
+     "back": "dòngwù\nanimal\n我最喜欢的动物是猫。"
+    },
+    {
+     "id": "hsk3-00604",
+     "front": "动物园",
+     "back": "dòngwùyuán\nzoo\n孩子们喜欢去动物园。"
+    },
+    {
+     "id": "hsk3-00605",
+     "front": "短",
+     "back": "duǎn\nshort; brief\n冬天白天很短。"
+    },
+    {
+     "id": "hsk3-00606",
+     "front": "短裤",
+     "back": "duǎnkù\nshorts\n夏天我喜欢穿短裤。"
+    },
+    {
+     "id": "hsk3-00607",
+     "front": "段",
+     "back": "duàn\nsection; segment; paragraph\n这段路非常好走。"
+    },
+    {
+     "id": "hsk3-00608",
+     "front": "锻炼",
+     "back": "duànliàn\nto exercise; to work out\n他每天锻炼一个小时。"
+    },
+    {
+     "id": "hsk3-00609",
+     "front": "对话",
+     "back": "duìhuà\ndialogue; to have a dialogue\n课文里有一段对话。"
+    },
+    {
+     "id": "hsk3-00610",
+     "front": "饿",
+     "back": "è\nhungry\n我饿了，想吃米饭。"
+    },
+    {
+     "id": "hsk3-00611",
+     "front": "而且",
+     "back": "érqiě\nmoreover; and also\n他聪明，而且很努力。"
+    },
+    {
+     "id": "hsk3-00612",
+     "front": "耳朵",
+     "back": "ěrduo\near\n他的耳朵有点儿疼。"
+    },
+    {
+     "id": "hsk3-00613",
+     "front": "耳机",
+     "back": "ěrjī\nearphones; headphones\n用耳机听音乐更好。"
+    },
+    {
+     "id": "hsk3-00614",
+     "front": "发",
+     "back": "fā\nto send; to issue; to grow\n请把照片发给我。"
+    },
+    {
+     "id": "hsk3-00615",
+     "front": "发烧",
+     "back": "fāshāo\nto have a fever; to run a temperature\n孩子发烧了，要去看医生。"
+    },
+    {
+     "id": "hsk3-00616",
+     "front": "发生",
+     "back": "fāshēng\nto happen; to occur\n路上发生了一点儿问题。"
+    },
+    {
+     "id": "hsk3-00617",
+     "front": "发现",
+     "back": "fāxiàn\nto find; to discover\n我发现了一个好地方。"
+    },
+    {
+     "id": "hsk3-00618",
+     "front": "发展",
+     "back": "fāzhǎn\nto develop; development\n这个城市发展很快。"
+    },
+    {
+     "id": "hsk3-00619",
+     "front": "方便",
+     "back": "fāngbiàn\nconvenient; handy\n这里买东西很方便。"
+    },
+    {
+     "id": "hsk3-00620",
+     "front": "方便面",
+     "back": "fāngbiànmiàn\ninstant noodles\n他中午吃了方便面。"
+    },
+    {
+     "id": "hsk3-00621",
+     "front": "方法",
+     "back": "fāngfǎ\nmethod; way\n这是一个好的学习方法。"
+    },
+    {
+     "id": "hsk3-00622",
+     "front": "方向",
+     "back": "fāngxiàng\ndirection; orientation\n往北走，方向是对的。"
+    },
+    {
+     "id": "hsk3-00623",
+     "front": "房子",
+     "back": "fángzi\nhouse; building\n这个房子有五个房间。"
+    },
+    {
+     "id": "hsk3-00624",
+     "front": "放",
+     "back": "fàng\nto put; to place; to release\n请把书放在桌子上。"
+    },
+    {
+     "id": "hsk3-00625",
+     "front": "放假",
+     "back": "fàngjià\nto have a vacation; to be on holiday\n下个星期学校放假。"
+    },
+    {
+     "id": "hsk3-00626",
+     "front": "放心",
+     "back": "fàngxīn\nto feel relieved; to set one's mind at rest\n他学习很好，我很放心。"
+    },
+    {
+     "id": "hsk3-00627",
+     "front": "放学",
+     "back": "fàngxué\nto finish classes for the day\n孩子们下午五点放学。"
+    },
+    {
+     "id": "hsk3-00628",
+     "front": "分开",
+     "back": "fēnkāi\nto separate; to part\n请把大的和小的分开。"
+    },
+    {
+     "id": "hsk3-00629",
+     "front": "风",
+     "back": "fēng\nwind\n今天的风真大。"
+    },
+    {
+     "id": "hsk3-00630",
+     "front": "封",
+     "back": "fēng\nmeasure for letters\n他收到了三封信。"
+    },
+    {
+     "id": "hsk3-00631",
+     "front": "夫妻",
+     "back": "fūqī\nhusband and wife; couple\n这对夫妻有两个孩子。"
+    },
+    {
+     "id": "hsk3-00632",
+     "front": "服务",
+     "back": "fúwù\nservice; to serve\n这家饭馆服务很好。"
+    },
+    {
+     "id": "hsk3-00633",
+     "front": "附近",
+     "back": "fùjìn\nnearby; neighborhood\n学校附近有很多商店。"
+    },
+    {
+     "id": "hsk3-00634",
+     "front": "复习",
+     "back": "fùxí\nto review; to revise\n考试前要好好复习。"
+    },
+    {
+     "id": "hsk3-00635",
+     "front": "该",
+     "back": "gāi\nshould; ought to; to deserve\n现在该去上课了。"
+    },
+    {
+     "id": "hsk3-00636",
+     "front": "干净",
+     "back": "gānjìng\nclean; tidy\n他的房间很干净。"
+    },
+    {
+     "id": "hsk3-00637",
+     "front": "感到",
+     "back": "gǎndào\nto feel; to sense\n我感到有点儿累。"
+    },
+    {
+     "id": "hsk3-00638",
+     "front": "感冒",
+     "back": "gǎnmào\nto catch a cold; cold (illness)\n他感冒了，今天不能上班。"
+    },
+    {
+     "id": "hsk3-00639",
+     "front": "感兴趣",
+     "back": "gǎn xìngqù\nto be interested (in)\n我对汉语很感兴趣。"
+    },
+    {
+     "id": "hsk3-00640",
+     "front": "干",
+     "back": "gàn\nto do; to work; to handle\n他在公司干了很多年。"
+    },
+    {
+     "id": "hsk3-00641",
+     "front": "刚",
+     "back": "gāng\njust; only a moment ago\n他刚去超市买东西。"
+    },
+    {
+     "id": "hsk3-00642",
+     "front": "刚才",
+     "back": "gāngcái\njust now; a moment ago\n刚才下雨了，现在晴了。"
+    },
+    {
+     "id": "hsk3-00643",
+     "front": "刚刚",
+     "back": "gānggāng\njust; a moment ago\n他刚刚打完电话。"
+    },
+    {
+     "id": "hsk3-00644",
+     "front": "高铁",
+     "back": "gāotiě\nhigh-speed rail\n我们坐高铁去上海。"
+    },
+    {
+     "id": "hsk3-00645",
+     "front": "根据",
+     "back": "gēnjù\naccording to; to base on\n根据天气，我们星期天出发。"
+    },
+    {
+     "id": "hsk3-00646",
+     "front": "更",
+     "back": "gèng\neven more; more\n今天的天气更冷了。"
+    },
+    {
+     "id": "hsk3-00647",
+     "front": "工作日",
+     "back": "gōngzuòrì\nworkday; weekday\n工作日我很忙。"
+    },
+    {
+     "id": "hsk3-00648",
+     "front": "公斤",
+     "back": "gōngjīn\nkilogram\n我买了两公斤苹果。"
+    },
+    {
+     "id": "hsk3-00649",
+     "front": "公园",
+     "back": "gōngyuán\npark\n星期天我们去公园看花。"
+    },
+    {
+     "id": "hsk3-00650",
+     "front": "故事",
+     "back": "gùshi\nstory; tale\n奶奶给我讲了一个故事。"
+    },
+    {
+     "id": "hsk3-00651",
+     "front": "刮",
+     "back": "guā\nto blow (of wind); to scrape; to shave\n外面刮着大风。"
+    },
+    {
+     "id": "hsk3-00652",
+     "front": "关",
+     "back": "guān\nto close; to shut off; to concern\n请关上教室的门。"
+    },
+    {
+     "id": "hsk3-00653",
+     "front": "关机",
+     "back": "guānjī\nto turn off (a device); to shut down\n上课的时候要关机。"
+    },
+    {
+     "id": "hsk3-00654",
+     "front": "关系",
+     "back": "guānxì\nrelationship; relation\n他们的关系很好。"
+    },
+    {
+     "id": "hsk3-00655",
+     "front": "关心",
+     "back": "guānxīn\nto care about; to be concerned with\n老师很关心学生。"
+    },
+    {
+     "id": "hsk3-00656",
+     "front": "关于",
+     "back": "guānyú\nabout; concerning; with regard to\n关于考试，我有几个问题。"
+    },
+    {
+     "id": "hsk3-00657",
+     "front": "关注",
+     "back": "guānzhù\nto pay close attention to; to follow\n大家都关注这个问题。"
+    },
+    {
+     "id": "hsk3-00658",
+     "front": "国家",
+     "back": "guójiā\ncountry; nation; state\n这是一个很大的国家。"
+    },
+    {
+     "id": "hsk3-00659",
+     "front": "过节",
+     "back": "guòjié\nto celebrate a festival\n过节的时候我们回家。"
+    },
+    {
+     "id": "hsk3-00660",
+     "front": "过去",
+     "back": "guòqù\nthe past\n过去的事就不要再想了。"
+    },
+    {
+     "id": "hsk3-00661",
+     "front": "海",
+     "back": "hǎi\nsea; ocean\n大海非常漂亮。"
+    },
+    {
+     "id": "hsk3-00662",
+     "front": "害怕",
+     "back": "hàipà\nto be afraid; to fear\n他有点儿害怕狗。"
+    },
+    {
+     "id": "hsk3-00663",
+     "front": "好多",
+     "back": "hǎoduō\nso many; a lot of\n超市里有好多水果。"
+    },
+    {
+     "id": "hsk3-00664",
+     "front": "好久",
+     "back": "hǎojiǔ\na long time; ages\n好久没有下雨了。"
+    },
+    {
+     "id": "hsk3-00665",
+     "front": "好像",
+     "back": "hǎoxiàng\nto seem; as if; like\n他好像不太高兴。"
+    },
+    {
+     "id": "hsk3-00666",
+     "front": "号码",
+     "back": "hàomǎ\nnumber (phone, room, etc.)\n你的电话号码是多少？"
+    },
+    {
+     "id": "hsk3-00667",
+     "front": "合适",
+     "back": "héshì\nsuitable; appropriate; to fit\n这件衣服很合适。"
+    },
+    {
+     "id": "hsk3-00668",
+     "front": "河",
+     "back": "hé\nriver\n这条河很干净。"
+    },
+    {
+     "id": "hsk3-00669",
+     "front": "黑板",
+     "back": "hēibǎn\nblackboard\n老师在黑板上写字。"
+    },
+    {
+     "id": "hsk3-00670",
+     "front": "红绿灯",
+     "back": "hóng-lǜdēng\ntraffic light\n路口有一个红绿灯。"
+    },
+    {
+     "id": "hsk3-00671",
+     "front": "后来",
+     "back": "hòulái\nlater; afterwards\n后来他去了中国学习。"
+    },
+    {
+     "id": "hsk3-00672",
+     "front": "后年",
+     "back": "hòunián\nthe year after next\n后年我要去中国留学。"
+    },
+    {
+     "id": "hsk3-00673",
+     "front": "后天",
+     "back": "hòutiān\nthe day after tomorrow\n后天我们去看电影。"
+    },
+    {
+     "id": "hsk3-00674",
+     "front": "护照",
+     "back": "hùzhào\npassport\n出国要带护照。"
+    },
+    {
+     "id": "hsk3-00675",
+     "front": "花园",
+     "back": "huāyuán\ngarden\n我家有一个小花园。"
+    },
+    {
+     "id": "hsk3-00676",
+     "front": "画家",
+     "back": "huàjiā\npainter; artist\n他妈妈是画家。"
+    },
+    {
+     "id": "hsk3-00677",
+     "front": "欢迎",
+     "back": "huānyíng\nto welcome; welcome\n欢迎来我们家做客。"
+    },
+    {
+     "id": "hsk3-00678",
+     "front": "还",
+     "back": "huán\nto give back; to return\n我明天把书还给你。"
+    },
+    {
+     "id": "hsk3-00679",
+     "front": "环境",
+     "back": "huánjìng\nenvironment; surroundings\n这里的环境很安静。"
+    },
+    {
+     "id": "hsk3-00680",
+     "front": "换",
+     "back": "huàn\nto exchange; to change; to switch\n我们换一个地方吃饭吧。"
+    },
+    {
+     "id": "hsk3-00681",
+     "front": "黄色",
+     "back": "huángsè\nyellow (color)\n他买了一辆黄色的汽车。"
+    },
+    {
+     "id": "hsk3-00682",
+     "front": "回答",
+     "back": "huídá\nto answer; reply\n他回答了老师的问题。"
+    },
+    {
+     "id": "hsk3-00683",
+     "front": "会",
+     "back": "huì\nmeeting; gathering; association\n明天下午有一个班会。"
+    },
+    {
+     "id": "hsk3-00684",
+     "front": "会议",
+     "back": "huìyì\nmeeting; conference\n今天下午有两个会议。"
+    },
+    {
+     "id": "hsk3-00685",
+     "front": "或",
+     "back": "huò\nor; perhaps\n你喝咖啡或茶都可以。"
+    },
+    {
+     "id": "hsk3-00686",
+     "front": "或者",
+     "back": "huòzhě\nor; perhaps\n我们星期天或者星期日去公园。"
+    },
+    {
+     "id": "hsk3-00687",
+     "front": "几乎",
+     "back": "jīhū\nalmost; nearly\n我几乎每天去图书馆。"
+    },
+    {
+     "id": "hsk3-00688",
+     "front": "机会",
+     "back": "jīhuì\nopportunity; chance\n这是一个好机会。"
+    },
+    {
+     "id": "hsk3-00689",
+     "front": "鸡",
+     "back": "jī\nchicken (bird); fowl\n奶奶养了十只鸡。"
+    },
+    {
+     "id": "hsk3-00690",
+     "front": "极",
+     "back": "jí\nextremely; to the utmost\n孩子们开心极了。"
+    },
+    {
+     "id": "hsk3-00691",
+     "front": "急",
+     "back": "jí\nanxious; worried; urgent; impatient\n你急什么，慢慢说。"
+    },
+    {
+     "id": "hsk3-00692",
+     "front": "记",
+     "back": "jì\nto remember; to note down; to record\n请把电话号码记下来。"
+    },
+    {
+     "id": "hsk3-00693",
+     "front": "季",
+     "back": "jì\nseason; quarter\n一年有四个季。"
+    },
+    {
+     "id": "hsk3-00694",
+     "front": "季节",
+     "back": "jìjié\nseason\n春天是我最喜欢的季节。"
+    },
+    {
+     "id": "hsk3-00695",
+     "front": "加",
+     "back": "jiā\nto add; plus; to increase\n请在茶里加一点儿糖。"
+    },
+    {
+     "id": "hsk3-00696",
+     "front": "假期",
+     "back": "jiàqī\nvacation; holiday period\n假期我想去旅游。"
+    },
+    {
+     "id": "hsk3-00697",
+     "front": "坚持",
+     "back": "jiānchí\nto persist; to insist on; to hold on\n他坚持每天锻炼。"
+    },
+    {
+     "id": "hsk3-00698",
+     "front": "检查",
+     "back": "jiǎnchá\nto examine; to check; inspection\n医生给我检查身体。"
+    },
+    {
+     "id": "hsk3-00699",
+     "front": "检票",
+     "back": "jiǎnpiào\nto check tickets\n火车开前要检票。"
+    },
+    {
+     "id": "hsk3-00700",
+     "front": "简单",
+     "back": "jiǎndān\nsimple; easy; brief\n这个问题很简单。"
+    },
+    {
+     "id": "hsk3-00701",
+     "front": "见面",
+     "back": "jiànmiàn\nto meet; to see each other\n我们下午三点在车站见面。"
+    },
+    {
+     "id": "hsk3-00702",
+     "front": "健康",
+     "back": "jiànkāng\nhealthy; health\n多运动对身体健康很好。"
+    },
+    {
+     "id": "hsk3-00703",
+     "front": "讲",
+     "back": "jiǎng\nto speak; to explain; to tell\n老师给我们讲了一个故事。"
+    },
+    {
+     "id": "hsk3-00704",
+     "front": "角",
+     "back": "jiǎo\njiao (unit of money, 1/10 yuan); corner\n这个苹果三块钱五角。"
+    },
+    {
+     "id": "hsk3-00705",
+     "front": "脚",
+     "back": "jiǎo\nfoot\n他跑步的时候脚很疼。"
+    },
+    {
+     "id": "hsk3-00706",
+     "front": "接",
+     "back": "jiē\nto receive; to pick up; to connect\n我去车站接你。"
+    },
+    {
+     "id": "hsk3-00707",
+     "front": "街",
+     "back": "jiē\nstreet\n这条街上有很多商店。"
+    },
+    {
+     "id": "hsk3-00708",
+     "front": "节",
+     "back": "jié\nmeasure for class periods; festival; section\n今天有三节汉语课。"
+    },
+    {
+     "id": "hsk3-00709",
+     "front": "节目",
+     "back": "jiémù\nprogram (TV, radio); show; performance item\n晚会上有很多节目。"
+    },
+    {
+     "id": "hsk3-00710",
+     "front": "节日",
+     "back": "jiérì\nfestival; holiday\n中国人很喜欢这个节日。"
+    },
+    {
+     "id": "hsk3-00711",
+     "front": "结婚",
+     "back": "jiéhūn\nto marry; to get married\n他们明年打算结婚。"
+    },
+    {
+     "id": "hsk3-00712",
+     "front": "结束",
+     "back": "jiéshù\nto end; to finish; conclusion\n考试下午四点结束。"
+    },
+    {
+     "id": "hsk3-00713",
+     "front": "姐妹",
+     "back": "jiěmèi\nsisters\n我的姐妹都在这个学校上学。"
+    },
+    {
+     "id": "hsk3-00714",
+     "front": "解决",
+     "back": "jiějué\nto solve; to resolve; to settle\n我们一起想办法解决问题。"
+    },
+    {
+     "id": "hsk3-00715",
+     "front": "借",
+     "back": "jiè\nto borrow; to lend\n我可以借你的手机吗？"
+    },
+    {
+     "id": "hsk3-00716",
+     "front": "斤",
+     "back": "jīn\njin (unit of weight, 500 g)\n我买了两斤苹果。"
+    },
+    {
+     "id": "hsk3-00717",
+     "front": "经过",
+     "back": "jīngguò\nto pass by; to go through; process\n去学校要经过超市。"
+    },
+    {
+     "id": "hsk3-00718",
+     "front": "经理",
+     "back": "jīnglǐ\nmanager\n经理今天下午开会。"
+    },
+    {
+     "id": "hsk3-00719",
+     "front": "久",
+     "back": "jiǔ\nlong (in time)\n你等了很久吧？"
+    },
+    {
+     "id": "hsk3-00720",
+     "front": "酒",
+     "back": "jiǔ\nwine; liquor; alcohol\n妈妈和爸爸都不喝酒。"
+    },
+    {
+     "id": "hsk3-00721",
+     "front": "旧",
+     "back": "jiù\nold (not new); used; worn\n这件衣服太旧了。"
+    },
+    {
+     "id": "hsk3-00722",
+     "front": "句",
+     "back": "jù\nmeasure for sentences\n请你用汉语说三个句子。"
+    },
+    {
+     "id": "hsk3-00723",
+     "front": "句子",
+     "back": "jùzi\nsentence\n这个句子有点儿难。"
+    },
+    {
+     "id": "hsk3-00724",
+     "front": "决定",
+     "back": "juédìng\nto decide; decision\n我们决定明天去公园。"
+    },
+    {
+     "id": "hsk3-00725",
+     "front": "卡",
+     "back": "kǎ\ncard (bank, ID, etc.); to be stuck\n请把银行卡放好。"
+    },
+    {
+     "id": "hsk3-00726",
+     "front": "开花",
+     "back": "kāihuā\nto blossom; to flower\n这种花春天开花。"
+    },
+    {
+     "id": "hsk3-00727",
+     "front": "开会",
+     "back": "kāihuì\nto hold a meeting; to attend a meeting\n经理们在开会。"
+    },
+    {
+     "id": "hsk3-00728",
+     "front": "开机",
+     "back": "kāijī\nto turn on (a device); to boot up\n电脑开机很慢。"
+    },
+    {
+     "id": "hsk3-00729",
+     "front": "开心",
+     "back": "kāixīn\nhappy; in a good mood\n今天孩子们玩得很开心。"
+    },
+    {
+     "id": "hsk3-00730",
+     "front": "看来",
+     "back": "kànlái\nit seems; it looks as if\n看来今天不会下雨。"
+    },
+    {
+     "id": "hsk3-00731",
+     "front": "可",
+     "back": "kě\nbut; yet; used for emphasis\n今天可真热啊！"
+    },
+    {
+     "id": "hsk3-00732",
+     "front": "可爱",
+     "back": "kě’ài\nlovely; cute; lovable\n这只小猫非常可爱。"
+    },
+    {
+     "id": "hsk3-00733",
+     "front": "可是",
+     "back": "kěshì\nbut; however\n我很想去，可是没有时间。"
+    },
+    {
+     "id": "hsk3-00734",
+     "front": "渴",
+     "back": "kě\nthirsty\n我渴了，想喝水。"
+    },
+    {
+     "id": "hsk3-00735",
+     "front": "刻",
+     "back": "kè\nquarter (of an hour)\n现在三点一刻。"
+    },
+    {
+     "id": "hsk3-00736",
+     "front": "客人",
+     "back": "kèrén\nguest; visitor\n今天家里来了客人。"
+    },
+    {
+     "id": "hsk3-00737",
+     "front": "课本",
+     "back": "kèběn\ntextbook\n请把课本打开。"
+    },
+    {
+     "id": "hsk3-00738",
+     "front": "课文",
+     "back": "kèwén\ntext (in a textbook); lesson text\n今天的课文有点儿长。"
+    },
+    {
+     "id": "hsk3-00739",
+     "front": "空调",
+     "back": "kōngtiáo\nair conditioning\n房间里很热，请开空调。"
+    },
+    {
+     "id": "hsk3-00740",
+     "front": "哭",
+     "back": "kū\nto cry; to weep\n小妹妹哭了，想妈妈。"
+    },
+    {
+     "id": "hsk3-00741",
+     "front": "筷子",
+     "back": "kuàizi\nchopsticks\n吃米饭要用筷子。"
+    },
+    {
+     "id": "hsk3-00742",
+     "front": "矿泉水",
+     "back": "kuàngquánshuǐ\nmineral water\n请给我矿泉水。"
+    },
+    {
+     "id": "hsk3-00743",
+     "front": "来自",
+     "back": "láizì\nto come from; to be from\n很多留学生来自外国。"
+    },
+    {
+     "id": "hsk3-00744",
+     "front": "蓝",
+     "back": "lán\nblue\n大海是很蓝的。"
+    },
+    {
+     "id": "hsk3-00745",
+     "front": "老",
+     "back": "lǎo\nold; very; always\n这只狗老了，跑不快了。"
+    },
+    {
+     "id": "hsk3-00746",
+     "front": "老人",
+     "back": "lǎorén\nold people; the elderly\n公园里有很多老人。"
+    },
+    {
+     "id": "hsk3-00747",
+     "front": "离开",
+     "back": "líkāi\nto leave; to depart from\n他离开家去中国留学。"
+    },
+    {
+     "id": "hsk3-00748",
+     "front": "礼物",
+     "back": "lǐwù\ngift; present\n这是妈妈送给我的礼物。"
+    },
+    {
+     "id": "hsk3-00749",
+     "front": "历史",
+     "back": "lìshǐ\nhistory\n我喜欢历史课。"
+    },
+    {
+     "id": "hsk3-00750",
+     "front": "脸",
+     "back": "liǎn\nface\n他的脸很干净。"
+    },
+    {
+     "id": "hsk3-00751",
+     "front": "练",
+     "back": "liàn\nto practice; to train\n我每天练汉字。"
+    },
+    {
+     "id": "hsk3-00752",
+     "front": "练习",
+     "back": "liànxí\nto practice; exercise (noun)\n多做练习对你的学习有帮助。"
+    },
+    {
+     "id": "hsk3-00753",
+     "front": "凉快",
+     "back": "liángkuai\ncool (of weather); pleasantly cool\n秋天天气很凉快。"
+    },
+    {
+     "id": "hsk3-00754",
+     "front": "辆",
+     "back": "liàng\nmeasure for vehicles\n门口有三辆车。"
+    },
+    {
+     "id": "hsk3-00755",
+     "front": "聊",
+     "back": "liáo\nto chat\n我们在网上聊了半天。"
+    },
+    {
+     "id": "hsk3-00756",
+     "front": "聊天儿",
+     "back": "liáotiānr\nto chat; to have a chat\n我喜欢和朋友聊天儿。"
+    },
+    {
+     "id": "hsk3-00757",
+     "front": "了解",
+     "back": "liǎojiě\nto understand; to know well; to find out\n我想多了解中国文化。"
+    },
+    {
+     "id": "hsk3-00758",
+     "front": "邻居",
+     "back": "línjū\nneighbor\n我的邻居很热情。"
+    },
+    {
+     "id": "hsk3-00759",
+     "front": "留学",
+     "back": "liúxué\nto study abroad\n他想出国留学。"
+    },
+    {
+     "id": "hsk3-00760",
+     "front": "留学生",
+     "back": "liúxuéshēng\ninternational student; student studying abroad\n学校里有很多留学生。"
+    },
+    {
+     "id": "hsk3-00761",
+     "front": "楼梯",
+     "back": "lóutī\nstairs; staircase\n电梯坏了，我们走楼梯。"
+    },
+    {
+     "id": "hsk3-00762",
+     "front": "路边",
+     "back": "lùbiān\nroadside; by the road\n路边有很多树。"
+    },
+    {
+     "id": "hsk3-00763",
+     "front": "路口",
+     "back": "lùkǒu\ncrossroads; intersection\n在第二个路口向左走。"
+    },
+    {
+     "id": "hsk3-00764",
+     "front": "马",
+     "back": "mǎ\nhorse\n马跑得非常快。"
+    },
+    {
+     "id": "hsk3-00765",
+     "front": "马路",
+     "back": "mǎlù\nroad; street\n过马路的时候要小心。"
+    },
+    {
+     "id": "hsk3-00766",
+     "front": "马上",
+     "back": "mǎshàng\nat once; immediately\n请马上来我的办公室。"
+    },
+    {
+     "id": "hsk3-00767",
+     "front": "满意",
+     "back": "mǎnyì\nsatisfied; pleased\n爸爸对我的成绩很满意。"
+    },
+    {
+     "id": "hsk3-00768",
+     "front": "毛",
+     "back": "máo\nmao (unit of money, 1/10 yuan); 10 cents\n这个本子五块钱零一毛。"
+    },
+    {
+     "id": "hsk3-00769",
+     "front": "米",
+     "back": "mǐ\nmeter (unit of length); rice (husked)\n这个房间有五米长。"
+    },
+    {
+     "id": "hsk3-00770",
+     "front": "面前",
+     "back": "miànqián\nin front of; before\n他面前放着两个杯子。"
+    },
+    {
+     "id": "hsk3-00771",
+     "front": "名单",
+     "back": "míngdān\nname list; roster\n名单上有十个学生。"
+    },
+    {
+     "id": "hsk3-00772",
+     "front": "名人",
+     "back": "míngrén\nfamous person; celebrity\n他是有名的画家，也是个名人。"
+    },
+    {
+     "id": "hsk3-00773",
+     "front": "明白",
+     "back": "míngbai\nto understand; clear; plain\n你的意思我明白了。"
+    },
+    {
+     "id": "hsk3-00774",
+     "front": "男人",
+     "back": "nánrén\nman\n那个男人是我的哥哥。"
+    },
+    {
+     "id": "hsk3-00775",
+     "front": "男生",
+     "back": "nánshēng\nmale student; schoolboy\n我们班有十五个男生。"
+    },
+    {
+     "id": "hsk3-00776",
+     "front": "南",
+     "back": "nán\nsouth\n学校南边有一个花园。"
+    },
+    {
+     "id": "hsk3-00777",
+     "front": "南方",
+     "back": "nánfāng\nthe south; southern part\n南方的冬天不太冷。"
+    },
+    {
+     "id": "hsk3-00778",
+     "front": "难",
+     "back": "nán\ndifficult; hard; not easy\n这个考试真难。"
+    },
+    {
+     "id": "hsk3-00779",
+     "front": "难过",
+     "back": "nánguò\nsad; feeling bad; to have a hard time\n听到这个事，他很难过。"
+    },
+    {
+     "id": "hsk3-00780",
+     "front": "难看",
+     "back": "nánkàn\nugly; hard to look at; dull (of a performance)\n这个电影真难看。"
+    },
+    {
+     "id": "hsk3-00781",
+     "front": "难题",
+     "back": "nántí\ndifficult problem; tough question\n这个难题我想了半天。"
+    },
+    {
+     "id": "hsk3-00782",
+     "front": "难听",
+     "back": "nántīng\nunpleasant to hear; grating\n他唱的歌真难听。"
+    },
+    {
+     "id": "hsk3-00783",
+     "front": "年级",
+     "back": "niánjí\ngrade; year (in school)\n他在学校上三年级。"
+    },
+    {
+     "id": "hsk3-00784",
+     "front": "年轻",
+     "back": "niánqīng\nyoung\n我们的老师很年轻。"
+    },
+    {
+     "id": "hsk3-00785",
+     "front": "牛",
+     "back": "niú\ncattle; ox; cow\n山上有几头牛。"
+    },
+    {
+     "id": "hsk3-00786",
+     "front": "努力",
+     "back": "nǔlì\nto work hard; to make an effort; hardworking\n你要努力学习汉语。"
+    },
+    {
+     "id": "hsk3-00787",
+     "front": "女人",
+     "back": "nǚrén\nwoman\n那个女人是我的姐姐。"
+    },
+    {
+     "id": "hsk3-00788",
+     "front": "女生",
+     "back": "nǚshēng\ngirl student; schoolgirl\n我们班有二十个女生。"
+    },
+    {
+     "id": "hsk3-00789",
+     "front": "爬",
+     "back": "pá\nto climb; to crawl\n孩子们喜欢爬山。"
+    },
+    {
+     "id": "hsk3-00790",
+     "front": "怕",
+     "back": "pà\nto fear; to be afraid of\n他有点儿怕狗。"
+    },
+    {
+     "id": "hsk3-00791",
+     "front": "拍照",
+     "back": "pāizhào\nto take photos; to take a picture\n我们在公园里拍照。"
+    },
+    {
+     "id": "hsk3-00792",
+     "front": "盘子",
+     "back": "pánzi\nplate; dish\n盘子里有两个苹果。"
+    },
+    {
+     "id": "hsk3-00793",
+     "front": "胖",
+     "back": "pàng\nfat; plump\n这只猫越来越胖了。"
+    },
+    {
+     "id": "hsk3-00794",
+     "front": "啤酒",
+     "back": "píjiǔ\nbeer\n夏天喝冰啤酒很舒服。"
+    },
+    {
+     "id": "hsk3-00795",
+     "front": "平时",
+     "back": "píngshí\nusually; ordinarily; at ordinary times\n他平时早上六点起床。"
+    },
+    {
+     "id": "hsk3-00796",
+     "front": "瓶子",
+     "back": "píngzi\nbottle\n瓶子里有一点儿牛奶。"
+    },
+    {
+     "id": "hsk3-00797",
+     "front": "其实",
+     "back": "qíshí\nactually; in fact\n其实这个问题很简单。"
+    },
+    {
+     "id": "hsk3-00798",
+     "front": "其他",
+     "back": "qítā\nother; the rest\n其他学生都去公园了。"
+    },
+    {
+     "id": "hsk3-00799",
+     "front": "奇怪",
+     "back": "qíguài\nstrange; odd; surprising\n他今天有点儿奇怪。"
+    },
+    {
+     "id": "hsk3-00800",
+     "front": "骑",
+     "back": "qí\nto ride (a bike, horse, etc.)\n我骑自行车去上学。"
+    },
+    {
+     "id": "hsk3-00801",
+     "front": "起",
+     "back": "qǐ\nto rise; to start; up\n他六点起，七点出发。"
+    },
+    {
+     "id": "hsk3-00802",
+     "front": "起飞",
+     "back": "qǐfēi\n(of a plane) to take off\n飞机十点起飞。"
+    },
+    {
+     "id": "hsk3-00803",
+     "front": "汽车",
+     "back": "qìchē\ncar; automobile\n爸爸开汽车去上班。"
+    },
+    {
+     "id": "hsk3-00804",
+     "front": "铅笔",
+     "back": "qiānbǐ\npencil\n我的铅笔不见了。"
+    },
+    {
+     "id": "hsk3-00805",
+     "front": "前年",
+     "back": "qiánnián\nthe year before last\n前年来过一个客人。"
+    },
+    {
+     "id": "hsk3-00806",
+     "front": "前天",
+     "back": "qiántiān\nthe day before yesterday\n前天我们去了动物园。"
+    },
+    {
+     "id": "hsk3-00807",
+     "front": "清楚",
+     "back": "qīngchu\nclear; distinct; to understand clearly\n老师说得非常清楚。"
+    },
+    {
+     "id": "hsk3-00808",
+     "front": "请假",
+     "back": "qǐngjià\nto ask for leave\n他生病了，向老师请假。"
+    },
+    {
+     "id": "hsk3-00809",
+     "front": "请客",
+     "back": "qǐngkè\nto treat somebody; to stand a treat\n今天我请客吃饭。"
+    },
+    {
+     "id": "hsk3-00810",
+     "front": "秋天",
+     "back": "qiūtiān\nautumn; fall\n秋天的天气不冷不热。"
+    },
+    {
+     "id": "hsk3-00811",
+     "front": "球场",
+     "back": "qiúchǎng\nball court; sports ground\n学校有一个大球场。"
+    },
+    {
+     "id": "hsk3-00812",
+     "front": "裙子",
+     "back": "qúnzi\nskirt; dress\n她今天穿了裙子。"
+    },
+    {
+     "id": "hsk3-00813",
+     "front": "然后",
+     "back": "ránhòu\nthen; after that\n先吃饭，然后写作业。"
+    },
+    {
+     "id": "hsk3-00814",
+     "front": "热情",
+     "back": "rèqíng\nwarm; enthusiastic; hospitable\n这里的人非常热情。"
+    },
+    {
+     "id": "hsk3-00815",
+     "front": "认得",
+     "back": "rènde\nto recognize; to know (somebody)\n你认得那个老人吗？"
+    },
+    {
+     "id": "hsk3-00816",
+     "front": "认为",
+     "back": "rènwéi\nto think; to consider; to hold the view\n我认为他的话是对的。"
+    },
+    {
+     "id": "hsk3-00817",
+     "front": "认真",
+     "back": "rènzhēn\nconscientious; serious; earnest\n他上课很认真。"
+    },
+    {
+     "id": "hsk3-00818",
+     "front": "容易",
+     "back": "róngyì\neasy; likely\n这个考试很容易。"
+    },
+    {
+     "id": "hsk3-00819",
+     "front": "如果",
+     "back": "rúguǒ\nif; in case\n如果下雨，我们就不上山了。"
+    },
+    {
+     "id": "hsk3-00820",
+     "front": "伞",
+     "back": "sǎn\numbrella\n今天下雨，带上伞。"
+    },
+    {
+     "id": "hsk3-00821",
+     "front": "扫",
+     "back": "sǎo\nto sweep; to clean\n请帮我扫一下房间。"
+    },
+    {
+     "id": "hsk3-00822",
+     "front": "沙发",
+     "back": "shāfā\nsofa\n沙发上放着他的衣服。"
+    },
+    {
+     "id": "hsk3-00823",
+     "front": "山",
+     "back": "shān\nmountain; hill\n我们爬了两个小时山。"
+    },
+    {
+     "id": "hsk3-00824",
+     "front": "上衣",
+     "back": "shàngyī\ntop (garment); jacket; upper outer garment\n这件上衣很合适。"
+    },
+    {
+     "id": "hsk3-00825",
+     "front": "勺子",
+     "back": "sháozi\nspoon; ladle\n喝牛奶要用勺子。"
+    },
+    {
+     "id": "hsk3-00826",
+     "front": "身边",
+     "back": "shēnbiān\nat one's side; nearby\n他身边总是有很多朋友。"
+    },
+    {
+     "id": "hsk3-00827",
+     "front": "身高",
+     "back": "shēngāo\nheight (of a person); stature\n他的身高一米八。"
+    },
+    {
+     "id": "hsk3-00828",
+     "front": "生活",
+     "back": "shēnghuó\nlife; to live\n他在小城市生活了十年。"
+    },
+    {
+     "id": "hsk3-00829",
+     "front": "生气",
+     "back": "shēngqì\nto get angry; to take offense\n请别生气，我错了。"
+    },
+    {
+     "id": "hsk3-00830",
+     "front": "声",
+     "back": "shēng\nsound; voice; measure for sounds\n他大叫了一声。"
+    },
+    {
+     "id": "hsk3-00831",
+     "front": "声音",
+     "back": "shēngyīn\nsound; voice\n外面的声音太大了。"
+    },
+    {
+     "id": "hsk3-00832",
+     "front": "世界",
+     "back": "shìjiè\nworld\n世界上有很多不同的语言。"
+    },
+    {
+     "id": "hsk3-00833",
+     "front": "市",
+     "back": "shì\nmunicipality; city\n这个市有一百万人。"
+    },
+    {
+     "id": "hsk3-00834",
+     "front": "试",
+     "back": "shì\nto try; to test\n请试这个新菜。"
+    },
+    {
+     "id": "hsk3-00835",
+     "front": "室",
+     "back": "shì\nroom; suffix for rooms/offices\n办公室里很安静。"
+    },
+    {
+     "id": "hsk3-00836",
+     "front": "收",
+     "back": "shōu\nto receive; to accept; to collect\n我把衣服收进箱子里。"
+    },
+    {
+     "id": "hsk3-00837",
+     "front": "收到",
+     "back": "shōudào\nto receive; to get\n我收到了妈妈的信。"
+    },
+    {
+     "id": "hsk3-00838",
+     "front": "受",
+     "back": "shòu\nto receive; to suffer; to bear\n我受不了这个声音。"
+    },
+    {
+     "id": "hsk3-00839",
+     "front": "受到",
+     "back": "shòudào\nto receive; to suffer\n他的努力受到大家的欢迎。"
+    },
+    {
+     "id": "hsk3-00840",
+     "front": "瘦",
+     "back": "shòu\nthin; slim; to lose weight\n他最近瘦了很多。"
+    },
+    {
+     "id": "hsk3-00841",
+     "front": "叔叔",
+     "back": "shūshu\nuncle (younger than one's father)\n叔叔会开汽车。"
+    },
+    {
+     "id": "hsk3-00842",
+     "front": "树",
+     "back": "shù\ntree\n学校的树很多。"
+    },
+    {
+     "id": "hsk3-00843",
+     "front": "数学",
+     "back": "shùxué\nmathematics; math\n数学考试很难。"
+    },
+    {
+     "id": "hsk3-00844",
+     "front": "刷",
+     "back": "shuā\nto brush; to swipe (a card); to paint\n请用银行卡刷一下。"
+    },
+    {
+     "id": "hsk3-00845",
+     "front": "双",
+     "back": "shuāng\npair (measure); double\n我买了两双新鞋。"
+    },
+    {
+     "id": "hsk3-00846",
+     "front": "水平",
+     "back": "shuǐpíng\nlevel; standard\n他的汉语水平很高。"
+    },
+    {
+     "id": "hsk3-00847",
+     "front": "司机",
+     "back": "sījī\ndriver\n司机把车开得很快。"
+    },
+    {
+     "id": "hsk3-00848",
+     "front": "四季",
+     "back": "sìjì\nthe four seasons\n这里四季都下雨。"
+    },
+    {
+     "id": "hsk3-00849",
+     "front": "太阳",
+     "back": "tàiyáng\nsun\n今天的太阳真好。"
+    },
+    {
+     "id": "hsk3-00850",
+     "front": "糖",
+     "back": "táng\nsugar; sweets; candy\n茶里不要放糖。"
+    },
+    {
+     "id": "hsk3-00851",
+     "front": "特别",
+     "back": "tèbié\nspecial; particular; especially\n今天的菜特别好吃。"
+    },
+    {
+     "id": "hsk3-00852",
+     "front": "提高",
+     "back": "tígāo\nto raise; to improve; to increase\n多看书能提高汉语水平。"
+    },
+    {
+     "id": "hsk3-00853",
+     "front": "体育",
+     "back": "tǐyù\nphysical education; sports\n我们学校有体育课。"
+    },
+    {
+     "id": "hsk3-00854",
+     "front": "体育馆",
+     "back": "tǐyùguǎn\ngymnasium; stadium\n体育馆里有很多人。"
+    },
+    {
+     "id": "hsk3-00855",
+     "front": "甜",
+     "back": "tián\nsweet\n这个西瓜非常甜。"
+    },
+    {
+     "id": "hsk3-00856",
+     "front": "跳",
+     "back": "tiào\nto jump; to leap; to skip\n孩子们高兴地跳了起来。"
+    },
+    {
+     "id": "hsk3-00857",
+     "front": "听说",
+     "back": "tīngshuō\nto hear (that); it is said\n听说他要去中国留学。"
+    },
+    {
+     "id": "hsk3-00858",
+     "front": "挺",
+     "back": "tǐng\nquite; rather; fairly\n今天的天气挺热。"
+    },
+    {
+     "id": "hsk3-00859",
+     "front": "同事",
+     "back": "tóngshì\ncolleague; workmate\n我和同事一起去吃午饭。"
+    },
+    {
+     "id": "hsk3-00860",
+     "front": "同意",
+     "back": "tóngyì\nto agree; to consent; approval\n我同意和他一起去。"
+    },
+    {
+     "id": "hsk3-00861",
+     "front": "头发",
+     "back": "tóufa\nhair (on the head)\n她的头发很长。"
+    },
+    {
+     "id": "hsk3-00862",
+     "front": "突然",
+     "back": "tūrán\nsudden; suddenly\n天突然下雨了。"
+    },
+    {
+     "id": "hsk3-00863",
+     "front": "图书馆",
+     "back": "túshūguǎn\nlibrary\n图书馆里有很多人看书。"
+    },
+    {
+     "id": "hsk3-00864",
+     "front": "腿",
+     "back": "tuǐ\nleg\n他跑步的时候腿很疼。"
+    },
+    {
+     "id": "hsk3-00865",
+     "front": "外地",
+     "back": "wàidì\nother parts of the country; another place\n他来自外地，在这上大学。"
+    },
+    {
+     "id": "hsk3-00866",
+     "front": "外卖",
+     "back": "wàimài\nfood delivery; takeout; to order takeout\n中午我们点外卖。"
+    },
+    {
+     "id": "hsk3-00867",
+     "front": "外语",
+     "back": "wàiyǔ\nforeign language\n他在学校学两门外语。"
+    },
+    {
+     "id": "hsk3-00868",
+     "front": "完成",
+     "back": "wánchéng\nto complete; to accomplish; to finish\n我们必须完成这个工作。"
+    },
+    {
+     "id": "hsk3-00869",
+     "front": "晚点",
+     "back": "wǎndiǎn\nto be late; to be delayed (of a train, etc.)\n火车晚点了半个小时。"
+    },
+    {
+     "id": "hsk3-00870",
+     "front": "晚会",
+     "back": "wǎnhuì\nevening party; evening get-together\n学校的晚会在星期五。"
+    },
+    {
+     "id": "hsk3-00871",
+     "front": "碗",
+     "back": "wǎn\nbowl\n桌子上放着三个碗。"
+    },
+    {
+     "id": "hsk3-00872",
+     "front": "网球",
+     "back": "wǎngqiú\ntennis\n我喜欢打网球。"
+    },
+    {
+     "id": "hsk3-00873",
+     "front": "网站",
+     "back": "wǎngzhàn\nwebsite\n我在这个网站买书。"
+    },
+    {
+     "id": "hsk3-00874",
+     "front": "忘记",
+     "back": "wàngjì\nto forget\n我忘记带伞了。"
+    },
+    {
+     "id": "hsk3-00875",
+     "front": "卫生间",
+     "back": "wèishēngjiān\nbathroom; toilet\n卫生间在这个房间旁边。"
+    },
+    {
+     "id": "hsk3-00876",
+     "front": "为",
+     "back": "wèi\nfor; for the sake of\n大家都为你高兴。"
+    },
+    {
+     "id": "hsk3-00877",
+     "front": "为了",
+     "back": "wèile\nin order to; for the sake of\n为了考试，我天天复习。"
+    },
+    {
+     "id": "hsk3-00878",
+     "front": "文化",
+     "back": "wénhuà\nculture; cultural\n我对中国文化很感兴趣。"
+    },
+    {
+     "id": "hsk3-00879",
+     "front": "屋子",
+     "back": "wūzi\nroom; house\n这个屋子很安静。"
+    },
+    {
+     "id": "hsk3-00880",
+     "front": "西",
+     "back": "xī\nwest\n太阳从西边下去了。"
+    },
+    {
+     "id": "hsk3-00881",
+     "front": "西北",
+     "back": "xīběi\nnorthwest\n这个国家在中国的西北。"
+    },
+    {
+     "id": "hsk3-00882",
+     "front": "西方",
+     "back": "xīfāng\nthe west; the Occident\n西方的文化很有意思。"
+    },
+    {
+     "id": "hsk3-00883",
+     "front": "西瓜",
+     "back": "xīguā\nwatermelon\n夏天吃西瓜很舒服。"
+    },
+    {
+     "id": "hsk3-00884",
+     "front": "西南",
+     "back": "xīnán\nsouthwest\n这个城市在国家的西南。"
+    },
+    {
+     "id": "hsk3-00885",
+     "front": "习惯",
+     "back": "xíguàn\nto be used to; habit; custom\n我习惯了早上跑步。"
+    },
+    {
+     "id": "hsk3-00886",
+     "front": "洗衣机",
+     "back": "xǐyījī\nwashing machine\n洗衣机坏了，不能用。"
+    },
+    {
+     "id": "hsk3-00887",
+     "front": "洗澡",
+     "back": "xǐzǎo\nto take a bath; to have a shower\n他每天晚上洗澡。"
+    },
+    {
+     "id": "hsk3-00888",
+     "front": "喜爱",
+     "back": "xǐ’ài\nto love; to be fond of\n孩子们都喜爱这只小猫。"
+    },
+    {
+     "id": "hsk3-00889",
+     "front": "夏天",
+     "back": "xiàtiān\nsummer\n夏天天气很热。"
+    },
+    {
+     "id": "hsk3-00890",
+     "front": "先",
+     "back": "xiān\nfirst; before\n你先吃，我等一下。"
+    },
+    {
+     "id": "hsk3-00891",
+     "front": "相信",
+     "back": "xiāngxìn\nto believe; to be convinced of\n我相信他能学会汉语。"
+    },
+    {
+     "id": "hsk3-00892",
+     "front": "香蕉",
+     "back": "xiāngjiāo\nbanana\n我喜欢吃香蕉。"
+    },
+    {
+     "id": "hsk3-00893",
+     "front": "箱子",
+     "back": "xiāngzi\nbox; case; trunk\n箱子里都是书。"
+    },
+    {
+     "id": "hsk3-00894",
+     "front": "向",
+     "back": "xiàng\nto; toward; to face\n请向大家问好。"
+    },
+    {
+     "id": "hsk3-00895",
+     "front": "相机",
+     "back": "xiàngjī\ncamera\n我的相机不见了。"
+    },
+    {
+     "id": "hsk3-00896",
+     "front": "像",
+     "back": "xiàng\nto be like; to resemble; as if\n他长得像他的爸爸。"
+    },
+    {
+     "id": "hsk3-00897",
+     "front": "小区",
+     "back": "xiǎoqū\nresidential community; housing estate\n小区里有很多孩子。"
+    },
+    {
+     "id": "hsk3-00898",
+     "front": "小心",
+     "back": "xiǎoxīn\ncareful; to take care; to be cautious\n路上车多，要小心。"
+    },
+    {
+     "id": "hsk3-00899",
+     "front": "校园",
+     "back": "xiàoyuán\ncampus\n校园里有很多大树。"
+    },
+    {
+     "id": "hsk3-00900",
+     "front": "校长",
+     "back": "xiàozhǎng\nprincipal; headmaster; president (of a university)\n校长在办公室开会。"
+    },
+    {
+     "id": "hsk3-00901",
+     "front": "鞋",
+     "back": "xié\nshoes\n这双鞋太小了。"
+    },
+    {
+     "id": "hsk3-00902",
+     "front": "心里",
+     "back": "xīnlǐ\nin the heart; in the mind\n他心里很着急。"
+    },
+    {
+     "id": "hsk3-00903",
+     "front": "新年",
+     "back": "xīnnián\nNew Year\n新年的时候我们回家。"
+    },
+    {
+     "id": "hsk3-00904",
+     "front": "新闻",
+     "back": "xīnwén\nnews\n我每天看新闻。"
+    },
+    {
+     "id": "hsk3-00905",
+     "front": "新鲜",
+     "back": "xīnxiān\nfresh; new; novel\n这些水果很新鲜。"
+    },
+    {
+     "id": "hsk3-00906",
+     "front": "信",
+     "back": "xìn\nletter; to believe; message\n我给朋友写了一封信。"
+    },
+    {
+     "id": "hsk3-00907",
+     "front": "信用卡",
+     "back": "xìnyòngkǎ\ncredit card\n买东西可以用信用卡。"
+    },
+    {
+     "id": "hsk3-00908",
+     "front": "行",
+     "back": "xíng\nto be okay; to be capable; to travel\n这样写不行，再来一次。"
+    },
+    {
+     "id": "hsk3-00909",
+     "front": "行李",
+     "back": "xíngli\nluggage; baggage\n请把行李放在上面。"
+    },
+    {
+     "id": "hsk3-00910",
+     "front": "兴趣",
+     "back": "xìngqù\ninterest; taste (in something)\n他对音乐很有兴趣。"
+    },
+    {
+     "id": "hsk3-00911",
+     "front": "休假",
+     "back": "xiūjià\nto be on leave; to take a vacation\n他这个月休假。"
+    },
+    {
+     "id": "hsk3-00912",
+     "front": "需要",
+     "back": "xūyào\nto need; to require; need\n学汉语需要时间。"
+    },
+    {
+     "id": "hsk3-00913",
+     "front": "选",
+     "back": "xuǎn\nto choose; to select; to elect\n请选一个你喜欢的颜色。"
+    },
+    {
+     "id": "hsk3-00914",
+     "front": "选择",
+     "back": "xuǎnzé\nto choose; choice; option\n这是最好的选择。"
+    },
+    {
+     "id": "hsk3-00915",
+     "front": "学期",
+     "back": "xuéqī\nterm; semester\n这个学期快结束了。"
+    },
+    {
+     "id": "hsk3-00916",
+     "front": "牙",
+     "back": "yá\ntooth; teeth\n他牙疼，不能吃饭。"
+    },
+    {
+     "id": "hsk3-00917",
+     "front": "牙刷",
+     "back": "yáshuā\ntoothbrush\n记得带你的牙刷。"
+    },
+    {
+     "id": "hsk3-00918",
+     "front": "羊",
+     "back": "yáng\nsheep; goat\n山上有十只羊。"
+    },
+    {
+     "id": "hsk3-00919",
+     "front": "养",
+     "back": "yǎng\nto raise; to keep (an animal); to support\n我家养了一只小狗。"
+    },
+    {
+     "id": "hsk3-00920",
+     "front": "要求",
+     "back": "yāoqiú\nto demand; to require; requirement\n老师要求我们认真听。"
+    },
+    {
+     "id": "hsk3-00921",
+     "front": "页",
+     "back": "yè\npage\n这个课文有三十页。"
+    },
+    {
+     "id": "hsk3-00922",
+     "front": "一般",
+     "back": "yìbān\ngeneral; ordinary; so-so; about\n他一般八点起床。"
+    },
+    {
+     "id": "hsk3-00923",
+     "front": "一边",
+     "back": "yìbiān\non one hand; at the same time\n请站到我这一边。"
+    },
+    {
+     "id": "hsk3-00924",
+     "front": "一定",
+     "back": "yídìng\ncertainly; surely; definite\n明天我一定来。"
+    },
+    {
+     "id": "hsk3-00925",
+     "front": "一共",
+     "back": "yígòng\naltogether; in total\n我们班一共三十个人。"
+    },
+    {
+     "id": "hsk3-00926",
+     "front": "一块儿",
+     "back": "yíkuàir\ntogether; a piece\n我们一块儿去吃饭吧。"
+    },
+    {
+     "id": "hsk3-00927",
+     "front": "一样",
+     "back": "yíyàng\nsame; identical; alike\n我们的爱好一样。"
+    },
+    {
+     "id": "hsk3-00928",
+     "front": "一直",
+     "back": "yìzhí\ncontinuously; all along\n他一直在学习汉语。"
+    },
+    {
+     "id": "hsk3-00929",
+     "front": "以后",
+     "back": "yǐhòu\nafter; later; afterwards\n以后我想去中国工作。"
+    },
+    {
+     "id": "hsk3-00930",
+     "front": "以前",
+     "back": "yǐqián\nbefore; previously; in the past\n以前我不喜欢吃鱼。"
+    },
+    {
+     "id": "hsk3-00931",
+     "front": "以上",
+     "back": "yǐshàng\nabove; the above\n以上问题都很难。"
+    },
+    {
+     "id": "hsk3-00932",
+     "front": "以外",
+     "back": "yǐwài\nbesides; other than; outside\n除了汉语以外，我还学数学。"
+    },
+    {
+     "id": "hsk3-00933",
+     "front": "以为",
+     "back": "yǐwéi\nto think (mistakenly); to assume\n我以为你今天不来了。"
+    },
+    {
+     "id": "hsk3-00934",
+     "front": "以下",
+     "back": "yǐxià\nbelow; the following\n以下是最重要的三点。"
+    },
+    {
+     "id": "hsk3-00935",
+     "front": "音乐",
+     "back": "yīnyuè\nmusic\n我喜欢听音乐。"
+    },
+    {
+     "id": "hsk3-00936",
+     "front": "银行",
+     "back": "yínháng\nbank\n银行九点开门。"
+    },
+    {
+     "id": "hsk3-00937",
+     "front": "银行卡",
+     "back": "yínhángkǎ\nbank card\n我的银行卡不见了。"
+    },
+    {
+     "id": "hsk3-00938",
+     "front": "饮料",
+     "back": "yǐnliào\ndrink; beverage\n冰箱里有很多饮料。"
+    },
+    {
+     "id": "hsk3-00939",
+     "front": "应该",
+     "back": "yīnggāi\nshould; ought to; to be expected\n你应该早点睡觉。"
+    },
+    {
+     "id": "hsk3-00940",
+     "front": "影响",
+     "back": "yǐngxiǎng\nto influence; effect; influence\n天气影响我的学习。"
+    },
+    {
+     "id": "hsk3-00941",
+     "front": "用",
+     "back": "yòng\nto use; to spend; with\n请用汉语回答问题。"
+    },
+    {
+     "id": "hsk3-00942",
+     "front": "邮件",
+     "back": "yóujiàn\nemail; mail\n我给你发了一个邮件。"
+    },
+    {
+     "id": "hsk3-00943",
+     "front": "邮箱",
+     "back": "yóuxiāng\nmailbox; email inbox\n请查看你的邮箱。"
+    },
+    {
+     "id": "hsk3-00944",
+     "front": "游客",
+     "back": "yóukè\ntourist; visitor\n这里每年有很多游客。"
+    },
+    {
+     "id": "hsk3-00945",
+     "front": "游戏",
+     "back": "yóuxì\ngame; to play (a game)\n孩子们喜欢玩电脑游戏。"
+    },
+    {
+     "id": "hsk3-00946",
+     "front": "有关",
+     "back": "yǒuguān\nrelated to; to have to do with; concerned\n这个问题和工作有关。"
+    },
+    {
+     "id": "hsk3-00947",
+     "front": "有名",
+     "back": "yǒumíng\nfamous; well-known\n这是一家很有名的饭店。"
+    },
+    {
+     "id": "hsk3-00948",
+     "front": "有用",
+     "back": "yǒuyòng\nuseful; helpful\n这本书很有用。"
+    },
+    {
+     "id": "hsk3-00949",
+     "front": "又",
+     "back": "yòu\nagain; also; both... and\n他又问了一个问题。"
+    },
+    {
+     "id": "hsk3-00950",
+     "front": "羽毛球",
+     "back": "yǔmáoqiú\nbadminton\n周末我们去打羽毛球。"
+    },
+    {
+     "id": "hsk3-00951",
+     "front": "雨衣",
+     "back": "yǔyī\nraincoat\n下雨的时候要穿雨衣。"
+    },
+    {
+     "id": "hsk3-00952",
+     "front": "语言",
+     "back": "yǔyán\nlanguage\n学一门新的语言很难。"
+    },
+    {
+     "id": "hsk3-00953",
+     "front": "遇到",
+     "back": "yùdào\nto come across; to run into; to meet with\n我在路上遇到了老师。"
+    },
+    {
+     "id": "hsk3-00954",
+     "front": "遇见",
+     "back": "yùjiàn\nto meet; to come across\n我在书店遇见了一个朋友。"
+    },
+    {
+     "id": "hsk3-00955",
+     "front": "园",
+     "back": "yuán\ngarden; ground for a purpose\n动物园里有很多动物。"
+    },
+    {
+     "id": "hsk3-00956",
+     "front": "员",
+     "back": "yuán\nsuffix for personnel, as in 运动员 'athlete'\n他弟弟是一名运动员。"
+    },
+    {
+     "id": "hsk3-00957",
+     "front": "愿意",
+     "back": "yuànyì\nto be willing to; to wish to\n你愿意和我们一起去吗？"
+    },
+    {
+     "id": "hsk3-00958",
+     "front": "月亮",
+     "back": "yuèliang\nthe moon\n天上的月亮很漂亮。"
+    },
+    {
+     "id": "hsk3-00959",
+     "front": "越",
+     "back": "yuè\nthe more...; to exceed\n他越过了那条河。"
+    },
+    {
+     "id": "hsk3-00960",
+     "front": "运动会",
+     "back": "yùndònghuì\nsports meet; athletic meeting\n学校的运动会在十月。"
+    },
+    {
+     "id": "hsk3-00961",
+     "front": "运动员",
+     "back": "yùndòngyuán\nathlete; player; sportsman\n他是一名篮球运动员。"
+    },
+    {
+     "id": "hsk3-00962",
+     "front": "咱们",
+     "back": "zánmen\nwe (including the listener); us\n咱们明天一起去看电影吧。"
+    },
+    {
+     "id": "hsk3-00963",
+     "front": "脏",
+     "back": "zāng\ndirty; filthy\n他的衣服很脏。"
+    },
+    {
+     "id": "hsk3-00964",
+     "front": "怎么办",
+     "back": "zěnme bàn\nwhat to do; what should (we) do\n手机丢了，怎么办？"
+    },
+    {
+     "id": "hsk3-00965",
+     "front": "怎样",
+     "back": "zěnyàng\nhow; in what way; what kind\n我不知道怎样学汉语。"
+    },
+    {
+     "id": "hsk3-00966",
+     "front": "站",
+     "back": "zhàn\nto stand; to stop; to halt\n他在门口站了半个小时。"
+    },
+    {
+     "id": "hsk3-00967",
+     "front": "张",
+     "back": "zhāng\nto open; to stretch; measure for flat objects\n我买了两张电影票。"
+    },
+    {
+     "id": "hsk3-00968",
+     "front": "长",
+     "back": "zhǎng\nto grow; to develop; chief\n弟弟今年长高了很多。"
+    },
+    {
+     "id": "hsk3-00969",
+     "front": "着急",
+     "back": "zháojí\nworried; anxious; to worry\n别着急，时间还早。"
+    },
+    {
+     "id": "hsk3-00970",
+     "front": "照",
+     "back": "zhào\naccording to; to photograph; to reflect\n请照老师说的做。"
+    },
+    {
+     "id": "hsk3-00971",
+     "front": "照顾",
+     "back": "zhàogù\nto look after; to care for; to show consideration\n姐姐很会照顾弟弟。"
+    },
+    {
+     "id": "hsk3-00972",
+     "front": "照片",
+     "back": "zhàopiàn\nphoto; picture\n这张照片是去年的。"
+    },
+    {
+     "id": "hsk3-00973",
+     "front": "照相",
+     "back": "zhàoxiàng\nto take a picture; to have a photo taken\n我们在公园照相。"
+    },
+    {
+     "id": "hsk3-00974",
+     "front": "直到",
+     "back": "zhídào\nuntil; up to\n他直到晚上十点才回家。"
+    },
+    {
+     "id": "hsk3-00975",
+     "front": "只",
+     "back": "zhǐ\nonly; merely\n他只吃了一碗米饭。"
+    },
+    {
+     "id": "hsk3-00976",
+     "front": "只能",
+     "back": "zhǐ néng\ncan only; to have no choice but to\n今天只能走路回家了。"
+    },
+    {
+     "id": "hsk3-00977",
+     "front": "只是",
+     "back": "zhǐshì\nonly; merely; just that\n他只是有点儿累，没关系。"
+    },
+    {
+     "id": "hsk3-00978",
+     "front": "只要",
+     "back": "zhǐyào\nso long as; provided that; only if\n只要你努力，就能学好。"
+    },
+    {
+     "id": "hsk3-00979",
+     "front": "只有",
+     "back": "zhǐyǒu\nonly have; only if\n家里只有两个苹果了。"
+    },
+    {
+     "id": "hsk3-00980",
+     "front": "纸",
+     "back": "zhǐ\npaper\n请给我一张纸。"
+    },
+    {
+     "id": "hsk3-00981",
+     "front": "中",
+     "back": "zhōng\nmiddle; in; among\n这是书中最重要的一页。"
+    },
+    {
+     "id": "hsk3-00982",
+     "front": "中间",
+     "back": "zhōngjiān\nmiddle; center; between\n教室中间有一张大桌子。"
+    },
+    {
+     "id": "hsk3-00983",
+     "front": "终于",
+     "back": "zhōngyú\nfinally; at last\n他终于找到工作了。"
+    },
+    {
+     "id": "hsk3-00984",
+     "front": "种",
+     "back": "zhǒng\nkind; type (measure)\n这是一种很常见的水果。"
+    },
+    {
+     "id": "hsk3-00985",
+     "front": "重要",
+     "back": "zhòngyào\nimportant; significant\n健康比钱更重要。"
+    },
+    {
+     "id": "hsk3-00986",
+     "front": "周末",
+     "back": "zhōumò\nweekend\n周末我们常常去公园。"
+    },
+    {
+     "id": "hsk3-00987",
+     "front": "主要",
+     "back": "zhǔyào\nmain; principal; most important\n他的主要工作是教数学。"
+    },
+    {
+     "id": "hsk3-00988",
+     "front": "住院",
+     "back": "zhùyuàn\nto be in hospital; to be hospitalized\n他在医院住院一个星期。"
+    },
+    {
+     "id": "hsk3-00989",
+     "front": "注意",
+     "back": "zhùyì\nto pay attention to; to take note; care\n上课时请注意听讲。"
+    },
+    {
+     "id": "hsk3-00990",
+     "front": "子",
+     "back": "zi\nnoun suffix, as in 桌子 'table'\n椅子上有一件衣服。"
+    },
+    {
+     "id": "hsk3-00991",
+     "front": "自行车",
+     "back": "zìxíngchē\nbicycle; bike\n我骑自行车去上班。"
+    },
+    {
+     "id": "hsk3-00992",
+     "front": "字典",
+     "back": "zìdiǎn\ncharacter dictionary\n我用字典查这个字。"
+    },
+    {
+     "id": "hsk3-00993",
+     "front": "总",
+     "back": "zǒng\nalways; altogether; after all\n他工作的时候总出错。"
+    },
+    {
+     "id": "hsk3-00994",
+     "front": "总是",
+     "back": "zǒngshì\nalways\n妈妈总是很早起床。"
+    },
+    {
+     "id": "hsk3-00995",
+     "front": "嘴",
+     "back": "zuǐ\nmouth\n他嘴上说着，心里想着。"
+    },
+    {
+     "id": "hsk3-00996",
+     "front": "最好",
+     "back": "zuìhǎo\nhad better; it would be best\n你最好早点回家。"
+    },
+    {
+     "id": "hsk3-00997",
+     "front": "最后",
+     "back": "zuìhòu\nlast; final; at last\n最后我们决定坐火车去。"
+    },
+    {
+     "id": "hsk3-00998",
+     "front": "最近",
+     "back": "zuìjìn\nrecently; lately\n最近他常常加班。"
+    },
+    {
+     "id": "hsk3-00999",
+     "front": "作业",
+     "back": "zuòyè\nhomework; assignment; task\n我每天写两个小时作业。"
+    },
+    {
+     "id": "hsk3-01000",
+     "front": "做客",
+     "back": "zuòkè\nto be a guest; to visit somebody's home\n我们去奶奶家做客。"
+    }
+   ]
+  }
+ ]
+}

@@ -3,12 +3,13 @@
 
   const links = [
     { name: 'dreaming', href: '/dreaming' },
+    { name: 'flashcards', href: '/flashcards' },
     { name: 'resume', href: '/resume' }
   ];
 
   let path = $derived(page.url.pathname);
   // Every 404 (including /doge_intentional_404_for_the_nosy and /404) shows the nosy header.
-  const known = new Set(['/', '/creative', '/dreaming', '/projects', '/random', '/resume', '/secret']);
+  const known = new Set(['/', '/creative', '/dreaming', '/flashcards', '/projects', '/random', '/resume', '/secret']);
   let isDogeLike = $derived(!known.has(path) && !path.startsWith('/dreaming/'));
   let link = $derived(links.find((l) => l.href === path));
   let pageTitle = $derived(
@@ -31,7 +32,7 @@
         {/if}
       {/if}
     </h1>
-    <div class="flex items-start justify-end space-x-6 text-lg">
+    <div class="nav-links flex items-start justify-end space-x-6 text-lg">
       {#each links as l}
         <a
           href={l.href}
@@ -42,3 +43,18 @@
     </div>
   </header>
 </div>
+
+<style>
+  header {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+  }
+  @media (max-width: 580px) {
+    .nav-links {
+      font-size: 0.875rem;
+    }
+  }
+</style>
