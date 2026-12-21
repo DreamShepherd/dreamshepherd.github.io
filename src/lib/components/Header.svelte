@@ -3,7 +3,6 @@
 
   const links = [
     { name: 'dreaming', href: '/dreaming' },
-    { name: 'flashcards', href: '/flashcards' },
     { name: 'resume', href: '/resume' }
   ];
 

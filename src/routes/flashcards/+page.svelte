@@ -7,7 +7,7 @@
   const DAY = 864e5;
 
   let decks = $state([]);
-  let settings = $state({ shuffle: true });
+  let settings = $state({});
   let hydrated = $state(false);
 
   let view = $state('sets'); // sets | deck | study
@@ -16,13 +16,11 @@
   let flipped = $state(false);
   let reviewed = $state(0);
 
-  let newDeck = $state('');
+  let studyCount = $state(50);
   let front = $state('');
   let back = $state('');
   let bulk = $state('');
   let bulkMsg = $state('');
-  let syncText = $state('');
-  let syncMsg = $state('');
 
   let deck = $derived(decks.find((d) => d.id === deckId));
   let card = $derived(queue.length > 0 && deck ? deck.cards.find((c) => c.id === queue[0]) : null);
@@ -86,15 +84,6 @@
     } catch {}
   });
 
-  function addDeck() {
-    const name = newDeck.trim();
-    if (!name) return;
-    const d = { id: uid(), name, cards: [] };
-    decks.push(d);
-    newDeck = '';
-    openDeck(d);
-  }
-
   function openDeck(d) {
     deckId = d.id;
     view = 'deck';
@@ -145,12 +134,25 @@
     return a;
   }
 
-  function start(all = false) {
-    const ids = deck.cards.filter((c) => all || isDue(c)).map((c) => c.id);
-    queue = settings.shuffle ? shuffled(ids) : ids;
+  function start() {
+    const n = Math.max(1, Math.floor(Number(studyCount) || 50));
+    const ids = shuffled(deck.cards.filter(isDue).map((c) => c.id)).slice(0, n);
+    queue = ids;
     flipped = false;
     reviewed = 0;
     view = 'study';
+  }
+
+  function resetProgress() {
+    if (!confirm(`reset progress for "${deck.name}"?`)) return;
+    for (const c of deck.cards) {
+      c.ease = 2.5;
+      c.interval = 0;
+      c.due = 0;
+      c.reps = 0;
+      c.lapses = 0;
+      c.memorized = false;
+    }
   }
 
   function rate(q) {
@@ -187,41 +189,6 @@
     if (e.key === '2') rate('good');
     if (e.key === '3') rate('easy');
   }
-
-  function encodeState() {
-    const bytes = new TextEncoder().encode(JSON.stringify({ decks, settings }));
-    let bin = '';
-    for (const b of bytes) bin += String.fromCharCode(b);
-    return btoa(bin);
-  }
-
-  function decodeState(str) {
-    const bin = atob(str.trim());
-    const bytes = Uint8Array.from(bin, (ch) => ch.charCodeAt(0));
-    return JSON.parse(new TextDecoder().decode(bytes));
-  }
-
-  async function copyState() {
-    try {
-      await navigator.clipboard.writeText(encodeState());
-      syncMsg = 'copied';
-    } catch {
-      syncMsg = 'copy failed';
-    }
-  }
-
-  function loadState() {
-    try {
-      const data = decodeState(syncText);
-      if (!confirm('replace local sets?')) return;
-      decks = (data.decks ?? []).map((d) => ({ ...d, cards: (d.cards ?? []).map(normalize) }));
-      settings = { ...settings, ...data.settings };
-      syncText = '';
-      syncMsg = 'loaded';
-    } catch {
-      syncMsg = 'bad code';
-    }
-  }
 </script>
 
 <svelte:window onkeydown={onKey} />
@@ -229,16 +196,6 @@
 <section class="layout flash">
   {#if view === 'sets' || !deck}
     <h1 class="heading">Flashcards</h1>
-
-    <div class="row">
-      <input
-        class="field grow"
-        bind:value={newDeck}
-        placeholder="new set"
-        onkeydown={(e) => e.key === 'Enter' && addDeck()}
-      />
-      <button class="btn" onclick={addDeck}>+</button>
-    </div>
 
     {#if decks.length}
       <ul>
@@ -254,30 +211,16 @@
       <p class="muted">no sets</p>
     {/if}
 
-    <details>
-      <summary class="muted">sync</summary>
-      <div class="stack">
-        <div class="row">
-          <button class="btn" onclick={copyState}>copy code</button>
-          {#if syncMsg}<span class="muted">{syncMsg}</span>{/if}
-        </div>
-        <textarea class="field area" bind:value={syncText} placeholder="paste code"></textarea>
-        <button class="btn" onclick={loadState}>load</button>
-      </div>
-    </details>
-
     <Story />
   {:else if view === 'deck'}
     <button class="plain muted back" onclick={() => (view = 'sets')}>←</button>
     <h1 class="heading">{deck.name}</h1>
 
     <div class="row">
-      <button class="btn" onclick={() => start(false)}>study</button>
+      <input class="field count" type="number" min="1" bind:value={studyCount} />
+      <button class="btn" onclick={start}>study</button>
       <span class="muted">{dueCount} due</span>
-      <label class="row tight muted">
-        <input type="checkbox" bind:checked={settings.shuffle} /> shuffle
-      </label>
-      <button class="plain muted" onclick={() => start(true)}>all</button>
+      <button class="plain muted" onclick={resetProgress}>reset</button>
     </div>
 
     {#if deck.cards.length}
@@ -370,12 +313,12 @@
   .between {
     justify-content: space-between;
   }
-  .tight {
-    gap: 0.25rem;
-  }
   .grow {
     flex: 1;
     min-width: 0;
+  }
+  .count {
+    width: 4.5rem;
   }
   .left {
     text-align: left;

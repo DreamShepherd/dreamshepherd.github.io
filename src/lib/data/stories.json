@@ -1,12 +1,24 @@
 {
  "words": {
-  "小": [
-   "xiǎo",
-   "small; little; young"
+  "冰箱": [
+   "bīngxiāng",
+   "refrigerator"
+  ],
+  "里": [
+   "lǐ",
+   "in; inside"
+  ],
+  "的": [
+   "de",
+   "possessive particle"
   ],
   "猫": [
    "māo",
    "cat"
+  ],
+  "小": [
+   "xiǎo",
+   "small; little; young"
   ],
   "饿": [
    "è",
@@ -27,14 +39,6 @@
   "厨房": [
    "chúfáng",
    "kitchen"
-  ],
-  "冰箱": [
-   "bīngxiāng",
-   "refrigerator"
-  ],
-  "的": [
-   "de",
-   "possessive particle"
   ],
   "门": [
    "mén",
@@ -164,6 +168,18 @@
    "děng",
    "to wait; when; and so on"
   ],
+  "最后": [
+   "zuìhòu",
+   "last; final; at last"
+  ],
+  "班": [
+   "bān",
+   "class (group of students); team; shift"
+  ],
+  "地铁": [
+   "dìtiě",
+   "subway; underground train"
+  ],
   "晚上": [
    "wǎnshang",
    "evening; night"
@@ -188,10 +204,6 @@
    "jiā",
    "to add; plus; to increase"
   ],
-  "班": [
-   "bān",
-   "class (group of students); team; shift"
-  ],
   "跑": [
    "pǎo",
    "to run"
@@ -199,10 +211,6 @@
   "向": [
    "xiàng",
    "to; toward; to face"
-  ],
-  "地铁": [
-   "dìtiě",
-   "subway; underground train"
   ],
   "站": [
    "zhàn",
@@ -332,13 +340,17 @@
    "hǎo",
    "good; fine; okay"
   ],
-  "小时候": [
-   "xiǎoshíhou",
-   "in one's childhood"
-  ],
   "奶奶": [
    "nǎinai",
    "grandmother (father's side)"
+  ],
+  "饺子": [
+   "jiǎozi",
+   "dumpling (jiǎozi)"
+  ],
+  "小时候": [
+   "xiǎoshíhou",
+   "in one's childhood"
   ],
   "每": [
    "měi",
@@ -355,10 +367,6 @@
   "包": [
    "bāo",
    "bag; to wrap; to take charge of"
-  ],
-  "饺子": [
-   "jiǎozi",
-   "dumpling (jiǎozi)"
   ],
   "她": [
    "tā",
@@ -440,6 +448,14 @@
    "yuèliang",
    "the moon"
   ],
+  "夜市": [
+   "yèshì",
+   "night market"
+  ],
+  "礼物": [
+   "lǐwù",
+   "gift; present"
+  ],
   "和": [
    "hé",
    "and; with"
@@ -447,10 +463,6 @@
   "朋友": [
    "péngyou",
    "friend"
-  ],
-  "夜市": [
-   "yèshì",
-   "night market"
   ],
   "人": [
    "rén",
@@ -576,6 +588,18 @@
    "nàge",
    "that one"
   ],
+  "雨": [
+   "yǔ",
+   "rain"
+  ],
+  "天": [
+   "tiān",
+   "day; sky; heaven"
+  ],
+  "伞": [
+   "sǎn",
+   "umbrella"
+  ],
   "下午": [
    "xiàwǔ",
    "afternoon"
@@ -584,17 +608,9 @@
    "xià",
    "down; below; next; to fall (rain)"
   ],
-  "雨": [
-   "yǔ",
-   "rain"
-  ],
   "带": [
    "dài",
    "to bring; to take; to lead"
-  ],
-  "伞": [
-   "sǎn",
-   "umbrella"
   ],
   "商店": [
    "shāngdiàn",
@@ -643,10 +659,6 @@
   "二": [
    "èr",
    "two"
-  ],
-  "天": [
-   "tiān",
-   "day; sky; heaven"
   ],
   "同": [
    "tóng",
@@ -728,10 +740,6 @@
    "zuǐ",
    "mouth"
   ],
-  "里": [
-   "lǐ",
-   "in; inside"
-  ],
   "块": [
    "kuài",
    "yuan (colloquial money unit); lump; piece"
@@ -751,6 +759,14 @@
   "高": [
    "gāo",
    "tall; high; loud"
+  ],
+  "错误": [
+   "cuòwù",
+   "mistake; wrong"
+  ],
+  "火车": [
+   "huǒchē",
+   "train"
   ],
   "坐": [
    "zuò",
@@ -856,13 +872,17 @@
    "liáng",
    "cool; cold"
   ],
-  "一边": [
-   "yìbiān",
-   "on one hand; at the same time"
-  ],
   "手机": [
    "shǒujī",
    "mobile phone"
+  ],
+  "掉": [
+   "diào",
+   "to fall; to drop"
+  ],
+  "一边": [
+   "yìbiān",
+   "on one hand; at the same time"
   ],
   "手": [
    "shǒu",
@@ -871,10 +891,6 @@
   "滑": [
    "huá",
    "to slip; slippery"
-  ],
-  "掉": [
-   "diào",
-   "to fall; to drop"
   ],
   "完": [
    "wán",
@@ -928,13 +944,13 @@
    "línjū",
    "neighbor"
   ],
-  "弹": [
-   "tán",
-   "to play (an instrument)"
-  ],
   "钢琴": [
    "gāngqín",
    "piano"
+  ],
+  "弹": [
+   "tán",
+   "to play (an instrument)"
   ],
   "开始": [
    "kāishǐ",
@@ -1000,6 +1016,10 @@
    "zhōngqiūjié",
    "Mid-Autumn Festival"
   ],
+  "月饼": [
+   "yuèbǐng",
+   "mooncake"
+  ],
   "妈妈": [
    "māma",
    "mother; mom"
@@ -1007,10 +1027,6 @@
   "两": [
    "liǎng",
    "two (for quantities)"
-  ],
-  "月饼": [
-   "yuèbǐng",
-   "mooncake"
   ],
   "点心": [
    "diǎnxīn",
@@ -1052,13 +1068,13 @@
    "gōngjiāochē",
    "bus"
   ],
-  "捡": [
-   "jiǎn",
-   "to pick up"
-  ],
   "钱": [
    "qián",
    "money"
+  ],
+  "捡": [
+   "jiǎn",
+   "to pick up"
   ],
   "里面": [
    "lǐmiàn",
@@ -1104,14 +1120,6 @@
    "zuì hǎochī",
    "the most delicious"
   ],
-  "夏天": [
-   "xiàtiān",
-   "summer"
-  ],
-  "全家": [
-   "quánjiā",
-   "whole family"
-  ],
   "海": [
    "hǎi",
    "sea; ocean"
@@ -1119,6 +1127,14 @@
   "边": [
    "biān",
    "side; edge; suffix -side (上边 'on top')"
+  ],
+  "夏天": [
+   "xiàtiān",
+   "summer"
+  ],
+  "全家": [
+   "quánjiā",
+   "whole family"
   ],
   "新": [
    "xīn",
@@ -1179,6 +1195,14 @@
   "对": [
    "duì",
    "right; correct; toward"
+  ],
+  "学习": [
+   "xuéxí",
+   "to study; to learn"
+  ],
+  "做饭": [
+   "zuò fàn",
+   "to cook; to prepare a meal"
   ],
   "生日": [
    "shēngrì",
@@ -1276,21 +1300,17 @@
    "gōngyuán",
    "park"
   ],
-  "礼物": [
-   "lǐwù",
-   "gift; present"
-  ],
   "有时": [
    "yǒushí",
    "sometimes"
   ],
-  "动物园": [
-   "dòngwùyuán",
-   "zoo"
-  ],
   "熊猫": [
    "xióngmāo",
    "panda"
+  ],
+  "动物园": [
+   "dòngwùyuán",
+   "zoo"
   ],
   "件": [
    "jiàn",
@@ -1344,10 +1364,6 @@
    "rènwéi",
    "to think; to consider; to hold the view"
   ],
-  "春天": [
-   "chūntiān",
-   "spring (season)"
-  ],
   "风筝": [
    "fēngzheng",
    "kite"
@@ -1355,6 +1371,10 @@
   "比赛": [
    "bǐsài",
    "match; competition; to compete"
+  ],
+  "春天": [
+   "chūntiān",
+   "spring (season)"
   ],
   "爷爷": [
    "yéye",
@@ -1412,6 +1432,10 @@
    "xǐhuan",
    "to like; to be fond of"
   ],
+  "书店": [
+   "shūdiàn",
+   "bookstore"
+  ],
   "街": [
    "jiē",
    "street"
@@ -1423,10 +1447,6 @@
   "旧": [
    "jiù",
    "old (not new); used; worn"
-  ],
-  "书店": [
-   "shūdiàn",
-   "bookstore"
   ],
   "黑色": [
    "hēisè",
@@ -1468,6 +1488,10 @@
    "gēn",
    "with; to follow; and"
   ],
+  "电梯": [
+   "diàntī",
+   "elevator; lift"
+  ],
   "住": [
    "zhù",
    "to live; to reside; to stay"
@@ -1479,10 +1503,6 @@
   "楼": [
    "lóu",
    "building; floor (of a building)"
-  ],
-  "电梯": [
-   "diàntī",
-   "elevator; lift"
   ],
   "进来": [
    "jìnlái",
@@ -1524,6 +1544,14 @@
    "shíjiān",
    "time; period"
   ],
+  "碗": [
+   "wǎn",
+   "bowl"
+  ],
+  "面": [
+   "miàn",
+   "noodles; flour"
+  ],
   "深夜": [
    "shēnyè",
    "late at night"
@@ -1535,14 +1563,6 @@
   "只有": [
    "zhǐyǒu",
    "only have; only if"
-  ],
-  "面": [
-   "miàn",
-   "noodles; flour"
-  ],
-  "碗": [
-   "wǎn",
-   "bowl"
   ],
   "牛肉面": [
    "niúròumiàn",
@@ -1652,6 +1672,14 @@
    "yǎn",
    "eye"
   ],
+  "盘": [
+   "pán",
+   "plate; measure word (games)"
+  ],
+  "棋": [
+   "qí",
+   "board game; chess piece"
+  ],
   "下棋": [
    "xiàqí",
    "to play chess or other board games"
@@ -1671,10 +1699,6 @@
   "年轻": [
    "niánqīng",
    "young"
-  ],
-  "盘": [
-   "pán",
-   "plate; measure word (games)"
   ],
   "因为": [
    "yīnwèi",
@@ -1704,6 +1728,10 @@
    "yángtái",
    "balcony"
   ],
+  "花": [
+   "huā",
+   "to spend (money or time)"
+  ],
   "几": [
    "jǐ",
    "how many; a few"
@@ -1711,10 +1739,6 @@
   "盆": [
    "pén",
    "pot; basin"
-  ],
-  "花": [
-   "huā",
-   "to spend (money or time)"
   ],
   "知道": [
    "zhīdào",
@@ -1896,6 +1920,10 @@
    "ài",
    "to love; to be fond of"
   ],
+  "游泳": [
+   "yóuyǒng",
+   "to swim"
+  ],
   "怕": [
    "pà",
    "to fear; to be afraid of"
@@ -1928,10 +1956,6 @@
    "cānjiā",
    "to participate; to join"
   ],
-  "游泳": [
-   "yóuyǒng",
-   "to swim"
-  ],
   "虽然": [
    "suīrán",
    "although; even though"
@@ -1940,6 +1964,14 @@
    "kāixīn",
    "happy; in a good mood"
   ],
+  "山": [
+   "shān",
+   "mountain; hill"
+  ],
+  "日": [
+   "rì",
+   "day; Japan"
+  ],
   "半夜": [
    "bànyè",
    "middle of the night"
@@ -1947,10 +1979,6 @@
   "爬": [
    "pá",
    "to climb; to crawl"
-  ],
-  "山": [
-   "shān",
-   "mountain; hill"
   ],
   "手电筒": [
    "shǒudiàntǒng",
@@ -2023,10 +2051,6 @@
   "犯": [
    "fàn",
    "to commit (a mistake); to violate"
-  ],
-  "错误": [
-   "cuòwù",
-   "mistake; wrong"
   ],
   "世界": [
    "shìjiè",
@@ -2108,6 +2132,14 @@
    "shēngqì",
    "to get angry; to take offense"
   ],
+  "初雪": [
+   "chūxuě",
+   "first snow"
+  ],
+  "早晨": [
+   "zǎochén",
+   "morning"
+  ],
   "醒": [
    "xǐng",
    "to wake up"
@@ -2180,10 +2212,6 @@
    "jiézhàng",
    "to pay the bill"
   ],
-  "日": [
-   "rì",
-   "day; Japan"
-  ],
   "半价": [
    "bànjià",
    "half price"
@@ -2191,6 +2219,10 @@
   "辆": [
    "liàng",
    "measure for vehicles"
+  ],
+  "味道": [
+   "wèidào",
+   "taste; flavor"
   ],
   "生病": [
    "shēngbìng",
@@ -2219,10 +2251,6 @@
   "闻": [
    "wén",
    "to smell"
-  ],
-  "味道": [
-   "wèidào",
-   "taste; flavor"
   ],
   "打工": [
    "dǎgōng",
@@ -2272,6 +2300,10 @@
    "jì",
    "to remember; to note down; to record"
   ],
+  "红": [
+   "hóng",
+   "red"
+  ],
   "气球": [
    "qìqiú",
    "balloon"
@@ -2320,6 +2352,14 @@
    "sǎo",
    "to sweep; to clean"
   ],
+  "岁": [
+   "suì",
+   "year (of age)"
+  ],
+  "树": [
+   "shù",
+   "tree"
+  ],
   "出生": [
    "chūshēng",
    "to be born"
@@ -2336,17 +2376,9 @@
    "kē",
    "measure word (trees, plants)"
   ],
-  "树": [
-   "shù",
-   "tree"
-  ],
   "号": [
    "hào",
    "date (day of month); number; size"
-  ],
-  "岁": [
-   "suì",
-   "year (of age)"
   ],
   "提": [
    "tí",
@@ -2384,10 +2416,6 @@
    "què",
    "but; yet"
   ],
-  "红": [
-   "hóng",
-   "red"
-  ],
   "回答": [
    "huídá",
    "to answer; reply"
@@ -2416,13 +2444,13 @@
    "ěrduo",
    "ear"
   ],
-  "收拾": [
-   "shōushi",
-   "to tidy up"
-  ],
   "信": [
    "xìn",
    "letter; to believe; message"
+  ],
+  "收拾": [
+   "shōushi",
+   "to tidy up"
   ],
   "未来": [
    "wèilái",
@@ -2463,6 +2491,10 @@
   "放弃": [
    "fàngqì",
    "to give up"
+  ],
+  "园": [
+   "yuán",
+   "garden; ground for a purpose"
   ],
   "蔬菜": [
    "shūcài",
@@ -2644,13 +2676,13 @@
    "shījí",
    "poetry collection"
   ],
-  "挤": [
-   "jǐ",
-   "crowded; to squeeze"
-  ],
   "座位": [
    "zuòwèi",
    "seat"
+  ],
+  "挤": [
+   "jǐ",
+   "crowded; to squeeze"
   ],
   "伸": [
    "shēn",
@@ -2668,13 +2700,13 @@
    "lìqi",
    "strength"
   ],
-  "停车场": [
-   "tíngchēchǎng",
-   "parking lot"
-  ],
   "洗": [
    "xǐ",
    "to wash"
+  ],
+  "停车场": [
+   "tíngchēchǎng",
+   "parking lot"
   ],
   "深": [
    "shēn",
@@ -2711,6 +2743,10 @@
   "甜": [
    "tián",
    "sweet"
+  ],
+  "出发": [
+   "chūfā",
+   "to set out; to depart"
   ],
   "出国": [
    "chūguó",
@@ -2763,12 +2799,722 @@
   "教": [
    "jiāo",
    "to teach"
+  ],
+  "相机": [
+   "xiàngjī",
+   "camera"
+  ],
+  "搬家": [
+   "bānjiā",
+   "to move house"
+  ],
+  "台": [
+   "tái",
+   "measure word (machines); platform"
+  ],
+  "重": [
+   "zhòng",
+   "heavy"
+  ],
+  "卷": [
+   "juǎn",
+   "roll; measure word (film)"
+  ],
+  "照片": [
+   "zhàopiàn",
+   "photo; picture"
+  ],
+  "有些": [
+   "yǒuxiē",
+   "some; somewhat"
+  ],
+  "故事": [
+   "gùshi",
+   "story; tale"
+  ],
+  "北方": [
+   "běifāng",
+   "the north; northern part"
+  ],
+  "冬天": [
+   "dōngtiān",
+   "winter"
+  ],
+  "南方": [
+   "nánfāng",
+   "the south; southern part"
+  ],
+  "薄": [
+   "báo",
+   "thin"
+  ],
+  "外套": [
+   "wàitào",
+   "coat"
+  ],
+  "发抖": [
+   "fādǒu",
+   "to tremble"
+  ],
+  "摇": [
+   "yáo",
+   "to shake"
+  ],
+  "头": [
+   "tóu",
+   "head; first; measure for livestock"
+  ],
+  "拉": [
+   "lā",
+   "to pull"
+  ],
+  "借": [
+   "jiè",
+   "to borrow; to lend"
+  ],
+  "厚": [
+   "hòu",
+   "thick"
+  ],
+  "对待": [
+   "duìdài",
+   "to treat"
+  ],
+  "长": [
+   "cháng",
+   "long; lasting"
+  ],
+  "国": [
+   "guó",
+   "country; nation"
+  ],
+  "家人": [
+   "jiārén",
+   "family members"
+  ],
+  "假期": [
+   "jiàqī",
+   "vacation; holiday period"
+  ],
+  "场": [
+   "chǎng",
+   "measure word (events, games)"
+  ],
+  "普通": [
+   "pǔtōng",
+   "ordinary; common"
+  ],
+  "宿舍": [
+   "sùshè",
+   "dormitory"
+  ],
+  "平常": [
+   "píngcháng",
+   "usually; ordinary"
+  ],
+  "晚饭": [
+   "wǎnfàn",
+   "dinner; supper"
+  ],
+  "愣": [
+   "lèng",
+   "stunned"
+  ],
+  "桌": [
+   "zhuō",
+   "table"
+  ],
+  "全": [
+   "quán",
+   "all; whole"
+  ],
+  "家乡": [
+   "jiāxiāng",
+   "hometown"
+  ],
+  "忽然": [
+   "hūrán",
+   "suddenly"
+  ],
+  "明白": [
+   "míngbai",
+   "to understand; clear; plain"
+  ],
+  "邮局": [
+   "yóujú",
+   "post office"
+  ],
+  "秋天": [
+   "qiūtiān",
+   "autumn; fall"
+  ],
+  "半山腰": [
+   "bànshānyāo",
+   "halfway up the mountain"
+  ],
+  "间": [
+   "jiān",
+   "measure for rooms; room"
+  ],
+  "明年": [
+   "míngnián",
+   "next year"
+  ],
+  "寄": [
+   "jì",
+   "to mail; to send"
+  ],
+  "希望": [
+   "xīwàng",
+   "to hope; to wish; hope"
+  ],
+  "付": [
+   "fù",
+   "to pay"
+  ],
+  "收到": [
+   "shōudào",
+   "to receive; to get"
+  ],
+  "模糊": [
+   "móhu",
+   "blurry"
+  ],
+  "包裹": [
+   "bāoguǒ",
+   "parcel"
+  ],
+  "请问": [
+   "qǐngwèn",
+   "excuse me, may I ask"
+  ],
+  "八": [
+   "bā",
+   "eight"
+  ],
+  "地址": [
+   "dìzhǐ",
+   "address"
+  ],
+  "叹": [
+   "tàn",
+   "to sigh"
+  ],
+  "犹豫": [
+   "yóuyù",
+   "to hesitate"
+  ],
+  "数": [
+   "shù",
+   "number"
+  ],
+  "失败": [
+   "shībài",
+   "failure; to fail"
+  ],
+  "大学": [
+   "dàxué",
+   "university"
+  ],
+  "年级": [
+   "niánjí",
+   "grade; year (in school)"
+  ],
+  "分": [
+   "fēn",
+   "minute (of the hour); to divide; mark"
+  ],
+  "正": [
+   "zhèng",
+   "just (in the middle of); exactly"
+  ],
+  "教授": [
+   "jiàoshòu",
+   "professor"
+  ],
+  "安慰": [
+   "ānwèi",
+   "to comfort"
+  ],
+  "并": [
+   "bìng",
+   "and; (not) at all"
+  ],
+  "基础": [
+   "jīchǔ",
+   "basis; foundation"
+  ],
+  "学期": [
+   "xuéqī",
+   "term; semester"
+  ],
+  "难": [
+   "nán",
+   "difficult; hard; not easy"
+  ],
+  "九": [
+   "jiǔ",
+   "nine"
+  ],
+  "外婆": [
+   "wàipó",
+   "maternal grandmother"
+  ],
+  "收音机": [
+   "shōuyīnjī",
+   "radio"
+  ],
+  "听": [
+   "tīng",
+   "to listen; to hear"
+  ],
+  "外公": [
+   "wàigōng",
+   "maternal grandfather"
+  ],
+  "修": [
+   "xiū",
+   "to repair"
+  ],
+  "研究": [
+   "yánjiū",
+   "to research; to study"
+  ],
+  "零": [
+   "líng",
+   "zero"
+  ],
+  "月": [
+   "yuè",
+   "month; moon"
+  ],
+  "熟悉": [
+   "shúxī",
+   "familiar"
+  ],
+  "自行车": [
+   "zìxíngchē",
+   "bicycle; bike"
+  ],
+  "骑": [
+   "qí",
+   "to ride (a bike, horse, etc.)"
+  ],
+  "练习": [
+   "liànxí",
+   "to practice; exercise (noun)"
+  ],
+  "摔": [
+   "shuāi",
+   "to fall; to tumble"
+  ],
+  "七": [
+   "qī",
+   "seven"
+  ],
+  "可": [
+   "kě",
+   "but; yet; used for emphasis"
+  ],
+  "脚": [
+   "jiǎo",
+   "foot"
+  ],
+  "整": [
+   "zhěng",
+   "whole"
+  ],
+  "圈": [
+   "quān",
+   "circle; lap"
+  ],
+  "拍": [
+   "pāi",
+   "to clap; to take (a photo)"
+  ],
+  "道理": [
+   "dàolǐ",
+   "reason; principle"
+  ],
+  "小镇": [
+   "xiǎozhèn",
+   "small town"
+  ],
+  "认识": [
+   "rènshi",
+   "to know (a person); to recognize"
+  ],
+  "打": [
+   "dǎ",
+   "to hit; to play (ball); to make (a call)"
+  ],
+  "鱼": [
+   "yú",
+   "fish"
+  ],
+  "一辈子": [
+   "yí bèizi",
+   "all one’s life"
+  ],
+  "船": [
+   "chuán",
+   "boat; ship"
+  ],
+  "星期": [
+   "xīngqī",
+   "week"
+  ],
+  "生活": [
+   "shēnghuó",
+   "life; to live"
+  ],
+  "那样": [
+   "nàyàng",
+   "that way; like that"
+  ],
+  "当": [
+   "dāng",
+   "when; to be"
+  ],
+  "粥": [
+   "zhōu",
+   "porridge"
+  ],
+  "感冒": [
+   "gǎnmào",
+   "to catch a cold; cold (illness)"
+  ],
+  "姜": [
+   "jiāng",
+   "ginger"
+  ],
+  "烫": [
+   "tàng",
+   "hot to the touch"
+  ],
+  "好多": [
+   "hǎoduō",
+   "so many; a lot of"
+  ],
+  "联系": [
+   "liánxì",
+   "to contact"
+  ],
+  "换": [
+   "huàn",
+   "to exchange; to change; to switch"
+  ],
+  "上班": [
+   "shàngbān",
+   "to go to work; to be on duty"
+  ],
+  "努力": [
+   "nǔlì",
+   "to work hard; to make an effort; hardworking"
+  ],
+  "文件": [
+   "wénjiàn",
+   "document"
+  ],
+  "删": [
+   "shān",
+   "to delete"
+  ],
+  "组长": [
+   "zǔzhǎng",
+   "team leader"
+  ],
+  "屏幕": [
+   "píngmù",
+   "screen"
+  ],
+  "急": [
+   "jí",
+   "anxious; worried; urgent; impatient"
+  ],
+  "恢复": [
+   "huīfù",
+   "to recover; to restore"
+  ],
+  "备份": [
+   "bèifèn",
+   "to back up; backup"
+  ],
+  "留": [
+   "liú",
+   "to stay; to keep"
+  ],
+  "演唱会": [
+   "yǎnchànghuì",
+   "concert"
+  ],
+  "早": [
+   "zǎo",
+   "early; morning"
+  ],
+  "体育馆": [
+   "tǐyùguǎn",
+   "gymnasium; stadium"
+  ],
+  "感觉": [
+   "gǎnjué",
+   "feeling"
+  ],
+  "受": [
+   "shòu",
+   "to receive; to suffer; to bear"
+  ],
+  "口袋": [
+   "kǒudài",
+   "pocket"
+  ],
+  "敢": [
+   "gǎn",
+   "to dare"
+  ],
+  "唱": [
+   "chàng",
+   "to sing"
+  ],
+  "永远": [
+   "yǒngyuǎn",
+   "forever"
+  ],
+  "好意": [
+   "hǎoyì",
+   "kindness; good intentions"
+  ],
+  "毕业": [
+   "bìyè",
+   "to graduate"
+  ],
+  "山村": [
+   "shāncūn",
+   "mountain village"
+  ],
+  "教室": [
+   "jiàoshì",
+   "classroom"
+  ],
+  "的话": [
+   "dehuà",
+   "if (conditional particle)"
+  ],
+  "暖气": [
+   "nuǎnqì",
+   "heating"
+  ],
+  "柴": [
+   "chái",
+   "firewood"
+  ],
+  "你们": [
+   "nǐmen",
+   "you (plural)"
+  ],
+  "不用": [
+   "búyòng",
+   "need not; no need"
+  ],
+  "老师": [
+   "lǎoshī",
+   "teacher"
+  ],
+  "忘记": [
+   "wàngjì",
+   "to forget"
+  ],
+  "常": [
+   "cháng",
+   "often; frequently; constant"
+  ],
+  "幅": [
+   "fú",
+   "measure word (pictures)"
+  ],
+  "店主": [
+   "diànzhǔ",
+   "shop owner"
+  ],
+  "可惜": [
+   "kěxī",
+   "a pity"
+  ],
+  "随口": [
+   "suíkǒu",
+   "casually (speaking)"
+  ],
+  "丢失": [
+   "diūshī",
+   "to lose"
+  ],
+  "戒指": [
+   "jièzhi",
+   "ring"
+  ],
+  "摘": [
+   "zhāi",
+   "to pick; to remove"
+  ],
+  "大家": [
+   "dàjiā",
+   "everybody"
+  ],
+  "丢": [
+   "diū",
+   "to lose; to throw away"
+  ],
+  "另": [
+   "lìng",
+   "another"
+  ],
+  "整理": [
+   "zhěnglǐ",
+   "to tidy up"
+  ],
+  "枚": [
+   "méi",
+   "measure word (rings, coins)"
+  ],
+  "眼泪": [
+   "yǎnlèi",
+   "tears"
+  ],
+  "高中": [
+   "gāozhōng",
+   "senior high school"
+  ],
+  "本子": [
+   "běnzi",
+   "notebook"
+  ],
+  "满": [
+   "mǎn",
+   "full"
+  ],
+  "帮助": [
+   "bāngzhù",
+   "to help; assistance"
+  ],
+  "传": [
+   "chuán",
+   "to pass on"
+  ],
+  "去世": [
+   "qùshì",
+   "to pass away"
+  ],
+  "疼": [
+   "téng",
+   "sore; painful; to ache"
+  ],
+  "搭": [
+   "dā",
+   "to set up; to build"
+  ],
+  "窝": [
+   "wō",
+   "nest"
+  ],
+  "儿子": [
+   "érzi",
+   "son"
+  ],
+  "肯": [
+   "kěn",
+   "to be willing"
+  ],
+  "附近": [
+   "fùjìn",
+   "nearby; neighborhood"
+  ],
+  "办": [
+   "bàn",
+   "to handle; to do; to set up"
+  ],
+  "卡": [
+   "kǎ",
+   "card (bank, ID, etc.); to be stuck"
+  ],
+  "超市": [
+   "chāoshì",
+   "supermarket"
+  ],
+  "收银员": [
+   "shōuyínyuán",
+   "cashier"
+  ],
+  "同学": [
+   "tóngxué",
+   "classmate"
+  ],
+  "主动": [
+   "zhǔdòng",
+   "proactively"
+  ],
+  "纠正": [
+   "jiūzhèng",
+   "to correct"
+  ],
+  "发音": [
+   "fāyīn",
+   "pronunciation"
+  ],
+  "同样": [
+   "tóngyàng",
+   "same"
+  ],
+  "长椅": [
+   "chángyǐ",
+   "bench"
+  ],
+  "贴": [
+   "tiē",
+   "to stick"
+  ],
+  "别的": [
+   "biéde",
+   "other; else"
+  ],
+  "有意思": [
+   "yǒu yìsi",
+   "interesting; fun"
+  ],
+  "帖子": [
+   "tiězi",
+   "online post"
+  ],
+  "蛋糕": [
+   "dàngāo",
+   "cake"
+  ],
+  "奶油": [
+   "nǎiyóu",
+   "cream"
+  ],
+  "化": [
+   "huà",
+   "to melt; to change"
+  ],
+  "帮忙": [
+   "bāngmáng",
+   "to help; to lend a hand"
+  ],
+  "香": [
+   "xiāng",
+   "fragrant"
   ]
  },
  "stories": [
   {
    "id": "cat-fridge",
    "title": "冰箱里的猫",
+   "titleTokens": [
+    "冰箱",
+    "里",
+    "的",
+    "猫"
+   ],
    "paragraphs": [
     [
      "小",
@@ -2853,6 +3599,12 @@
   {
    "id": "last-subway",
    "title": "最后一班地铁",
+   "titleTokens": [
+    "最后",
+    "一",
+    "班",
+    "地铁"
+   ],
    "paragraphs": [
     [
      "晚上",
@@ -2943,6 +3695,11 @@
   {
    "id": "grandma-dumplings",
    "title": "奶奶的饺子",
+   "titleTokens": [
+    "奶奶",
+    "的",
+    "饺子"
+   ],
    "paragraphs": [
     [
      "我",
@@ -3029,6 +3786,11 @@
   {
    "id": "night-market-gift",
    "title": "夜市的礼物",
+   "titleTokens": [
+    "夜市",
+    "的",
+    "礼物"
+   ],
    "paragraphs": [
     [
      "周末",
@@ -3129,6 +3891,12 @@
   {
    "id": "rainy-umbrella",
    "title": "雨天的伞",
+   "titleTokens": [
+    "雨",
+    "天",
+    "的",
+    "伞"
+   ],
    "paragraphs": [
     [
      "下午",
@@ -3240,6 +4008,13 @@
   {
    "id": "dog-door",
    "title": "会开门的狗",
+   "titleTokens": [
+    "会",
+    "开",
+    "门",
+    "的",
+    "狗"
+   ],
    "paragraphs": [
     [
      "我",
@@ -3343,6 +4118,11 @@
   {
    "id": "wrong-train",
    "title": "错误的火车",
+   "titleTokens": [
+    "错误",
+    "的",
+    "火车"
+   ],
    "paragraphs": [
     [
      "我",
@@ -3453,6 +4233,13 @@
   {
    "id": "phone-tea",
    "title": "手机掉进茶里",
+   "titleTokens": [
+    "手机",
+    "掉",
+    "进",
+    "茶",
+    "里"
+   ],
    "paragraphs": [
     [
      "我",
@@ -3551,6 +4338,11 @@
   {
    "id": "neighbor-piano",
    "title": "邻居的钢琴",
+   "titleTokens": [
+    "邻居",
+    "的",
+    "钢琴"
+   ],
    "paragraphs": [
     [
      "我",
@@ -3659,6 +4451,11 @@
   {
    "id": "mooncake-mixup",
    "title": "中秋节的月饼",
+   "titleTokens": [
+    "中秋节",
+    "的",
+    "月饼"
+   ],
    "paragraphs": [
     [
      "中秋节",
@@ -3748,6 +4545,13 @@
   {
    "id": "bus-wallet",
    "title": "公交车上的钱包",
+   "titleTokens": [
+    "公交车",
+    "上",
+    "的",
+    "钱",
+    "包"
+   ],
    "paragraphs": [
     [
      "我",
@@ -3850,6 +4654,12 @@
   {
    "id": "beach-hat",
    "title": "海边的帽子",
+   "titleTokens": [
+    "海",
+    "边",
+    "的",
+    "帽子"
+   ],
    "paragraphs": [
     [
      "去年",
@@ -3961,6 +4771,10 @@
   {
    "id": "learn-cooking",
    "title": "学习做饭",
+   "titleTokens": [
+    "学习",
+    "做饭"
+   ],
    "paragraphs": [
     [
      "我",
@@ -4070,6 +4884,11 @@
   {
    "id": "door-box",
    "title": "门口的箱子",
+   "titleTokens": [
+    "门口",
+    "的",
+    "箱子"
+   ],
    "paragraphs": [
     [
      "早上",
@@ -4189,6 +5008,12 @@
   {
    "id": "panda-day",
    "title": "熊猫的一天",
+   "titleTokens": [
+    "熊猫",
+    "的",
+    "一",
+    "天"
+   ],
    "paragraphs": [
     [
      "动物园",
@@ -4284,6 +5109,10 @@
   {
    "id": "kite-contest",
    "title": "风筝比赛",
+   "titleTokens": [
+    "风筝",
+    "比赛"
+   ],
    "paragraphs": [
     [
      "春天",
@@ -4387,6 +5216,11 @@
   {
    "id": "bookstore-cat",
    "title": "书店的猫",
+   "titleTokens": [
+    "书店",
+    "的",
+    "猫"
+   ],
    "paragraphs": [
     [
      "街",
@@ -4493,6 +5327,13 @@
   {
    "id": "elevator",
    "title": "电梯里的两分钟",
+   "titleTokens": [
+    "电梯",
+    "里",
+    "的",
+    "两",
+    "分钟"
+   ],
    "paragraphs": [
     [
      "我",
@@ -4614,6 +5455,11 @@
   {
    "id": "noodle-shop",
    "title": "一碗面",
+   "titleTokens": [
+    "一",
+    "碗",
+    "面"
+   ],
    "paragraphs": [
     [
      "深夜",
@@ -4723,6 +5569,9 @@
   {
    "id": "stars",
    "title": "星星",
+   "titleTokens": [
+    "星星"
+   ],
    "paragraphs": [
     [
      "小时候",
@@ -4831,6 +5680,12 @@
   {
    "id": "lost-keys",
    "title": "找回的钥匙",
+   "titleTokens": [
+    "找",
+    "回",
+    "的",
+    "钥匙"
+   ],
    "paragraphs": [
     [
      "早上",
@@ -4937,6 +5792,11 @@
   {
    "id": "chess-game",
    "title": "一盘棋",
+   "titleTokens": [
+    "一",
+    "盘",
+    "棋"
+   ],
    "paragraphs": [
     [
      "公园",
@@ -5036,6 +5896,12 @@
   {
    "id": "balcony-flowers",
    "title": "阳台上的花",
+   "titleTokens": [
+    "阳台",
+    "上",
+    "的",
+    "花"
+   ],
    "paragraphs": [
     [
      "我",
@@ -5120,6 +5986,11 @@
   {
    "id": "library-note",
    "title": "图书馆的纸条",
+   "titleTokens": [
+    "图书馆",
+    "的",
+    "纸条"
+   ],
    "paragraphs": [
     [
      "我",
@@ -5226,6 +6097,12 @@
   {
    "id": "night-bakery",
    "title": "深夜的面包店",
+   "titleTokens": [
+    "深夜",
+    "的",
+    "面包",
+    "店"
+   ],
    "paragraphs": [
     [
      "晚上",
@@ -5340,6 +6217,11 @@
   {
    "id": "one-shoe",
    "title": "一只鞋",
+   "titleTokens": [
+    "一",
+    "只",
+    "鞋"
+   ],
    "paragraphs": [
     [
      "早上",
@@ -5441,6 +6323,12 @@
   {
    "id": "kitten-name",
    "title": "小猫的名字",
+   "titleTokens": [
+    "小",
+    "猫",
+    "的",
+    "名字"
+   ],
    "paragraphs": [
     [
      "我",
@@ -5543,6 +6431,12 @@
   {
    "id": "first-swim",
    "title": "第一次游泳",
+   "titleTokens": [
+    "第",
+    "一",
+    "次",
+    "游泳"
+   ],
    "paragraphs": [
     [
      "小时候",
@@ -5634,6 +6528,13 @@
   {
    "id": "mountain-sunrise",
    "title": "山上的日出",
+   "titleTokens": [
+    "山",
+    "上",
+    "的",
+    "日",
+    "出"
+   ],
    "paragraphs": [
     [
      "我",
@@ -5736,6 +6637,12 @@
   {
    "id": "lost-email",
    "title": "发错的邮件",
+   "titleTokens": [
+    "发",
+    "错",
+    "的",
+    "邮件"
+   ],
    "paragraphs": [
     [
      "我",
@@ -5834,6 +6741,12 @@
   {
    "id": "coffee-mistake",
    "title": "咖啡店的错误",
+   "titleTokens": [
+    "咖啡",
+    "店",
+    "的",
+    "错误"
+   ],
    "paragraphs": [
     [
      "早上",
@@ -5941,6 +6854,12 @@
   {
    "id": "phone-dead",
    "title": "手机没电了",
+   "titleTokens": [
+    "手机",
+    "没",
+    "电",
+    "了"
+   ],
    "paragraphs": [
     [
      "我",
@@ -6059,6 +6978,11 @@
   {
    "id": "first-snow",
    "title": "初雪的早晨",
+   "titleTokens": [
+    "初雪",
+    "的",
+    "早晨"
+   ],
    "paragraphs": [
     [
      "早上",
@@ -6163,6 +7087,12 @@
   {
    "id": "missed-bus",
    "title": "错过的公交车",
+   "titleTokens": [
+    "错",
+    "过",
+    "的",
+    "公交车"
+   ],
    "paragraphs": [
     [
      "我",
@@ -6273,6 +7203,13 @@
   {
    "id": "soup-taste",
    "title": "一碗汤的味道",
+   "titleTokens": [
+    "一",
+    "碗",
+    "汤",
+    "的",
+    "味道"
+   ],
    "paragraphs": [
     [
      "我",
@@ -6377,6 +7314,13 @@
   {
    "id": "first-job",
    "title": "打工的第一天",
+   "titleTokens": [
+    "打工",
+    "的",
+    "第",
+    "一",
+    "天"
+   ],
    "paragraphs": [
     [
      "第",
@@ -6488,6 +7432,10 @@
   {
    "id": "red-balloon",
    "title": "红气球",
+   "titleTokens": [
+    "红",
+    "气球"
+   ],
    "paragraphs": [
     [
      "地铁",
@@ -6606,6 +7554,13 @@
   {
    "id": "tree-thirty",
    "title": "三十岁的树",
+   "titleTokens": [
+    "三",
+    "十",
+    "岁",
+    "的",
+    "树"
+   ],
    "paragraphs": [
     [
      "我",
@@ -6717,6 +7672,12 @@
   {
    "id": "wrong-door",
    "title": "走错的门",
+   "titleTokens": [
+    "走",
+    "错",
+    "的",
+    "门"
+   ],
    "paragraphs": [
     [
      "我",
@@ -6825,6 +7786,10 @@
   {
    "id": "birthday-noodles",
    "title": "生日面",
+   "titleTokens": [
+    "生日",
+    "面"
+   ],
    "paragraphs": [
     [
      "妈妈",
@@ -6939,6 +7904,10 @@
   {
    "id": "bus-driver",
    "title": "公交车司机",
+   "titleTokens": [
+    "公交车",
+    "司机"
+   ],
    "paragraphs": [
     [
      "每",
@@ -7064,6 +8033,12 @@
   {
    "id": "handwritten-letter",
    "title": "手写的信",
+   "titleTokens": [
+    "手",
+    "写",
+    "的",
+    "信"
+   ],
    "paragraphs": [
     [
      "我",
@@ -7181,6 +8156,13 @@
   {
    "id": "rooftop-garden",
    "title": "楼顶的菜园",
+   "titleTokens": [
+    "楼",
+    "顶",
+    "的",
+    "菜",
+    "园"
+   ],
    "paragraphs": [
     [
      "我",
@@ -7301,6 +8283,11 @@
   {
    "id": "exam-night",
    "title": "考试前夜",
+   "titleTokens": [
+    "考试",
+    "前",
+    "夜"
+   ],
    "paragraphs": [
     [
      "考试",
@@ -7427,6 +8414,11 @@
   {
    "id": "library-sound",
    "title": "图书馆的声音",
+   "titleTokens": [
+    "图书馆",
+    "的",
+    "声音"
+   ],
    "paragraphs": [
     [
      "在",
@@ -7557,6 +8549,11 @@
   {
    "id": "cat-morning",
    "title": "猫的早晨",
+   "titleTokens": [
+    "猫",
+    "的",
+    "早晨"
+   ],
    "paragraphs": [
     [
      "六",
@@ -7672,6 +8669,12 @@
   {
    "id": "park-old-man",
    "title": "公园里的老人",
+   "titleTokens": [
+    "公园",
+    "里",
+    "的",
+    "老人"
+   ],
    "paragraphs": [
     [
      "公园",
@@ -7813,6 +8816,12 @@
   {
    "id": "subway-seat",
    "title": "地铁上的座位",
+   "titleTokens": [
+    "地铁",
+    "上",
+    "的",
+    "座位"
+   ],
    "paragraphs": [
     [
      "下班",
@@ -7929,6 +8938,12 @@
   {
    "id": "car-wash-boy",
    "title": "洗车的男孩",
+   "titleTokens": [
+    "洗",
+    "车",
+    "的",
+    "男孩"
+   ],
    "paragraphs": [
     [
      "楼",
@@ -8060,6 +9075,12 @@
   {
    "id": "departure",
    "title": "出发的那天",
+   "titleTokens": [
+    "出发",
+    "的",
+    "那",
+    "天"
+   ],
    "paragraphs": [
     [
      "我",
@@ -8191,6 +9212,3359 @@
      "很",
      "多",
      "了",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "old-camera",
+   "title": "老相机",
+   "titleTokens": [
+    "老",
+    "相机"
+   ],
+   "paragraphs": [
+    [
+     "搬家",
+     "的",
+     "时候",
+     "，",
+     "我",
+     "在",
+     "一",
+     "个",
+     "旧",
+     "箱子",
+     "里",
+     "找",
+     "到",
+     "一",
+     "台",
+     "相机",
+     "。",
+     "它",
+     "是",
+     "爷爷",
+     "的",
+     "，",
+     "很",
+     "重",
+     "，",
+     "也",
+     "很",
+     "旧",
+     "。"
+    ],
+    [
+     "我",
+     "打开",
+     "相机",
+     "，",
+     "里面",
+     "还",
+     "有",
+     "一",
+     "卷",
+     "没",
+     "洗",
+     "的",
+     "照片",
+     "。",
+     "我",
+     "找",
+     "了",
+     "很",
+     "久",
+     "，",
+     "才",
+     "找",
+     "到",
+     "一",
+     "家",
+     "能",
+     "洗",
+     "这",
+     "种",
+     "照片",
+     "的",
+     "店",
+     "。"
+    ],
+    [
+     "一",
+     "周",
+     "后",
+     "，",
+     "照片",
+     "洗",
+     "好",
+     "了",
+     "。",
+     "第",
+     "一",
+     "张",
+     "是",
+     "年轻",
+     "时",
+     "的",
+     "爷爷",
+     "，",
+     "他",
+     "站",
+     "在",
+     "一",
+     "棵",
+     "树",
+     "下",
+     "，",
+     "笑",
+     "得",
+     "很",
+     "开心",
+     "。",
+     "旁边",
+     "是",
+     "一",
+     "个",
+     "女孩",
+     "，",
+     "不",
+     "是",
+     "奶奶",
+     "。"
+    ],
+    [
+     "我",
+     "拿",
+     "着",
+     "照片",
+     "去",
+     "问",
+     "奶奶",
+     "。",
+     "她",
+     "看",
+     "了",
+     "很",
+     "久",
+     "，",
+     "笑",
+     "了",
+     "：",
+     "“",
+     "那",
+     "是",
+     "我",
+     "。",
+     "那",
+     "时候",
+     "我们",
+     "还",
+     "只是",
+     "朋友",
+     "。",
+     "”"
+    ],
+    [
+     "原来",
+     "，",
+     "有些",
+     "故事",
+     "，",
+     "要",
+     "等",
+     "很",
+     "多",
+     "年",
+     "才",
+     "被",
+     "别人",
+     "看见",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "first-northern-winter",
+   "title": "北方的第一个冬天",
+   "titleTokens": [
+    "北方",
+    "的",
+    "第",
+    "一",
+    "个",
+    "冬天"
+   ],
+   "paragraphs": [
+    [
+     "我",
+     "从",
+     "南方",
+     "搬",
+     "到",
+     "北方",
+     "，",
+     "第",
+     "一",
+     "个",
+     "冬天",
+     "，",
+     "我",
+     "什么",
+     "都",
+     "不",
+     "懂",
+     "。"
+    ],
+    [
+     "雪",
+     "下",
+     "了",
+     "一",
+     "夜",
+     "。",
+     "早上",
+     "，",
+     "我",
+     "穿",
+     "着",
+     "薄",
+     "外套",
+     "出门",
+     "，",
+     "冷",
+     "得",
+     "发抖",
+     "。"
+    ],
+    [
+     "楼",
+     "下",
+     "的",
+     "阿姨",
+     "看见",
+     "我",
+     "，",
+     "摇",
+     "摇",
+     "头",
+     "，",
+     "把",
+     "我",
+     "拉",
+     "回",
+     "她",
+     "的",
+     "家",
+     "。",
+     "她",
+     "给",
+     "了",
+     "我",
+     "一",
+     "杯",
+     "热",
+     "茶",
+     "，",
+     "还",
+     "借",
+     "给",
+     "我",
+     "一",
+     "件",
+     "厚",
+     "外套",
+     "。"
+    ],
+    [
+     "她",
+     "说",
+     "：",
+     "“",
+     "年轻",
+     "人",
+     "，",
+     "在",
+     "这里",
+     "，",
+     "冬天",
+     "要",
+     "认真",
+     "对待",
+     "。",
+     "”"
+    ],
+    [
+     "那个",
+     "冬天",
+     "很",
+     "长",
+     "，",
+     "可是",
+     "我",
+     "不",
+     "再",
+     "害怕",
+     "。",
+     "我",
+     "学",
+     "会",
+     "了",
+     "穿",
+     "厚",
+     "衣服",
+     "，",
+     "也",
+     "学",
+     "会",
+     "了",
+     "在",
+     "下",
+     "雪",
+     "的",
+     "时候",
+     "，",
+     "给",
+     "楼",
+     "下",
+     "的",
+     "阿姨",
+     "带",
+     "一",
+     "点",
+     "水果",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "lunar-new-year-alone",
+   "title": "一个人的春节",
+   "titleTokens": [
+    "一",
+    "个",
+    "人",
+    "的",
+    "春节"
+   ],
+   "paragraphs": [
+    [
+     "那",
+     "是",
+     "我",
+     "第",
+     "一",
+     "次",
+     "在",
+     "国",
+     "外",
+     "过",
+     "春节",
+     "。",
+     "没有",
+     "家人",
+     "，",
+     "也",
+     "没有",
+     "假期",
+     "，",
+     "只有",
+     "一",
+     "场",
+     "很",
+     "普通",
+     "的",
+     "考试",
+     "。"
+    ],
+    [
+     "考试",
+     "结束",
+     "后",
+     "，",
+     "我",
+     "一",
+     "个",
+     "人",
+     "回",
+     "到",
+     "宿舍",
+     "，",
+     "准备",
+     "像",
+     "平常",
+     "一样",
+     "吃",
+     "晚饭",
+     "。"
+    ],
+    [
+     "打开",
+     "门",
+     "的",
+     "时候",
+     "，",
+     "我",
+     "愣",
+     "住",
+     "了",
+     "：",
+     "几",
+     "个",
+     "朋友",
+     "站",
+     "在",
+     "房间",
+     "里",
+     "，",
+     "桌",
+     "上",
+     "全",
+     "是",
+     "饺子",
+     "，",
+     "有的",
+     "很",
+     "漂亮",
+     "，",
+     "有的",
+     "像",
+     "石头",
+     "。"
+    ],
+    [
+     "他们",
+     "笑",
+     "着",
+     "说",
+     "：",
+     "“",
+     "我们",
+     "不",
+     "知道",
+     "你",
+     "在",
+     "家乡",
+     "怎么",
+     "过",
+     "春节",
+     "，",
+     "但是",
+     "我们",
+     "想",
+     "和",
+     "你",
+     "一起",
+     "过",
+     "。",
+     "”"
+    ],
+    [
+     "那",
+     "天",
+     "晚上",
+     "，",
+     "我们",
+     "一边",
+     "吃",
+     "一边",
+     "说",
+     "家乡",
+     "的",
+     "事",
+     "。",
+     "我",
+     "忽然",
+     "明白",
+     "，",
+     "家人",
+     "有",
+     "时候",
+     "不",
+     "一定",
+     "是",
+     "生",
+     "下来",
+     "就",
+     "有的",
+     "，",
+     "也",
+     "可以",
+     "是",
+     "一起",
+     "包",
+     "饺子",
+     "的",
+     "人",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "mountain-post-office",
+   "title": "山顶的邮局",
+   "titleTokens": [
+    "山",
+    "顶",
+    "的",
+    "邮局"
+   ],
+   "paragraphs": [
+    [
+     "去年",
+     "秋天",
+     "，",
+     "我",
+     "一",
+     "个",
+     "人",
+     "去",
+     "爬",
+     "山",
+     "。",
+     "走",
+     "到",
+     "半山腰",
+     "，",
+     "我",
+     "看见",
+     "一",
+     "间",
+     "很",
+     "小",
+     "的",
+     "房子",
+     "，",
+     "上面",
+     "写",
+     "着",
+     "“",
+     "邮局",
+     "”",
+     "。"
+    ],
+    [
+     "我",
+     "很",
+     "惊讶",
+     "：",
+     "这里",
+     "怎么",
+     "会",
+     "有",
+     "邮局",
+     "？",
+     "里面",
+     "只有",
+     "一",
+     "个",
+     "老人",
+     "。",
+     "他",
+     "说",
+     "，",
+     "这个",
+     "邮局",
+     "已经",
+     "在",
+     "这里",
+     "四",
+     "十",
+     "年",
+     "了",
+     "。"
+    ],
+    [
+     "他",
+     "问",
+     "我",
+     "：",
+     "“",
+     "想",
+     "给",
+     "未来",
+     "的",
+     "自己",
+     "写",
+     "一",
+     "封",
+     "信",
+     "吗",
+     "？",
+     "明年",
+     "的",
+     "今天",
+     "，",
+     "我",
+     "会",
+     "把",
+     "它",
+     "寄",
+     "给",
+     "你",
+     "。",
+     "”"
+    ],
+    [
+     "我",
+     "写",
+     "了",
+     "一",
+     "张",
+     "纸",
+     "：",
+     "希望",
+     "你",
+     "还",
+     "在",
+     "走路",
+     "，",
+     "还",
+     "在",
+     "喜欢",
+     "山",
+     "。",
+     "我",
+     "把",
+     "信",
+     "交给",
+     "他",
+     "，",
+     "付",
+     "了",
+     "钱",
+     "，",
+     "继续",
+     "上",
+     "山",
+     "。"
+    ],
+    [
+     "一",
+     "年",
+     "后",
+     "，",
+     "我",
+     "真",
+     "的",
+     "收到",
+     "那",
+     "封",
+     "信",
+     "。",
+     "信",
+     "封",
+     "很",
+     "旧",
+     "，",
+     "字",
+     "有",
+     "一",
+     "点",
+     "模糊",
+     "。",
+     "老人",
+     "的",
+     "邮局",
+     "，",
+     "原来",
+     "一直",
+     "都",
+     "在",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "wrong-parcel",
+   "title": "送错的包裹",
+   "titleTokens": [
+    "送",
+    "错",
+    "的",
+    "包裹"
+   ],
+   "paragraphs": [
+    [
+     "那",
+     "天",
+     "晚上",
+     "，",
+     "有",
+     "人",
+     "敲",
+     "我",
+     "的",
+     "门",
+     "。",
+     "是",
+     "一",
+     "个",
+     "快",
+     "递",
+     "员",
+     "，",
+     "他",
+     "手",
+     "里",
+     "拿",
+     "着",
+     "一",
+     "个",
+     "大",
+     "箱子",
+     "。"
+    ],
+    [
+     "他",
+     "说",
+     "：",
+     "“",
+     "请问",
+     "这里",
+     "是",
+     "十",
+     "八",
+     "号",
+     "吗",
+     "？",
+     "”",
+     "我",
+     "说",
+     "：",
+     "“",
+     "这里",
+     "是",
+     "十",
+     "二",
+     "号",
+     "。",
+     "”"
+    ],
+    [
+     "他",
+     "看",
+     "了",
+     "看",
+     "地址",
+     "，",
+     "叹",
+     "了",
+     "一口气",
+     "：",
+     "“",
+     "我",
+     "今天",
+     "已经",
+     "跑",
+     "了",
+     "很",
+     "多",
+     "地方",
+     "了",
+     "。",
+     "”"
+    ],
+    [
+     "我",
+     "说",
+     "：",
+     "“",
+     "要",
+     "不要",
+     "先",
+     "喝",
+     "点",
+     "水",
+     "？",
+     "”",
+     "他",
+     "犹豫",
+     "了",
+     "一下",
+     "，",
+     "点",
+     "了",
+     "点头",
+     "。"
+    ],
+    [
+     "后来",
+     "我们",
+     "一起",
+     "看",
+     "地图",
+     "，",
+     "发现",
+     "地址",
+     "写",
+     "错",
+     "了",
+     "一",
+     "个",
+     "数",
+     "字",
+     "。",
+     "他",
+     "离开",
+     "的",
+     "时候",
+     "，",
+     "天",
+     "已经",
+     "全",
+     "黑",
+     "了",
+     "。"
+    ],
+    [
+     "我",
+     "不",
+     "知道",
+     "那个",
+     "箱子",
+     "最后",
+     "有",
+     "没有",
+     "送",
+     "到",
+     "，",
+     "可是",
+     "我",
+     "记得",
+     "他",
+     "说",
+     "的",
+     "一",
+     "句",
+     "话",
+     "：",
+     "“",
+     "很",
+     "少",
+     "有",
+     "人",
+     "请",
+     "我",
+     "喝",
+     "水",
+     "。",
+     "”"
+    ]
+   ]
+  },
+  {
+   "id": "after-failing",
+   "title": "考试失败以后",
+   "titleTokens": [
+    "考试",
+    "失败",
+    "以后"
+   ],
+   "paragraphs": [
+    [
+     "大学",
+     "二",
+     "年级",
+     "的",
+     "时候",
+     "，",
+     "我",
+     "数学",
+     "考试",
+     "只",
+     "拿",
+     "了",
+     "四",
+     "十",
+     "分",
+     "。",
+     "那",
+     "是",
+     "我",
+     "第",
+     "一",
+     "次",
+     "真",
+     "正",
+     "失败",
+     "。"
+    ],
+    [
+     "我",
+     "难过",
+     "了",
+     "好",
+     "几",
+     "天",
+     "，",
+     "后来",
+     "去",
+     "找",
+     "了",
+     "教授",
+     "。",
+     "他",
+     "没有",
+     "安慰",
+     "我",
+     "，",
+     "只",
+     "问",
+     "：",
+     "“",
+     "你",
+     "觉得",
+     "你",
+     "学",
+     "懂",
+     "了",
+     "吗",
+     "？",
+     "”"
+    ],
+    [
+     "我",
+     "想",
+     "了",
+     "很",
+     "久",
+     "，",
+     "说",
+     "：",
+     "“",
+     "我",
+     "只是",
+     "记",
+     "住",
+     "了",
+     "怎么",
+     "做",
+     "，",
+     "并",
+     "没有",
+     "真",
+     "的",
+     "懂",
+     "。",
+     "”"
+    ],
+    [
+     "他",
+     "说",
+     "：",
+     "“",
+     "那",
+     "就",
+     "从",
+     "最",
+     "基础",
+     "的",
+     "地方",
+     "重新",
+     "开始",
+     "吧",
+     "。",
+     "”"
+    ],
+    [
+     "那个",
+     "学期",
+     "，",
+     "我",
+     "每",
+     "周",
+     "花",
+     "两",
+     "个",
+     "小时",
+     "，",
+     "只",
+     "做",
+     "最",
+     "简单",
+     "的",
+     "题",
+     "。",
+     "慢慢地",
+     "，",
+     "难",
+     "的",
+     "题",
+     "也",
+     "变",
+     "得",
+     "简单",
+     "了",
+     "。"
+    ],
+    [
+     "第",
+     "二",
+     "年",
+     "，",
+     "我",
+     "拿",
+     "了",
+     "九",
+     "十",
+     "分",
+     "。",
+     "但",
+     "我",
+     "最",
+     "记得",
+     "的",
+     "，",
+     "还是",
+     "那",
+     "四",
+     "十",
+     "分",
+     "，",
+     "因为",
+     "它",
+     "让",
+     "我",
+     "第",
+     "一",
+     "次",
+     "认真",
+     "地",
+     "问",
+     "自己",
+     "：",
+     "我",
+     "真",
+     "的",
+     "懂",
+     "了",
+     "吗",
+     "？"
+    ]
+   ]
+  },
+  {
+   "id": "grandma-radio",
+   "title": "外婆的收音机",
+   "titleTokens": [
+    "外婆",
+    "的",
+    "收音机"
+   ],
+   "paragraphs": [
+    [
+     "外婆",
+     "有",
+     "一",
+     "台",
+     "很",
+     "旧",
+     "的",
+     "收音机",
+     "，",
+     "每",
+     "天",
+     "早上",
+     "她",
+     "都",
+     "要",
+     "听",
+     "。"
+    ],
+    [
+     "后来",
+     "，",
+     "收音机",
+     "坏",
+     "了",
+     "，",
+     "她",
+     "很",
+     "难过",
+     "。",
+     "外婆",
+     "说",
+     "：",
+     "“",
+     "是",
+     "你",
+     "外公",
+     "修",
+     "好",
+     "的",
+     "。",
+     "他",
+     "走",
+     "了",
+     "以后",
+     "，",
+     "就",
+     "没",
+     "人",
+     "会",
+     "修",
+     "了",
+     "。",
+     "”"
+    ],
+    [
+     "我",
+     "把",
+     "收音机",
+     "带",
+     "回",
+     "家",
+     "，",
+     "研究",
+     "了",
+     "很",
+     "久",
+     "。",
+     "网上",
+     "的",
+     "人",
+     "告诉",
+     "我",
+     "，",
+     "这",
+     "种",
+     "零",
+     "件",
+     "已经",
+     "很",
+     "难",
+     "找",
+     "了",
+     "。"
+    ],
+    [
+     "我",
+     "找",
+     "了",
+     "三",
+     "个",
+     "月",
+     "，",
+     "终于",
+     "在",
+     "一",
+     "家",
+     "小",
+     "店",
+     "找",
+     "到",
+     "。",
+     "修",
+     "好",
+     "的",
+     "那",
+     "天",
+     "，",
+     "我",
+     "把",
+     "收音机",
+     "还",
+     "给",
+     "外婆",
+     "。"
+    ],
+    [
+     "她",
+     "打开",
+     "开",
+     "关",
+     "，",
+     "听见",
+     "那个",
+     "熟悉",
+     "的",
+     "声音",
+     "，",
+     "眼睛",
+     "一下",
+     "子",
+     "就",
+     "湿",
+     "了",
+     "。"
+    ],
+    [
+     "她",
+     "小",
+     "声",
+     "说",
+     "：",
+     "“",
+     "还是",
+     "这个",
+     "声音",
+     "。",
+     "”"
+    ]
+   ]
+  },
+  {
+   "id": "learn-bike-thirty",
+   "title": "三十岁学自行车",
+   "titleTokens": [
+    "三",
+    "十",
+    "岁",
+    "学",
+    "自行车"
+   ],
+   "paragraphs": [
+    [
+     "我",
+     "小时候",
+     "没有",
+     "学",
+     "过",
+     "骑",
+     "自行车",
+     "。",
+     "三",
+     "十",
+     "岁",
+     "那",
+     "年",
+     "，",
+     "我",
+     "决定",
+     "学",
+     "会",
+     "。"
+    ],
+    [
+     "我",
+     "在",
+     "公园",
+     "里",
+     "练习",
+     "，",
+     "摔",
+     "了",
+     "很",
+     "多",
+     "次",
+     "。",
+     "旁边",
+     "一",
+     "个",
+     "七",
+     "八",
+     "岁",
+     "的",
+     "孩子",
+     "看",
+     "不",
+     "下去",
+     "了",
+     "，",
+     "跑",
+     "过来",
+     "对",
+     "我",
+     "说",
+     "：",
+     "“",
+     "叔叔",
+     "，",
+     "你",
+     "先",
+     "别",
+     "害怕",
+     "，",
+     "自行车",
+     "会",
+     "知道",
+     "你",
+     "害怕",
+     "。",
+     "”"
+    ],
+    [
+     "我",
+     "不",
+     "太",
+     "相信",
+     "，",
+     "可",
+     "我",
+     "还是",
+     "试",
+     "了",
+     "。",
+     "我",
+     "看",
+     "着",
+     "前面",
+     "，",
+     "不",
+     "再",
+     "看",
+     "脚",
+     "下",
+     "。"
+    ],
+    [
+     "那",
+     "天",
+     "，",
+     "我",
+     "骑",
+     "了",
+     "整",
+     "整",
+     "一",
+     "圈",
+     "。",
+     "小孩",
+     "子",
+     "和",
+     "他",
+     "的",
+     "朋友",
+     "们",
+     "在",
+     "旁边",
+     "拍",
+     "手",
+     "。"
+    ],
+    [
+     "有",
+     "时候",
+     "，",
+     "最",
+     "简单",
+     "的",
+     "道理",
+     "，",
+     "是",
+     "小孩",
+     "教",
+     "给",
+     "我",
+     "的",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "seaside-town",
+   "title": "海边的小镇",
+   "titleTokens": [
+    "海",
+    "边",
+    "的",
+    "小镇"
+   ],
+   "paragraphs": [
+    [
+     "因为",
+     "工作",
+     "很",
+     "累",
+     "，",
+     "我",
+     "一",
+     "个",
+     "人",
+     "去",
+     "了",
+     "一",
+     "个",
+     "很",
+     "小",
+     "的",
+     "海",
+     "边",
+     "小镇",
+     "。"
+    ],
+    [
+     "那里",
+     "没有",
+     "高",
+     "楼",
+     "，",
+     "也",
+     "没有",
+     "地铁",
+     "。",
+     "每",
+     "天",
+     "早上",
+     "，",
+     "我",
+     "只",
+     "做",
+     "一",
+     "件",
+     "事",
+     "：",
+     "坐",
+     "在",
+     "海",
+     "边",
+     "。"
+    ],
+    [
+     "第",
+     "三",
+     "天",
+     "，",
+     "我",
+     "认识",
+     "了",
+     "一",
+     "位",
+     "打",
+     "鱼",
+     "的",
+     "老人",
+     "。",
+     "他",
+     "说",
+     "，",
+     "他",
+     "一辈子",
+     "都",
+     "在",
+     "等",
+     "风",
+     "、",
+     "等",
+     "鱼",
+     "、",
+     "等",
+     "船",
+     "回来",
+     "。"
+    ],
+    [
+     "我",
+     "问",
+     "他",
+     "：",
+     "“",
+     "等",
+     "的",
+     "时候",
+     "不",
+     "无聊",
+     "吗",
+     "？",
+     "”"
+    ],
+    [
+     "他",
+     "笑",
+     "了",
+     "：",
+     "“",
+     "你",
+     "看",
+     "海",
+     "，",
+     "它",
+     "每",
+     "分钟",
+     "都",
+     "不",
+     "一样",
+     "。",
+     "”"
+    ],
+    [
+     "一",
+     "个",
+     "星期",
+     "后",
+     "，",
+     "我",
+     "回去",
+     "工作",
+     "。",
+     "生活",
+     "还是",
+     "那样",
+     "忙",
+     "，",
+     "可是",
+     "当",
+     "我",
+     "着急",
+     "的",
+     "时候",
+     "，",
+     "我",
+     "会",
+     "想",
+     "起",
+     "那个",
+     "老人",
+     "，",
+     "想",
+     "起",
+     "海",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "porridge-when-sick",
+   "title": "生病时的一碗粥",
+   "titleTokens": [
+    "生病",
+    "时",
+    "的",
+    "一",
+    "碗",
+    "粥"
+   ],
+   "paragraphs": [
+    [
+     "冬天",
+     "，",
+     "我",
+     "得",
+     "了",
+     "重",
+     "感冒",
+     "，",
+     "三",
+     "天",
+     "没有",
+     "出门",
+     "。"
+    ],
+    [
+     "第",
+     "四",
+     "天",
+     "晚上",
+     "，",
+     "我",
+     "的",
+     "同屋",
+     "回来",
+     "了",
+     "。",
+     "她",
+     "什么",
+     "也",
+     "没",
+     "说",
+     "，",
+     "走",
+     "进",
+     "厨房",
+     "，",
+     "开始",
+     "煮",
+     "东西",
+     "。"
+    ],
+    [
+     "半",
+     "个",
+     "小时",
+     "以后",
+     "，",
+     "她",
+     "端",
+     "来",
+     "一",
+     "碗",
+     "粥",
+     "，",
+     "里面",
+     "有",
+     "姜",
+     "和",
+     "鸡蛋",
+     "。"
+    ],
+    [
+     "“",
+     "我",
+     "妈妈",
+     "生病",
+     "的",
+     "时候",
+     "，",
+     "也",
+     "喝",
+     "这个",
+     "。",
+     "”",
+     "她",
+     "说",
+     "。"
+    ],
+    [
+     "粥",
+     "很",
+     "烫",
+     "，",
+     "我",
+     "慢慢地",
+     "喝",
+     "。",
+     "奇怪",
+     "的",
+     "是",
+     "，",
+     "第",
+     "二",
+     "天",
+     "我",
+     "真",
+     "的",
+     "好多",
+     "了",
+     "。"
+    ],
+    [
+     "后来",
+     "她",
+     "搬",
+     "走",
+     "了",
+     "。",
+     "我们",
+     "很",
+     "少",
+     "联系",
+     "，",
+     "可是",
+     "每",
+     "到",
+     "冬天",
+     "生病",
+     "的",
+     "时候",
+     "，",
+     "我",
+     "都",
+     "会",
+     "给",
+     "自己",
+     "煮",
+     "一",
+     "碗",
+     "一样",
+     "的",
+     "粥",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "new-job",
+   "title": "新的工作",
+   "titleTokens": [
+    "新",
+    "的",
+    "工作"
+   ],
+   "paragraphs": [
+    [
+     "我",
+     "换",
+     "了",
+     "一",
+     "份",
+     "新",
+     "工作",
+     "。",
+     "第",
+     "一",
+     "天",
+     "上班",
+     "，",
+     "我",
+     "紧",
+     "张",
+     "得",
+     "早上",
+     "五",
+     "点",
+     "就",
+     "醒",
+     "了",
+     "。"
+    ],
+    [
+     "公司",
+     "里",
+     "的",
+     "人",
+     "都",
+     "很",
+     "忙",
+     "。",
+     "我",
+     "努力",
+     "记",
+     "住",
+     "每",
+     "个",
+     "人",
+     "的",
+     "名字",
+     "，",
+     "可是",
+     "还是",
+     "叫",
+     "错",
+     "了",
+     "好",
+     "几",
+     "次",
+     "。"
+    ],
+    [
+     "下午",
+     "，",
+     "我",
+     "不",
+     "小心",
+     "把",
+     "一",
+     "份",
+     "重要",
+     "的",
+     "文件",
+     "删",
+     "掉",
+     "了",
+     "。",
+     "我",
+     "坐",
+     "在",
+     "那里",
+     "，",
+     "心",
+     "跳",
+     "得",
+     "很",
+     "快",
+     "。"
+    ],
+    [
+     "我",
+     "的",
+     "组长",
+     "走",
+     "过来",
+     "，",
+     "看",
+     "了",
+     "一",
+     "眼",
+     "屏幕",
+     "，",
+     "说",
+     "：",
+     "“",
+     "别",
+     "急",
+     "，",
+     "先",
+     "看",
+     "看",
+     "能",
+     "不",
+     "能",
+     "恢复",
+     "。",
+     "”"
+    ],
+    [
+     "我们",
+     "一起",
+     "找",
+     "回来",
+     "了",
+     "。",
+     "他",
+     "没有",
+     "生气",
+     "，",
+     "只",
+     "说",
+     "了",
+     "一",
+     "句",
+     "：",
+     "“",
+     "下",
+     "次",
+     "，",
+     "重要",
+     "的",
+     "东西",
+     "先",
+     "备份",
+     "。",
+     "”"
+    ],
+    [
+     "下班",
+     "的",
+     "时候",
+     "，",
+     "我",
+     "想",
+     "：",
+     "这个",
+     "地方",
+     "，",
+     "好像",
+     "可以",
+     "留",
+     "下来",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "concert-ticket",
+   "title": "演唱会的票",
+   "titleTokens": [
+    "演唱会",
+    "的",
+    "票"
+   ],
+   "paragraphs": [
+    [
+     "我",
+     "早",
+     "早",
+     "买",
+     "了",
+     "演唱会",
+     "的",
+     "票",
+     "，",
+     "等",
+     "了",
+     "半",
+     "年",
+     "。"
+    ],
+    [
+     "可是",
+     "那",
+     "天",
+     "到",
+     "了",
+     "体育馆",
+     "，",
+     "工作人员",
+     "告诉",
+     "我",
+     "：",
+     "“",
+     "这",
+     "是",
+     "昨天",
+     "的",
+     "票",
+     "。",
+     "”"
+    ],
+    [
+     "我",
+     "站",
+     "在",
+     "门口",
+     "，",
+     "说",
+     "不",
+     "出",
+     "话",
+     "。",
+     "旁边",
+     "一",
+     "个",
+     "人",
+     "看见",
+     "了",
+     "我",
+     "的",
+     "票",
+     "，",
+     "说",
+     "：",
+     "“",
+     "我",
+     "也",
+     "买",
+     "错",
+     "了",
+     "一",
+     "次",
+     "，",
+     "那",
+     "种",
+     "感觉",
+     "真",
+     "的",
+     "很",
+     "难",
+     "受",
+     "。",
+     "”"
+    ],
+    [
+     "他",
+     "从",
+     "口袋",
+     "里",
+     "拿",
+     "出",
+     "一",
+     "张",
+     "票",
+     "：",
+     "“",
+     "我",
+     "多",
+     "了",
+     "一",
+     "张",
+     "，",
+     "给",
+     "你",
+     "吧",
+     "。",
+     "”"
+    ],
+    [
+     "我",
+     "不",
+     "敢",
+     "相信",
+     "。",
+     "他",
+     "说",
+     "：",
+     "“",
+     "认真",
+     "听",
+     "，",
+     "那个",
+     "人",
+     "唱",
+     "得",
+     "很",
+     "好",
+     "。",
+     "”"
+    ],
+    [
+     "那",
+     "场",
+     "演出",
+     "我",
+     "永远",
+     "记得",
+     "。",
+     "不",
+     "是",
+     "因为",
+     "音乐",
+     "，",
+     "是",
+     "因为",
+     "一",
+     "个",
+     "陌生",
+     "人",
+     "的",
+     "好意",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "mountain-school",
+   "title": "山里的学校",
+   "titleTokens": [
+    "山",
+    "里",
+    "的",
+    "学校"
+   ],
+   "paragraphs": [
+    [
+     "大学",
+     "毕业",
+     "那",
+     "年",
+     "，",
+     "我",
+     "去",
+     "一",
+     "个",
+     "山村",
+     "教",
+     "了",
+     "半",
+     "年",
+     "书",
+     "。"
+    ],
+    [
+     "学校",
+     "很",
+     "小",
+     "，",
+     "一",
+     "个",
+     "教室",
+     "里",
+     "有",
+     "三",
+     "个",
+     "年级",
+     "。",
+     "孩子",
+     "们",
+     "的话",
+     "不",
+     "多",
+     "，",
+     "可是",
+     "眼睛",
+     "很",
+     "亮",
+     "。"
+    ],
+    [
+     "冬天",
+     "没有",
+     "暖气",
+     "，",
+     "我",
+     "冷",
+     "得",
+     "写",
+     "字",
+     "都",
+     "发抖",
+     "。",
+     "第",
+     "二",
+     "天",
+     "，",
+     "孩子",
+     "们",
+     "每",
+     "人",
+     "带",
+     "了",
+     "一",
+     "点",
+     "柴",
+     "，",
+     "放",
+     "在",
+     "教室",
+     "后面",
+     "。"
+    ],
+    [
+     "我",
+     "说",
+     "：",
+     "“",
+     "你们",
+     "不用",
+     "这样",
+     "。",
+     "”",
+     "班",
+     "长",
+     "说",
+     "：",
+     "“",
+     "老师",
+     "，",
+     "你",
+     "在",
+     "这里",
+     "，",
+     "我们",
+     "就",
+     "不",
+     "冷",
+     "了",
+     "。",
+     "”"
+    ],
+    [
+     "半",
+     "年",
+     "以后",
+     "我",
+     "要",
+     "走",
+     "的",
+     "时候",
+     "，",
+     "一",
+     "个",
+     "最",
+     "小",
+     "的",
+     "女孩",
+     "送",
+     "给",
+     "我",
+     "一",
+     "张",
+     "画",
+     "。",
+     "画",
+     "上",
+     "是",
+     "我们",
+     "的",
+     "教室",
+     "，",
+     "还",
+     "有",
+     "一",
+     "句",
+     "话",
+     "：",
+     "老师",
+     "，",
+     "别",
+     "忘记",
+     "我们",
+     "。"
+    ],
+    [
+     "我",
+     "一直",
+     "没有",
+     "忘记",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "cafe-painting",
+   "title": "咖啡店里的画",
+   "titleTokens": [
+    "咖啡",
+    "店",
+    "里",
+    "的",
+    "画"
+   ],
+   "paragraphs": [
+    [
+     "我",
+     "常",
+     "去",
+     "一",
+     "家",
+     "咖啡",
+     "店",
+     "。",
+     "墙",
+     "上",
+     "挂",
+     "着",
+     "一",
+     "幅",
+     "画",
+     "：",
+     "一",
+     "个",
+     "女孩",
+     "在",
+     "雨",
+     "里",
+     "等",
+     "车",
+     "。"
+    ],
+    [
+     "有",
+     "一",
+     "天",
+     "，",
+     "店主",
+     "告诉",
+     "我",
+     "，",
+     "那",
+     "是",
+     "她",
+     "女儿",
+     "画",
+     "的",
+     "。",
+     "女孩",
+     "现在",
+     "在",
+     "一",
+     "家",
+     "小",
+     "公司",
+     "工作",
+     "，",
+     "很",
+     "久",
+     "不",
+     "画",
+     "了",
+     "。"
+    ],
+    [
+     "我",
+     "觉得",
+     "很",
+     "可惜",
+     "。",
+     "第",
+     "二",
+     "年",
+     "，",
+     "我",
+     "又",
+     "去",
+     "了",
+     "那",
+     "家",
+     "店",
+     "，",
+     "发现",
+     "画",
+     "不见",
+     "了",
+     "。",
+     "墙",
+     "上",
+     "的",
+     "新",
+     "画",
+     "，",
+     "还是",
+     "一样",
+     "的",
+     "人",
+     "，",
+     "但是",
+     "长",
+     "大",
+     "了",
+     "。"
+    ],
+    [
+     "我",
+     "问",
+     "店主",
+     "：",
+     "“",
+     "她",
+     "又",
+     "开始",
+     "画",
+     "了",
+     "？",
+     "”"
+    ],
+    [
+     "她",
+     "笑",
+     "着",
+     "说",
+     "：",
+     "“",
+     "听",
+     "了",
+     "你",
+     "那",
+     "天",
+     "说",
+     "的话",
+     "，",
+     "她",
+     "回",
+     "家",
+     "又",
+     "拿",
+     "起",
+     "了",
+     "笔",
+     "。",
+     "”"
+    ],
+    [
+     "我",
+     "完",
+     "全",
+     "想",
+     "不",
+     "起",
+     "我",
+     "说",
+     "过",
+     "什么",
+     "。",
+     "也许",
+     "，",
+     "我们",
+     "随口",
+     "的",
+     "一",
+     "句",
+     "话",
+     "，",
+     "别人",
+     "会",
+     "记",
+     "很",
+     "久",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "lost-ring",
+   "title": "丢失的戒指",
+   "titleTokens": [
+    "丢失",
+    "的",
+    "戒指"
+   ],
+   "paragraphs": [
+    [
+     "两",
+     "年",
+     "前",
+     "的",
+     "春天",
+     "，",
+     "妈妈",
+     "在",
+     "院子",
+     "里",
+     "种",
+     "花",
+     "，",
+     "把",
+     "外婆",
+     "留",
+     "给",
+     "她",
+     "的",
+     "戒指",
+     "摘",
+     "下来",
+     "放",
+     "在",
+     "旁边",
+     "。",
+     "后来",
+     "大家",
+     "都",
+     "忙",
+     "起来",
+     "，",
+     "戒指",
+     "就",
+     "不见",
+     "了",
+     "。"
+    ],
+    [
+     "我们",
+     "在",
+     "院子",
+     "里",
+     "找",
+     "了",
+     "一",
+     "个",
+     "晚上",
+     "，",
+     "什么",
+     "也",
+     "没有",
+     "找",
+     "到",
+     "。",
+     "妈妈",
+     "很",
+     "难过",
+     "，",
+     "却",
+     "一直",
+     "说",
+     "：",
+     "“",
+     "没关系",
+     "，",
+     "东西",
+     "丢",
+     "了",
+     "就",
+     "丢",
+     "了",
+     "。",
+     "”"
+    ],
+    [
+     "今年",
+     "，",
+     "我们",
+     "家",
+     "要",
+     "搬",
+     "到",
+     "另",
+     "一",
+     "个",
+     "城市",
+     "。",
+     "整理",
+     "旧",
+     "花",
+     "盆",
+     "的",
+     "时候",
+     "，",
+     "我",
+     "发现",
+     "里面",
+     "有",
+     "一",
+     "个",
+     "亮",
+     "亮",
+     "的",
+     "东西",
+     "。"
+    ],
+    [
+     "是",
+     "那",
+     "枚",
+     "戒指",
+     "。",
+     "它",
+     "一直",
+     "在",
+     "花",
+     "盆",
+     "里",
+     "，",
+     "看",
+     "着",
+     "花",
+     "开",
+     "了",
+     "两",
+     "年",
+     "。"
+    ],
+    [
+     "妈妈",
+     "拿",
+     "着",
+     "戒指",
+     "，",
+     "哭",
+     "了",
+     "很",
+     "久",
+     "。",
+     "这",
+     "一",
+     "次",
+     "，",
+     "是",
+     "开心",
+     "的",
+     "眼泪",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "rain-strangers",
+   "title": "大雨里的陌生人",
+   "titleTokens": [
+    "大",
+    "雨",
+    "里",
+    "的",
+    "陌生",
+    "人"
+   ],
+   "paragraphs": [
+    [
+     "去年",
+     "夏天",
+     "，",
+     "一",
+     "场",
+     "大",
+     "雨",
+     "突然",
+     "来",
+     "了",
+     "。",
+     "我",
+     "站",
+     "在",
+     "地铁",
+     "口",
+     "，",
+     "没有",
+     "伞",
+     "，",
+     "手机",
+     "也",
+     "没有",
+     "电",
+     "。"
+    ],
+    [
+     "旁边",
+     "的",
+     "人",
+     "也",
+     "都",
+     "在",
+     "等",
+     "。",
+     "一",
+     "个",
+     "抱",
+     "着",
+     "孩子",
+     "的",
+     "妈妈",
+     "很",
+     "着急",
+     "，",
+     "孩子",
+     "一直",
+     "在",
+     "哭",
+     "。"
+    ],
+    [
+     "一",
+     "个",
+     "高中",
+     "生",
+     "把",
+     "自己",
+     "的",
+     "伞",
+     "给",
+     "了",
+     "她",
+     "。",
+     "妈妈",
+     "想",
+     "说",
+     "谢谢",
+     "，",
+     "他",
+     "已经",
+     "跑",
+     "进",
+     "雨",
+     "里",
+     "了",
+     "。"
+    ],
+    [
+     "十",
+     "分钟",
+     "后",
+     "，",
+     "他",
+     "回来",
+     "了",
+     "，",
+     "手",
+     "里",
+     "拿",
+     "着",
+     "两",
+     "把",
+     "伞",
+     "：",
+     "“",
+     "旁边",
+     "的",
+     "小",
+     "店",
+     "可以",
+     "借",
+     "伞",
+     "，",
+     "只要",
+     "留",
+     "个",
+     "名字",
+     "。",
+     "”"
+    ],
+    [
+     "那",
+     "天",
+     "，",
+     "很",
+     "多",
+     "人",
+     "都",
+     "借",
+     "到",
+     "了",
+     "伞",
+     "。",
+     "第",
+     "二",
+     "天",
+     "我",
+     "去",
+     "还",
+     "伞",
+     "，",
+     "看见",
+     "本子",
+     "上",
+     "写",
+     "满",
+     "了",
+     "名字",
+     "。",
+     "原来",
+     "，",
+     "最",
+     "简单",
+     "的",
+     "帮助",
+     "，",
+     "也",
+     "可以",
+     "在",
+     "很",
+     "多",
+     "人",
+     "之间",
+     "传",
+     "下去",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "old-mans-dog",
+   "title": "老人的狗",
+   "titleTokens": [
+    "老人",
+    "的",
+    "狗"
+   ],
+   "paragraphs": [
+    [
+     "每",
+     "天",
+     "早上",
+     "，",
+     "张",
+     "爷爷",
+     "都",
+     "带",
+     "着",
+     "他",
+     "的",
+     "狗",
+     "去",
+     "公交",
+     "站",
+     "。",
+     "狗",
+     "叫",
+     "小",
+     "黑",
+     "，",
+     "非常",
+     "听",
+     "话",
+     "。"
+    ],
+    [
+     "去年",
+     "冬天",
+     "，",
+     "张",
+     "爷爷",
+     "生病",
+     "去世",
+     "了",
+     "。",
+     "可是",
+     "小",
+     "黑",
+     "不",
+     "知道",
+     "。",
+     "每",
+     "天",
+     "早上",
+     "，",
+     "它",
+     "还是",
+     "去",
+     "公交",
+     "站",
+     "，",
+     "等",
+     "那",
+     "班",
+     "车",
+     "。"
+    ],
+    [
+     "邻居",
+     "们",
+     "看",
+     "了",
+     "都",
+     "很",
+     "心",
+     "疼",
+     "，",
+     "有",
+     "人",
+     "给",
+     "它",
+     "带",
+     "吃",
+     "的",
+     "，",
+     "有",
+     "人",
+     "给",
+     "它",
+     "搭",
+     "了",
+     "一",
+     "个",
+     "小",
+     "窝",
+     "。"
+    ],
+    [
+     "春天",
+     "的",
+     "时候",
+     "，",
+     "张",
+     "爷爷",
+     "的",
+     "儿子",
+     "来",
+     "了",
+     "，",
+     "想",
+     "带",
+     "小",
+     "黑",
+     "去",
+     "他",
+     "的",
+     "城市",
+     "。",
+     "可是",
+     "小",
+     "黑",
+     "怎么",
+     "也",
+     "不",
+     "肯",
+     "走",
+     "，",
+     "它",
+     "一直",
+     "看",
+     "着",
+     "车站",
+     "。"
+    ],
+    [
+     "后来",
+     "，",
+     "儿子",
+     "也",
+     "留",
+     "了",
+     "下来",
+     "。",
+     "他",
+     "在",
+     "附近",
+     "找",
+     "了",
+     "工作",
+     "，",
+     "每",
+     "天",
+     "早上",
+     "，",
+     "和",
+     "小",
+     "黑",
+     "一起",
+     "去",
+     "公交",
+     "站",
+     "坐",
+     "一会儿",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "first-month-abroad",
+   "title": "第一个月",
+   "titleTokens": [
+    "第",
+    "一",
+    "个",
+    "月"
+   ],
+   "paragraphs": [
+    [
+     "刚",
+     "出国",
+     "的",
+     "时候",
+     "，",
+     "我",
+     "什么",
+     "都",
+     "不",
+     "会",
+     "。",
+     "点",
+     "菜",
+     "、",
+     "坐",
+     "车",
+     "、",
+     "办",
+     "卡",
+     "，",
+     "每",
+     "一",
+     "件",
+     "小",
+     "事",
+     "都",
+     "很",
+     "难",
+     "。"
+    ],
+    [
+     "有",
+     "一",
+     "次",
+     "，",
+     "我",
+     "在",
+     "超市",
+     "问",
+     "路",
+     "，",
+     "说",
+     "错",
+     "了",
+     "话",
+     "，",
+     "收银员",
+     "笑",
+     "了",
+     "。",
+     "我",
+     "脸",
+     "红",
+     "得",
+     "很",
+     "，",
+     "想",
+     "马上",
+     "离开",
+     "。"
+    ],
+    [
+     "后来",
+     "，",
+     "一",
+     "个",
+     "同",
+     "班",
+     "同学",
+     "主动",
+     "坐",
+     "到",
+     "我",
+     "旁边",
+     "。",
+     "她",
+     "说",
+     "她",
+     "刚",
+     "来",
+     "的",
+     "时候",
+     "，",
+     "也",
+     "哭",
+     "过",
+     "。"
+    ],
+    [
+     "她",
+     "带",
+     "我",
+     "去",
+     "图书馆",
+     "，",
+     "教",
+     "我",
+     "怎么办",
+     "手机",
+     "卡",
+     "，",
+     "还",
+     "纠正",
+     "我",
+     "的",
+     "发音",
+     "。",
+     "我",
+     "常常",
+     "说",
+     "错",
+     "，",
+     "她",
+     "从",
+     "来",
+     "不",
+     "笑",
+     "我",
+     "。"
+    ],
+    [
+     "三",
+     "个",
+     "月",
+     "后",
+     "，",
+     "我",
+     "帮",
+     "一",
+     "个",
+     "新",
+     "来",
+     "的",
+     "人",
+     "办",
+     "了",
+     "同样",
+     "的",
+     "事",
+     "。",
+     "我",
+     "才",
+     "明白",
+     "，",
+     "最好",
+     "的",
+     "感谢",
+     "，",
+     "就",
+     "是",
+     "把",
+     "它",
+     "传",
+     "下去",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "traveling-book",
+   "title": "一本书的旅行",
+   "titleTokens": [
+    "一",
+    "本",
+    "书",
+    "的",
+    "旅行"
+   ],
+   "paragraphs": [
+    [
+     "我",
+     "在",
+     "公园",
+     "的",
+     "长椅",
+     "上",
+     "捡",
+     "到",
+     "一",
+     "本",
+     "书",
+     "。",
+     "上面",
+     "贴",
+     "着",
+     "一",
+     "张",
+     "纸条",
+     "：",
+     "“",
+     "读",
+     "完",
+     "请",
+     "放",
+     "在",
+     "别的",
+     "地方",
+     "，",
+     "让",
+     "下",
+     "一",
+     "个",
+     "人",
+     "找",
+     "到",
+     "它",
+     "。",
+     "”"
+    ],
+    [
+     "我",
+     "觉得",
+     "很",
+     "有意思",
+     "，",
+     "就",
+     "把",
+     "它",
+     "带",
+     "回",
+     "家",
+     "。",
+     "书",
+     "里",
+     "有",
+     "一",
+     "个",
+     "故事",
+     "，",
+     "我",
+     "很",
+     "喜欢",
+     "。",
+     "读",
+     "完",
+     "后",
+     "，",
+     "我",
+     "在",
+     "纸条",
+     "下面",
+     "写",
+     "了",
+     "自己",
+     "的",
+     "名字",
+     "，",
+     "把",
+     "它",
+     "放",
+     "在",
+     "地铁",
+     "站",
+     "。"
+    ],
+    [
+     "过",
+     "了",
+     "半",
+     "年",
+     "，",
+     "我",
+     "在",
+     "网上",
+     "看",
+     "到",
+     "一",
+     "个",
+     "帖子",
+     "：",
+     "有",
+     "人",
+     "也",
+     "捡",
+     "到",
+     "了",
+     "这",
+     "本",
+     "书",
+     "，",
+     "还",
+     "拍",
+     "了",
+     "照片",
+     "。",
+     "照片",
+     "上",
+     "的",
+     "纸条",
+     "，",
+     "已经",
+     "写",
+     "满",
+     "了",
+     "名字",
+     "。"
+    ],
+    [
+     "最后",
+     "一",
+     "个",
+     "名字",
+     "下面",
+     "，",
+     "有",
+     "一",
+     "行",
+     "新",
+     "的",
+     "字",
+     "：",
+     "“",
+     "这",
+     "本",
+     "书",
+     "要",
+     "回",
+     "家",
+     "了",
+     "，",
+     "请",
+     "把",
+     "它",
+     "放",
+     "回",
+     "那个",
+     "公园",
+     "。",
+     "”"
+    ],
+    [
+     "我",
+     "真",
+     "的",
+     "把",
+     "它",
+     "送",
+     "回",
+     "了",
+     "那个",
+     "公园",
+     "。"
+    ]
+   ]
+  },
+  {
+   "id": "birthday-cake",
+   "title": "生日蛋糕",
+   "titleTokens": [
+    "生日",
+    "蛋糕"
+   ],
+   "paragraphs": [
+    [
+     "妈妈",
+     "生日",
+     "那",
+     "天",
+     "，",
+     "我",
+     "才",
+     "想",
+     "起来",
+     "。",
+     "可是",
+     "商店",
+     "都",
+     "要",
+     "关",
+     "门",
+     "了",
+     "。"
+    ],
+    [
+     "我",
+     "跑",
+     "进",
+     "最后",
+     "一",
+     "家",
+     "开",
+     "着",
+     "的",
+     "小",
+     "店",
+     "，",
+     "买",
+     "了",
+     "鸡蛋",
+     "和",
+     "一",
+     "点",
+     "奶油",
+     "。",
+     "我",
+     "不",
+     "会",
+     "做",
+     "蛋糕",
+     "，",
+     "只好",
+     "一边",
+     "看",
+     "手机",
+     "一边",
+     "做",
+     "。"
+    ],
+    [
+     "第",
+     "一",
+     "次",
+     "，",
+     "蛋糕",
+     "太",
+     "甜",
+     "。",
+     "第",
+     "二",
+     "次",
+     "，",
+     "奶油",
+     "化",
+     "掉",
+     "了",
+     "。",
+     "我",
+     "坐",
+     "在",
+     "厨房",
+     "，",
+     "有点",
+     "想",
+     "放弃",
+     "。"
+    ],
+    [
+     "楼",
+     "上",
+     "的",
+     "小",
+     "女孩",
+     "来",
+     "敲",
+     "门",
+     "，",
+     "问",
+     "能",
+     "不",
+     "能",
+     "帮忙",
+     "。",
+     "她",
+     "的",
+     "妈妈",
+     "也",
+     "来",
+     "了",
+     "。",
+     "我们",
+     "一起",
+     "做",
+     "了",
+     "一",
+     "个",
+     "很",
+     "丑",
+     "、",
+     "但是",
+     "很",
+     "香",
+     "的",
+     "蛋糕",
+     "。"
+    ],
+    [
+     "妈妈",
+     "回",
+     "家",
+     "的",
+     "时候",
+     "，",
+     "我们",
+     "一起",
+     "说",
+     "生日",
+     "快乐",
+     "。",
+     "她",
+     "笑",
+     "着",
+     "说",
+     "：",
+     "“",
+     "这",
+     "是",
+     "我",
+     "见",
+     "过",
+     "最",
+     "丑",
+     "的",
+     "蛋糕",
+     "。",
+     "”",
+     "然后",
+     "她",
+     "吃",
+     "了",
+     "两",
+     "块",
      "。"
     ]
    ]

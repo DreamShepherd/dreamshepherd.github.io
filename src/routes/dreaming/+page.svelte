@@ -69,7 +69,7 @@
           No notes yet. Add markdown files to `src/content/dreaming`.
         </p>
       {:else}
-        {#each blogGroups as group (group.folder)}
+        {#each blogGroups as group, gi (group.folder)}
           <div class="mb-6">
             <h2 class="font-medium text-black mb-2">{group.folder}{#if group.emoji}<span aria-hidden="true" style="margin-left:0.45em">{group.emoji}</span>{/if}</h2>
             <ul class="space-y-2">
@@ -79,6 +79,9 @@
                   {#if entry.kind !== 'markdown'}<span class="text-xs text-neutral-500"> ({entry.kind})</span>{/if}
                 </li>
               {/each}
+              {#if gi === 0}
+                <li><a class="link" href="/flashcards">Flashcards</a></li>
+              {/if}
             </ul>
           </div>
         {/each}

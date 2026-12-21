@@ -48,44 +48,47 @@
   }
 </script>
 
+{#snippet text(tokens)}
+  {#each tokens as tok}
+    {#if words[tok]}
+      <span
+        class="word"
+        data-p={words[tok][0]}
+        data-d={words[tok][1]}
+        role="button"
+        tabindex="0"
+        onpointerenter={show}
+        onfocus={show}
+        onclick={show}
+        onkeydown={(e) => (e.key === 'Enter' || e.key === ' ') && show(e)}
+      >{tok}</span>
+    {:else}{tok}{/if}
+  {/each}
+{/snippet}
+
 {#if story}
-  <section class="story">
+  <section class="story" role="group" bind:this={wrap} onpointerleave={hide}>
     <div class="row">
-      <h2>{story.title}</h2>
+      <h2>{@render text(story.titleTokens)}</h2>
       <button class="plain muted" onclick={pick} aria-label="another story">↻</button>
     </div>
-    <div class="body" role="group" bind:this={wrap} onpointerleave={hide}>
+    <div class="body">
       {#each story.paragraphs as para}
-        <p>
-          {#each para as tok}
-            {#if words[tok]}
-              <span
-                class="word"
-                data-p={words[tok][0]}
-                data-d={words[tok][1]}
-                role="button"
-                tabindex="0"
-                onpointerenter={show}
-                onfocus={show}
-                onclick={show}
-                onkeydown={(e) => (e.key === 'Enter' || e.key === ' ') && show(e)}
-              >{tok}</span>
-            {:else}{tok}{/if}
-          {/each}
-        </p>
+        <p>{@render text(para)}</p>
       {/each}
-      {#if tip}
-        <div class="tip" style="left:{tip.x}px; top:{tip.y}px">
-          <span class="py">{tip.p}</span>
-          {tip.d}
-        </div>
-      {/if}
     </div>
+    {#if tip}
+      <div class="tip" style="left:{tip.x}px; top:{tip.y}px">
+        <span class="py">{tip.p}</span>
+        {tip.d}
+      </div>
+    {/if}
   </section>
 {/if}
 
 <style>
   .story {
+    position: relative;
     border-top: 1px solid #f0f0f0;
     padding-top: 1rem;
   }
@@ -101,7 +104,6 @@
     margin: 0;
   }
   .body {
-    position: relative;
     padding-top: 0.5rem;
   }
   p {
