@@ -77,6 +77,17 @@
         <p>{@render text(para)}</p>
       {/each}
     </div>
+    {#if story.titleEn || story.paragraphsEn}
+      <div class="translation">
+        <div class="label muted">English</div>
+        {#if story.titleEn}
+          <h3>{story.titleEn}</h3>
+        {/if}
+        {#each story.paragraphsEn ?? [] as para}
+          <p>{para}</p>
+        {/each}
+      </div>
+    {/if}
     {#if tip}
       <div class="tip" style="left:{tip.x}px; top:{tip.y}px">
         <span class="py">{tip.p}</span>
@@ -110,6 +121,29 @@
     line-height: 2;
     margin-bottom: 0.5rem;
     color: #404040;
+  }
+  .translation {
+    border-top: 1px dashed #e5e5e5;
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+  }
+  .label {
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.625rem;
+    margin-bottom: 0.375rem;
+  }
+  .translation h3 {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #000;
+    margin: 0 0 0.375rem;
+  }
+  .translation p {
+    line-height: 1.7;
+    font-size: 0.8125rem;
+    color: #737373;
+    margin-bottom: 0.5rem;
   }
   .word {
     cursor: pointer;
