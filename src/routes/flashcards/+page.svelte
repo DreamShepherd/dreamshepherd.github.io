@@ -5,19 +5,12 @@
 
   const KEY = 'flashcards.v1';
   const DAY = 864e5;
-  const MIN = 60000;
-
-  // Anki-style learning steps (minutes), graduation intervals (days), and SM-2 ease bounds
-  const LEARN_STEPS = [1, 10];
-  const RELEARN_STEPS = [10];
-  const GRADUATING_INTERVAL = 1;
-  const EASY_INTERVAL = 4;
   const MIN_EASE = 1.3;
   const MAX_EASE = 3;
   const EASY_BONUS = 1.3;
 
   let decks = $state([]);
-  let settings = $state({ newPerDay: 50, newDay: '', newCount: 0, seeds: [] });
+  let settings = $state({ studyCount: 50, seeds: [] });
   let hydrated = $state(false);
   let now = $state(Date.now());
 
@@ -33,26 +26,8 @@
   let bulkMsg = $state('');
 
   let deck = $derived(decks.find((d) => d.id === deckId));
-  let card = $derived.by(() => {
-    if (!deck) return null;
-    for (const id of queue) {
-      const c = deck.cards.find((x) => x.id === id);
-      if (c && !c.memorized && c.due <= now) return c;
-    }
-    return null;
-  });
-  let nextDue = $derived.by(() => {
-    if (deck && !card && queue.length) {
-      const due = queue.reduce((min, id) => {
-        const c = deck.cards.find((x) => x.id === id);
-        return c && !c.memorized && c.due < min ? c.due : min;
-      }, Infinity);
-      if (Number.isFinite(due)) return due;
-    }
-    return null;
-  });
-  let toStudyCount = $derived(deck ? toStudyCards(deck).length : 0);
-  let newCount = $derived(deck ? newAllowance(deck) : 0);
+  let card = $derived(queue.length > 0 && deck ? deck.cards.find((c) => c.id === queue[0]) : null);
+  let dueCount = $derived(deck ? deck.cards.filter((c) => isDue(c, now)).length : 0);
 
   const uid = () => globalThis.crypto?.randomUUID?.() ?? Math.random().toString(36).slice(2, 10);
 
@@ -66,61 +41,37 @@
       due: 0,
       reps: 0,
       lapses: 0,
-      memorized: false,
-      stage: 'new', // new | learn | relearn | review
-      step: 0
+      memorized: false
     };
   }
 
   function normalize(c) {
     const out = { ...blankCard(c.front ?? '', c.back ?? ''), ...c };
-    // migrate cards saved before the learning/set stages existed
-    if (!out.stage) out.stage = out.reps === 0 ? 'new' : 'review';
-    if (!['new', 'learn', 'relearn', 'review'].includes(out.stage)) out.stage = 'new';
-    out.step = Math.max(0, Number(out.step) || 0);
+    // cards saved by the short-lived learning-step build: make them due again right away
+    if (out.stage === 'learn') {
+      out.stage = 'new';
+      out.reps = 0;
+      out.interval = 0;
+      out.due = 0;
+    } else if (out.stage === 'relearn') {
+      out.stage = 'review';
+      out.interval = 0;
+      out.due = 0;
+    } else if (out.stage === 'new') {
+      out.due = 0;
+    }
     return out;
   }
 
-  function isNew(c) {
-    return !c.memorized && c.stage === 'new';
-  }
-
-  // "to study": learning/relearning cards (the "okay" batch) plus due reviews
-  function toStudyCards(d, t = now) {
-    return d.cards.filter(
-      (c) => !c.memorized && c.stage !== 'new' && (c.stage !== 'review' || c.due <= t)
-    );
-  }
-
-  function todayKey() {
-    const d = new Date();
-    return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
-  }
-
-  function newSeenToday() {
-    return settings.newDay === todayKey() ? Number(settings.newCount) || 0 : 0;
-  }
-
-  // deterministic daily new-word allowance: remaining quota, in deck order
-  function newAllowance(d) {
-    const limit = Math.max(0, Math.floor(Number(settings.newPerDay) || 0));
-    return Math.max(0, Math.min(limit - newSeenToday(), d.cards.filter(isNew).length));
+  function isDue(c, t = Date.now()) {
+    return !c.memorized && (c.reps === 0 || c.due <= t);
   }
 
   function dueLabel(c) {
     if (c.memorized) return 'mem';
-    if (c.stage === 'new') return 'new';
-    if (c.stage === 'learn' || c.stage === 'relearn') {
-      const m = Math.ceil((c.due - now) / MIN);
-      return m > 0 ? m + 'm' : 'now';
-    }
+    if (c.reps === 0) return 'new';
     const d = Math.ceil((c.due - now) / DAY);
     return d > 0 ? d + 'd' : 'due';
-  }
-
-  function waitLabel(ms) {
-    if (ms >= MIN) return Math.ceil(ms / MIN) + 'm';
-    return Math.max(1, Math.ceil(ms / 1000)) + 's';
   }
 
   onMount(() => {
@@ -129,7 +80,7 @@
       if (saved) {
         decks = (saved.decks ?? []).map((d) => ({ ...d, cards: (d.cards ?? []).map(normalize) }));
         settings = { ...settings, ...saved.settings };
-        if (settings.newPerDay == null) settings.newPerDay = 50;
+        if (settings.studyCount == null) settings.studyCount = 50;
       }
     } catch {}
     const applied = new Set(settings.seeds ?? []);
@@ -196,20 +147,20 @@
     bulkMsg = `${n} added`;
   }
 
+  function shuffled(a) {
+    a = [...a];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
   function start() {
     if (!deck) return;
-    const t = Date.now();
-    now = t;
-    // learning/relearning + due reviews (earliest due first), then today's new words in deck order
-    const due = toStudyCards(deck, t)
-      .sort((a, b) => a.due - b.due)
-      .map((c) => c.id);
-    const fresh = deck.cards.filter(isNew).slice(0, newAllowance(deck)).map((c) => c.id);
-    queue = [...due, ...fresh];
-    if (fresh.length) {
-      settings.newDay = todayKey();
-      settings.newCount = newSeenToday() + fresh.length;
-    }
+    const n = Math.max(1, Math.floor(Number(settings.studyCount) || 50));
+    const ids = shuffled(deck.cards.filter((c) => isDue(c, Date.now())).map((c) => c.id)).slice(0, n);
+    queue = ids;
     flipped = false;
     reviewed = 0;
     view = 'study';
@@ -227,16 +178,7 @@
       c.stage = 'new';
       c.step = 0;
     }
-    settings.newDay = '';
-    settings.newCount = 0;
     queue = [];
-  }
-
-  function graduate(c, q, t) {
-    c.stage = 'review';
-    c.step = 0;
-    c.interval = q === 'easy' ? EASY_INTERVAL : GRADUATING_INTERVAL;
-    c.due = t + c.interval * DAY;
   }
 
   function rate(q) {
@@ -244,42 +186,15 @@
     if (!c) return;
     const t = Date.now();
     now = t;
-    const steps = c.stage === 'relearn' ? RELEARN_STEPS : LEARN_STEPS;
-
-    if (c.stage !== 'review') {
-      // new / learning cards: "ok" and "miss" go into the learning batch for another pass
-      if (q === 'miss') {
-        c.stage = c.stage === 'relearn' ? 'relearn' : 'learn';
-        c.step = 0;
-        c.interval = 0;
-        c.due = t + steps[0] * MIN;
-        queue = [...queue.filter((id) => id !== c.id), c.id];
-      } else if (q === 'good' && c.step + 1 < steps.length) {
-        c.reps += 1;
-        c.step += 1;
-        c.stage = c.stage === 'relearn' ? 'relearn' : 'learn';
-        c.interval = 0;
-        c.due = t + steps[c.step] * MIN;
-        queue = [...queue.filter((id) => id !== c.id), c.id];
-      } else {
-        c.reps += 1;
-        graduate(c, q, t);
-        queue = queue.filter((id) => id !== c.id);
-        reviewed += 1;
-      }
-    } else if (q === 'miss') {
-      // lapsed review card: ease penalty + relearning batch
-      c.lapses += 1;
+    if (q === 'miss') {
       c.ease = Math.max(MIN_EASE, c.ease - 0.2);
-      c.stage = 'relearn';
-      c.step = 0;
+      c.lapses += 1;
       c.interval = 0;
-      c.due = t + RELEARN_STEPS[0] * MIN;
+      c.due = 0;
       queue = [...queue.filter((id) => id !== c.id), c.id];
     } else {
-      // SM-2 review interval: previous interval * ease (with easy bonus)
-      const mult = q === 'easy' ? c.ease * EASY_BONUS : c.ease;
-      c.interval = Math.max(1, Math.round(c.interval * mult * 10) / 10);
+      if (c.interval <= 0) c.interval = q === 'easy' ? 4 : 1;
+      else c.interval = Math.round(c.interval * c.ease * (q === 'easy' ? EASY_BONUS : 1) * 10) / 10;
       if (q === 'easy') c.ease = Math.min(MAX_EASE, c.ease + 0.15);
       c.reps += 1;
       c.due = t + c.interval * DAY;
@@ -313,7 +228,7 @@
         {#each decks as d (d.id)}
           <li class="row line">
             <button class="plain grow left" onclick={() => openDeck(d)}>{d.name}</button>
-            <span class="muted">{toStudyCards(d).length} to study · {newAllowance(d)} new</span>
+            <span class="muted">{d.cards.filter((c) => isDue(c, now)).length} to study</span>
             <button class="plain muted" onclick={() => removeDeck(d)} aria-label="delete">×</button>
           </li>
         {/each}
@@ -328,16 +243,9 @@
     <h1 class="heading">{deck.name}</h1>
 
     <div class="row">
-      <label class="muted" for="new-per-day">new words / day</label>
-      <input
-        id="new-per-day"
-        class="field count"
-        type="number"
-        min="0"
-        bind:value={settings.newPerDay}
-      />
-      <button class="btn" onclick={start} disabled={toStudyCount + newCount === 0}>study</button>
-      <span class="muted">{toStudyCount} to study · {newCount} new</span>
+      <input class="field count" type="number" min="1" bind:value={settings.studyCount} aria-label="cards to study" />
+      <button class="btn" onclick={start} disabled={dueCount === 0}>study</button>
+      <span class="muted">{dueCount} to study</span>
       <button class="plain muted" onclick={resetProgress}>reset</button>
     </div>
 
@@ -405,8 +313,6 @@
       {:else}
         <div class="muted center">flip</div>
       {/if}
-    {:else if nextDue}
-      <p class="muted center">next card in {waitLabel(nextDue - now)}</p>
     {:else}
       <p class="muted">done · {reviewed} reviewed</p>
     {/if}
