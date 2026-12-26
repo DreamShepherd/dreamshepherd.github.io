@@ -6,6 +6,7 @@
   const KEY = 'flashcards.v1';
   const DAY = 864e5;
   const MIN = 60000;
+  const LEARN_AHEAD = 20 * MIN; // learning cards due soon can be studied early
 
   // Anki-style learning steps (minutes), graduation intervals (days), and SM-2 ease bounds
   const LEARN_STEPS = [1, 10];
@@ -38,7 +39,7 @@
     if (!deck) return null;
     for (const id of queue) {
       const c = deck.cards.find((x) => x.id === id);
-      if (c && !c.memorized && c.due <= now) return c;
+      if (c && !c.memorized && (c.stage === 'new' || isAvailable(c, now))) return c;
     }
     return null;
   });
@@ -46,15 +47,17 @@
     if (deck && !card && queue.length) {
       const due = queue.reduce((min, id) => {
         const c = deck.cards.find((x) => x.id === id);
-        return c && !c.memorized && c.due < min ? c.due : min;
+        const at = c && !c.memorized ? readyAt(c) : Infinity;
+        return at < min ? at : min;
       }, Infinity);
       if (Number.isFinite(due)) return due;
     }
     return null;
   });
-  let dueToStudy = $derived(deck ? toStudyCards(deck).length : 0);
+  let toReviewCount = $derived(deck ? toStudyCards(deck).length : 0);
   let newCount = $derived(deck ? newAllowance(deck) : 0);
-  let toStudyCount = $derived(dueToStudy + newCount);
+  let toStudyCount = $derived(toReviewCount + newCount);
+  let completedCount = $derived(deck ? completedCards(deck) : 0);
 
   const uid = () => globalThis.crypto?.randomUUID?.() ?? Math.random().toString(36).slice(2, 10);
 
@@ -119,6 +122,8 @@
       out.lapses = 0;
     } else if (out.stage === 'review') {
       out.step = 0;
+      // Reviews are scheduled by day, not by the time of day they were answered.
+      if (out.due > 0) out.due = dayStart(out.due);
     } else if (out.stage === 'learn') {
       out.step = Math.min(out.step, LEARN_STEPS.length - 1);
     } else if (out.stage === 'relearn') {
@@ -135,20 +140,51 @@
     return c.stage === 'learn' || c.stage === 'relearn';
   }
 
-  // The "okay" / review set: learning and relearning cards, plus reviews due now.
-  function toStudyCards(d, t = now) {
-    return d.cards.filter(
-      (c) => !c.memorized && (isLearning(c) || (c.stage === 'review' && c.due <= t))
-    );
+  // Start of the local calendar day: reviews are due by day and new words/day
+  // resets at midnight, so cards learned today come due at the start of tomorrow.
+  function dayStart(t = Date.now()) {
+    const d = new Date(t);
+    d.setHours(0, 0, 0, 0);
+    return d.getTime();
   }
 
-  function todayKey() {
-    const d = new Date();
+  // Due timestamp for a review interval in days, at the start of its due day.
+  function dueDay(t, days) {
+    const d = new Date(dayStart(t));
+    d.setDate(d.getDate() + Math.max(1, Math.round(days)));
+    return d.getTime();
+  }
+
+  function dayKey(t = Date.now()) {
+    const d = new Date(dayStart(t));
     return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
   }
 
+  // Learning cards due within the learn-ahead window can be studied right away.
+  function readyAt(c) {
+    if (isLearning(c)) return c.due - LEARN_AHEAD;
+    return c.due;
+  }
+
+  // Cards in the review queue: due reviews plus learning/relearning cards.
+  function isAvailable(c, t = now) {
+    if (c.memorized || c.stage === 'new') return false;
+    return readyAt(c) <= t;
+  }
+
+  function toStudyCards(d, t = now) {
+    return d.cards.filter((c) => isAvailable(c, t));
+  }
+
   function newSeenToday() {
-    return settings.newDay === todayKey() ? Math.max(0, Number(settings.newCount) || 0) : 0;
+    return settings.newDay === dayKey(now) ? Math.max(0, Number(settings.newCount) || 0) : 0;
+  }
+
+  // Cards that have finished the learning phase at least once (or are memorized).
+  function completedCards(d) {
+    return d.cards.filter(
+      (c) => c.memorized || c.stage === 'review' || c.stage === 'relearn'
+    ).length;
   }
 
   // Remaining new-word allowance for today, capped by the number of unseen cards.
@@ -164,7 +200,8 @@
       const m = Math.ceil((c.due - now) / MIN);
       return m > 0 ? m + 'm' : 'now';
     }
-    const d = Math.ceil((c.due - now) / DAY);
+    if (c.due <= 0) return 'due';
+    const d = Math.round((dayStart(c.due) - dayStart(now)) / DAY);
     return d > 0 ? d + 'd' : 'due';
   }
 
@@ -307,11 +344,11 @@
     c.stage = 'review';
     c.step = 0;
     c.interval = q === 'easy' ? EASY_INTERVAL : GRADUATING_INTERVAL;
-    c.due = t + c.interval * DAY;
+    c.due = dueDay(t, c.interval);
   }
 
-  function countNewSeen() {
-    const day = todayKey();
+  function countNewSeen(t) {
+    const day = dayKey(t);
     if (settings.newDay !== day) {
       settings.newDay = day;
       settings.newCount = 0;
@@ -324,7 +361,7 @@
     if (!c) return;
     const t = Date.now();
     now = t;
-    if (c.stage === 'new') countNewSeen();
+    if (c.stage === 'new') countNewSeen(t);
     const steps = c.stage === 'relearn' ? RELEARN_STEPS : LEARN_STEPS;
 
     if (c.stage !== 'review') {
@@ -360,10 +397,10 @@
     } else {
       // SM-2 review interval: previous interval * ease (with easy bonus)
       const mult = q === 'easy' ? c.ease * EASY_BONUS : c.ease;
-      c.interval = Math.max(1, Math.round(c.interval * mult * 10) / 10);
+      c.interval = Math.max(1, Math.round(Math.max(1, c.interval) * mult * 10) / 10);
       if (q === 'easy') c.ease = Math.min(MAX_EASE, c.ease + 0.15);
       c.reps += 1;
-      c.due = t + c.interval * DAY;
+      c.due = dueDay(t, c.interval);
       queue = queue.filter((id) => id !== c.id);
       reviewed += 1;
     }
@@ -392,9 +429,11 @@
     {#if decks.length}
       <ul>
         {#each decks as d (d.id)}
-          <li class="row line">
+          <li class="row line wrap">
             <button class="plain grow left" onclick={() => openDeck(d)}>{d.name}</button>
-            <span class="muted">{toStudyCards(d).length + newAllowance(d)} to study · {newAllowance(d)} new</span>
+            <span class="muted">
+              {toStudyCards(d).length + newAllowance(d)} to study | {toStudyCards(d).length} to review | {newAllowance(d)} new | {completedCards(d)} completed
+            </span>
             <button class="plain muted" onclick={() => removeDeck(d)} aria-label="delete">×</button>
           </li>
         {/each}
@@ -418,7 +457,9 @@
         bind:value={settings.newPerDay}
       />
       <button class="btn" onclick={start} disabled={toStudyCount === 0}>study</button>
-      <span class="muted">{toStudyCount} to study · {newCount} new</span>
+      <span class="muted">
+        {toStudyCount} to study | {toReviewCount} to review | {newCount} new | {completedCount} completed
+      </span>
       <button class="plain muted" onclick={resetProgress}>reset</button>
     </div>
 
@@ -466,7 +507,7 @@
   {:else}
     <button class="plain muted back" onclick={exitStudy}>←</button>
     <div class="row between">
-      <span class="muted">{reviewed} done</span>
+      <span class="muted">{reviewed} completed</span>
       <span class="muted">{queue.length} left</span>
     </div>
 
@@ -536,6 +577,9 @@
     padding: 0.25rem 0;
     gap: 0.5rem;
     flex-wrap: nowrap;
+  }
+  .wrap {
+    flex-wrap: wrap;
   }
   .plain {
     border: 0;
