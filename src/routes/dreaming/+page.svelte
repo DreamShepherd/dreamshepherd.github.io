@@ -69,7 +69,7 @@
           No notes yet. Add markdown files to `src/content/dreaming`.
         </p>
       {:else}
-        {#each blogGroups as group, gi (group.folder)}
+        {#each blogGroups as group (group.folder)}
           <div class="mb-6">
             <h2 class="font-medium text-black mb-2">{group.folder}{#if group.emoji}<span aria-hidden="true" style="margin-left:0.45em">{group.emoji}</span>{/if}</h2>
             <ul class="space-y-2">
@@ -79,32 +79,32 @@
                   {#if entry.kind !== 'markdown'}<span class="text-xs text-neutral-500"> ({entry.kind})</span>{/if}
                 </li>
               {/each}
-              {#if gi === 0}
-                <li><a class="link" href="/flashcards">Flashcards</a></li>
-              {/if}
             </ul>
           </div>
         {/each}
-        {#if otherGroups.length > 0}
-          <div class="mb-6">
-            <h2 class="font-medium text-black mb-3">others</h2>
-            {#each otherGroups as group (group.folder)}
-              <div class="mb-4">
-                <details>
-                  <summary class="text-sm text-neutral-600 mb-1 cursor-pointer">{group.folder}</summary>
-                  <ul class="space-y-2">
-                    {#each group.notes as entry (entry.href)}
-                      <li>
-                        <a class="link" href={entry.href} rel={entry.kind === 'markdown' ? undefined : 'external'}>{entry.title}</a>
-                        {#if entry.kind !== 'markdown'}<span class="text-xs text-neutral-500"> ({entry.kind})</span>{/if}
-                      </li>
-                    {/each}
-                  </ul>
-                </details>
-              </div>
-            {/each}
+        <div class="mb-6">
+          <h2 class="font-medium text-black mb-3">others</h2>
+          {#each otherGroups as group (group.folder)}
+            <div class="mb-4">
+              <details>
+                <summary class="text-sm text-neutral-600 mb-1 cursor-pointer">{group.folder}</summary>
+                <ul class="space-y-2">
+                  {#each group.notes as entry (entry.href)}
+                    <li>
+                      <a class="link" href={entry.href} rel={entry.kind === 'markdown' ? undefined : 'external'}>{entry.title}</a>
+                      {#if entry.kind !== 'markdown'}<span class="text-xs text-neutral-500"> ({entry.kind})</span>{/if}
+                    </li>
+                  {/each}
+                </ul>
+              </details>
+            </div>
+          {/each}
+          <div class="pt-4 border-neutral-200" style="border-top: 1px solid #e5e5e5">
+            <ul class="space-y-2">
+              <li><a class="link" href="/flashcards">Flashcards</a></li>
+            </ul>
           </div>
-        {/if}
+        </div>
       {/if}
   </section>
 </div>
